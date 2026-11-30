@@ -75,7 +75,10 @@ details.card li { color: var(--fg); font-size: 14px; }
   <div class="tiles" id="tiles"></div>
 
   <div class="cols">
-    <section class="card"><h2>Next 7 days</h2><div id="events"></div></section>
+    <div style="display:grid;gap:12px">
+      <section class="card"><h2>Today's appointments</h2><div id="appts"></div><p class="muted">From your GHL calendar at the last refresh. Anything booked since then isn't here.</p></section>
+      <section class="card"><h2>Next 7 days</h2><div id="events"></div></section>
+    </div>
     <div style="display:grid;gap:12px">
       <section class="card"><h2>This week's top 3</h2><ol class="num" id="top3"></ol></section>
       <section class="card"><h2>Leads that need attention</h2><ul id="leads"></ul></section>
@@ -97,6 +100,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       <li>Tasks: open GHL tasks assigned to Ryan. Overdue and due-today are worked out from today's date each time the page opens.</li>
       <li>AI visibility: the newest Sentinel run (30 questions on ChatGPT, Gemini and Perplexity).</li>
       <li>Google reviews: the last count on record, not a live count.</li>
+      <li>Appointments: your GHL calendar at the last refresh. A Realtor shows by first name; anyone else shows as "name in GHL."</li>
       <li>No borrower names appear here. Open GHL for the names.</li>
       <li>The countdowns move on their own. Everything else changes only when Claude refreshes the page.</li>
     </ul>
@@ -180,6 +184,18 @@ details.card li { color: var(--fg); font-size: 14px; }
     tile('AI answers naming us', Math.round(100 * S.named / S.answers) + '%', null, S.named + ' of ' + S.answers + ' · open Sentinel', null, S.named / S.answers, S.url);
     var R = d.reviews;
     tile('Google reviews', String(R.count), 'of ' + R.target, (R.target - R.count) + ' to go for the press release · as of ' + short(R.asof), null, R.count / R.target);
+
+    var ap = d.appointments || [];
+    var apDay = function (n, label) {
+      var rows = ap.filter(function (a) { return diff(a.date) === n; }).sort(function (a, b) { return a.sort < b.sort ? -1 : 1; });
+      if (n > 0 && !rows.length) return;
+      var box = el('div', 'day' + (n === 0 ? ' today' : ''));
+      box.append(el('h3', null, label + ' · ' + fmt(new Date((toDay(todayStr) + n) * 864e5).toISOString().slice(0, 10), { weekday: 'short', month: 'short', day: 'numeric' })));
+      if (!rows.length) box.append(el('p', 'muted', 'Nothing on your GHL calendar.'));
+      rows.forEach(function (a) { var r = el('div', 'ev'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(r); });
+      $('appts').append(box);
+    };
+    apDay(0, 'Today'); apDay(1, 'Tomorrow');
 
     var days = {};
     d.events.forEach(function (e) { var n = diff(e.date); if (n >= 0 && n <= 7) (days[e.date] = days[e.date] || []).push(e); });
