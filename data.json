@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T05:04:27Z",
+ "updated": "2026-11-30T10:20:28Z",
  "leads": {
   "month": "2026-11",
   "count": 9,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in the month, owner Ryan, counted in GHL."
+  "note": "Contacts with a New Lead Created Date in the month, owner Ryan, counted in GHL. Test contacts left out."
  },
  "panel": {
   "date": "2026-12-08",
@@ -18,7 +18,7 @@
  "sentinel": {
   "named": 28,
   "answers": 90,
-  "asof": "2026-11-29",
+  "asof": "2026-11-30",
   "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
  },
  "reviews": {
@@ -398,7 +398,7 @@
    "date": "2026-12-01",
    "sort": "13:00",
    "time": "1:00 pm - 2:00 pm",
-   "title": "Family"
+   "title": "Family, marked free"
   },
   {
    "date": "2026-12-01",
