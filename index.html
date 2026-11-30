@@ -50,6 +50,8 @@ li .sub { display: block; color: var(--muted); font-size: 13px; }
 .ev { display: grid; grid-template-columns: 62px 1fr; gap: 8px; }
 .ev .t { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 1px; }
 .ev.key { font-weight: 600; }
+.ev.ap { grid-template-columns: 150px 1fr; }
+.ev.ap .t { color: var(--fg); font-size: 14px; white-space: nowrap; }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; }
 .dot.warn { background: var(--warn); } .dot.ok { background: var(--ok); } .dot.bad { background: var(--bad); }
 details { font-size: 13px; color: var(--muted); }
@@ -192,7 +194,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       var box = el('div', 'day' + (n === 0 ? ' today' : ''));
       box.append(el('h3', null, label + ' · ' + fmt(new Date((toDay(todayStr) + n) * 864e5).toISOString().slice(0, 10), { weekday: 'short', month: 'short', day: 'numeric' })));
       if (!rows.length) box.append(el('p', 'muted', 'Nothing on your calendars.'));
-      rows.forEach(function (a) { var r = el('div', 'ev'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(r); });
+      rows.forEach(function (a) { var r = el('div', 'ev ap'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(r); });
       $('appts').append(box);
     };
     apDay(0, 'Today'); apDay(1, 'Tomorrow');
