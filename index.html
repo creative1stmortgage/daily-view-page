@@ -76,7 +76,7 @@ details.card li { color: var(--fg); font-size: 14px; }
 
   <div class="cols">
     <div style="display:grid;gap:12px">
-      <section class="card"><h2>Today's appointments</h2><div id="appts"></div><p class="muted">From your GHL calendar at the last refresh. Anything booked since then isn't here.</p></section>
+      <section class="card"><h2>Today's appointments</h2><div id="appts"></div><p class="muted">From your GHL and Outlook calendars at the last refresh. Anything booked since then isn't here.</p></section>
       <section class="card"><h2>Next 7 days</h2><div id="events"></div></section>
     </div>
     <div style="display:grid;gap:12px">
@@ -100,7 +100,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       <li>Tasks: open GHL tasks assigned to Ryan. Overdue and due-today are worked out from today's date each time the page opens.</li>
       <li>AI visibility: the newest Sentinel run (30 questions on ChatGPT, Gemini and Perplexity).</li>
       <li>Google reviews: the last count on record, not a live count.</li>
-      <li>Appointments: your GHL calendar at the last refresh. A Realtor shows by first name; anyone else shows as "name in GHL."</li>
+      <li>Appointments: your GHL calendar and your Outlook work calendar at the last refresh, with doubles shown once. A Realtor shows by first name; anyone else shows without a name.</li>
       <li>No borrower names appear here. Open GHL for the names.</li>
       <li>The countdowns move on their own. Everything else changes only when Claude refreshes the page.</li>
     </ul>
@@ -191,7 +191,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       if (n > 0 && !rows.length) return;
       var box = el('div', 'day' + (n === 0 ? ' today' : ''));
       box.append(el('h3', null, label + ' · ' + fmt(new Date((toDay(todayStr) + n) * 864e5).toISOString().slice(0, 10), { weekday: 'short', month: 'short', day: 'numeric' })));
-      if (!rows.length) box.append(el('p', 'muted', 'Nothing on your GHL calendar.'));
+      if (!rows.length) box.append(el('p', 'muted', 'Nothing on your calendars.'));
       rows.forEach(function (a) { var r = el('div', 'ev'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(r); });
       $('appts').append(box);
     };
