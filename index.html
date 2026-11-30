@@ -90,7 +90,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       <img src="logo.png" alt="Creative 1st Mortgage logo" width="64" height="64">
       <div><div class="org">Creative 1st Mortgage</div><h1>Daily View</h1></div>
     </div>
-    <p class="take" id="take">Loading…</p>
+    <p class="take" id="take" hidden></p>
     <p class="muted"><span id="today"></span> · Numbers last refreshed <span id="asof">—</span>.</p>
     <div class="stale" id="stale" hidden>These numbers are more than a day old. Ask Claude to "refresh the Daily View."</div>
   </header>
@@ -146,6 +146,7 @@ details.card li { color: var(--fg); font-size: 14px; }
   var inDays = function (n) { return n < 0 ? 'done' : n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n + ' days'; };
 
   fetch('data.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(draw).catch(function () {
+    $('take').hidden = false;
     $('take').textContent = 'The Daily View did not load. Refresh the page to try again.';
     $('take').className = 'take err';
   });
@@ -199,7 +200,6 @@ details.card li { color: var(--fg); font-size: 14px; }
     var bits = [L.count + ' leads in ' + monthName + ' against a target of ' + L.target + '.'];
     bits.push(overdue ? plural(overdue, 'GHL task') + (overdue === 1 ? ' is' : ' are') + ' overdue and ' + dueToday + (dueToday === 1 ? ' is' : ' are') + ' due today.' : dueToday ? plural(dueToday, 'GHL task') + ' due today, none overdue.' : 'No GHL tasks are overdue or due today.');
     if (pd >= 0) bits.push('The panel is ' + (pd === 0 ? 'today' : pd === 1 ? 'tomorrow' : 'in ' + pd + ' days') + ' with ' + d.panel.confirmed + ' of ' + d.panel.wanted + ' panelists confirmed.');
-    $('take').textContent = bits.join(' ');
 
     tile('Leads, ' + monthName, String(L.count), 'of ' + L.target, sameMonth ? plural(left, 'day') + ' left in the month' : 'final count for ' + monthName, null, L.count / L.target);
     tile('Your GHL tasks', String(overdue), 'overdue', dueToday + ' due today · ' + open + ' open', overdue ? 'bad' : 'ok');
