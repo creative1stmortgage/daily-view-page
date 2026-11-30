@@ -81,6 +81,12 @@ details ul { margin-top: 8px; gap: 4px; }
 details.card summary { color: var(--fg); font-size: 16px; font-weight: 600; }
 details.card li { color: var(--fg); font-size: 14px; }
 .err { color: var(--bad); }
+.ck { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; cursor: pointer; }
+.ck > input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--c0); cursor: pointer; flex: none; }
+.ck > :last-child { min-width: 0; }
+.ck.done > :last-child { text-decoration: line-through; opacity: .5; }
+.clear { background: none; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 12px; cursor: pointer; justify-self: start; }
+.clear:hover { color: var(--fg); border-color: var(--muted); }
 </style>
 </head>
 <body>
@@ -118,6 +124,8 @@ details.card li { color: var(--fg); font-size: 14px; }
 
   <details class="card" id="taskbox"><summary id="tasksum">Your open GHL tasks</summary><ul id="tasks"></ul></details>
 
+  <button class="clear" id="clear" type="button" hidden>Clear all check marks</button>
+
   <details>
     <summary>How these numbers are counted</summary>
     <ul>
@@ -126,6 +134,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       <li>AI visibility: the newest Sentinel run (30 questions on ChatGPT, Gemini and Perplexity).</li>
       <li>Google reviews: the last count on record, not a live count.</li>
       <li>Appointments: your GHL calendar and your Outlook work calendar at the last refresh, with doubles shown once. A Realtor shows by first name; anyone else shows without a name.</li>
+      <li>Check marks: saved in this browser only, so they won't show on another device. Checking a task here does not close it in GHL. A check mark clears itself once the item leaves the page.</li>
       <li>No borrower names appear here. Open GHL for the names.</li>
       <li>The countdowns move on their own. Everything else changes only when Claude refreshes the page.</li>
     </ul>
@@ -150,6 +159,22 @@ details.card li { color: var(--fg); font-size: 14px; }
     $('take').textContent = 'The Daily View did not load. Refresh the page to try again.';
     $('take').className = 'take err';
   });
+
+  // Check marks live in this browser only (nothing is sent anywhere).
+  var KEY = 'dv-done', done = {}, seen = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+  var save = function () { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
+  function ck(key, node) {
+    seen[key] = 1;
+    var w = el('label', 'ck' + (done[key] ? ' done' : '')), b = el('input');
+    b.type = 'checkbox'; b.checked = !!done[key];
+    b.addEventListener('change', function () {
+      if (b.checked) done[key] = todayStr; else delete done[key];
+      w.classList.toggle('done', b.checked); save();
+    });
+    w.append(b, node);
+    return w;
+  }
 
   function dueTag(due) {
     if (!due) return null;
@@ -178,7 +203,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       if (it.where) main.append(el('span', 'sub', it.where));
       row.append(main);
       var tag = dueTag(it.due); if (tag) row.append(tag);
-      li.append(row); $(id).append(li);
+      li.append(ck(id + '|' + it.text, row)); $(id).append(li);
     });
   }
 
@@ -230,7 +255,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       var box = el('div', 'day' + (n === 0 ? ' today' : ''));
       box.append(el('h3', null, label + ' · ' + fmt(new Date((toDay(todayStr) + n) * 864e5).toISOString().slice(0, 10), { weekday: 'short', month: 'short', day: 'numeric' })));
       if (!rows.length) box.append(el('p', 'muted', 'Nothing on your calendars.'));
-      rows.forEach(function (a) { var r = el('div', 'ev ap'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(r); });
+      rows.forEach(function (a) { var r = el('div', 'ev ap'); r.append(el('div', 't', a.time), el('div', null, a.title)); box.append(ck('a|' + a.date + '|' + a.sort + '|' + a.title, r)); });
       $('appts').append(box);
     };
     apDay(0, 'Today'); apDay(1, 'Tomorrow');
@@ -242,21 +267,31 @@ details.card li { color: var(--fg); font-size: 14px; }
     keys.forEach(function (k) {
       var n = diff(k), box = el('div', 'day' + (n === 0 ? ' today' : ''));
       box.append(el('h3', null, (n === 0 ? 'Today · ' : n === 1 ? 'Tomorrow · ' : '') + fmt(k, { weekday: 'short', month: 'short', day: 'numeric' })));
-      days[k].forEach(function (e) { var r = el('div', 'ev' + (e.key ? ' key' : '')); r.append(el('div', 't', e.time || '·'), el('div', null, e.title)); box.append(r); });
+      days[k].forEach(function (e) { var r = el('div', 'ev' + (e.key ? ' key' : '')); r.append(el('div', 't', e.time || '·'), el('div', null, e.title)); box.append(ck('e|' + e.date + '|' + e.title, r)); });
       $('events').append(box);
     });
 
-    d.top3.forEach(function (t) { var li = el('li', null, t.title); li.append(el('span', 'sub', t.next)); $('top3').append(li); });
+    d.top3.forEach(function (t) { var li = el('li'), x = el('div', null, t.title); x.append(el('span', 'sub', t.next)); li.append(ck('3|' + t.title, x)); $('top3').append(li); });
     list('leads', d.leadsAttention);
     list('realtor', d.realtor);
-    d.decisions.forEach(function (t) { $('decisions').append(el('li', null, t)); });
+    d.decisions.forEach(function (t) { var li = el('li'); li.append(ck('d|' + t, el('div', null, t))); $('decisions').append(li); });
     d.watch.forEach(function (w) { var li = el('li'); li.append(el('span', 'dot ' + w.level), document.createTextNode(w.text)); $('watch').append(li); });
 
     $('tasksum').textContent = 'Your open GHL tasks (' + open + '): ' + overdue + ' overdue, ' + dueToday + ' due today';
     d.tasks.slice().sort(function (a, b) { return a.due < b.due ? -1 : 1; }).forEach(function (t) {
       var li = el('li'), row = el('div', 'row');
       row.append(el('div', null, t.title)); row.append(dueTag(t.due));
-      li.append(row); $('tasks').append(li);
+      li.append(ck('t|' + t.title + '|' + t.due, row)); $('tasks').append(li);
+    });
+
+    // Forget check marks for items that are no longer on the page.
+    Object.keys(done).forEach(function (k) { if (!seen[k]) delete done[k]; });
+    save();
+    var clr = $('clear');
+    clr.hidden = false;
+    clr.addEventListener('click', function () {
+      done = {}; save();
+      document.querySelectorAll('.ck').forEach(function (w) { w.classList.remove('done'); w.firstChild.checked = false; });
     });
   }
 })();
