@@ -85,6 +85,11 @@ details.card li { color: var(--fg); font-size: 14px; }
 .ck > input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--c0); cursor: pointer; flex: none; }
 .ck > :last-child { min-width: 0; }
 .ck.done > :last-child { text-decoration: line-through; opacity: .5; }
+.ck > input:disabled { cursor: default; opacity: .45; }
+.lock { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 13px; color: var(--muted); }
+.lock form { display: flex; gap: 8px; flex-wrap: wrap; }
+.lock input { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; color: var(--fg); font: inherit; font-size: 14px; padding: 6px 10px; width: 180px; max-width: 100%; }
+.lock button { background: var(--c0); border: 0; border-radius: 8px; color: #0b1220; font: inherit; font-size: 14px; font-weight: 600; padding: 6px 14px; cursor: pointer; }
 .clear { background: none; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 12px; cursor: pointer; justify-self: start; }
 .clear:hover { color: var(--fg); border-color: var(--muted); }
 </style>
@@ -100,6 +105,12 @@ details.card li { color: var(--fg); font-size: 14px; }
     <p class="muted"><span id="today"></span> · Numbers last refreshed <span id="asof">—</span>.</p>
     <div class="stale" id="stale" hidden>These numbers are more than a day old. Ask Claude to "refresh the Daily View."</div>
   </header>
+
+  <section class="lock" id="lock" hidden>
+    <span id="locknote"></span>
+    <form id="lockform"><input id="lockpw" type="password" autocomplete="current-password" aria-label="Daily View password" placeholder="Password"><button type="submit">Unlock</button></form>
+  </section>
+  <div class="stale" id="ckmsg" role="status" hidden></div>
 
   <section class="focus" id="focus" hidden></section>
 
@@ -134,7 +145,7 @@ details.card li { color: var(--fg); font-size: 14px; }
       <li>AI visibility: the newest Sentinel run (30 questions on ChatGPT, Gemini and Perplexity).</li>
       <li>Google reviews: the last count on record, not a live count.</li>
       <li>Appointments: your GHL calendar and your Outlook work calendar at the last refresh, with doubles shown once. A Realtor shows by first name; anyone else shows without a name.</li>
-      <li>Check marks: saved in this browser only, so they won't show on another device. Checking a task here does not close it in GHL. A check mark clears itself once the item leaves the page.</li>
+      <li>Check marks (once the password is set up; until then they are saved in this browser only and change nothing in GHL): need your password once per browser, then show the same on every device. Checking a line under "Your open GHL tasks" closes that task in GHL right away, and unchecking reopens it. Every other check mark is a note on this page only. "Clear all check marks" does not reopen tasks.</li>
       <li>No borrower names appear here. Open GHL for the names.</li>
       <li>The countdowns move on their own. Everything else changes only when Claude refreshes the page.</li>
     </ul>
@@ -160,17 +171,52 @@ details.card li { color: var(--fg); font-size: 14px; }
     $('take').className = 'take err';
   });
 
-  // Check marks live in this browser only (nothing is sent anywhere).
-  var KEY = 'dv-done', done = {}, seen = {};
-  try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
-  var save = function () { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
-  function ck(key, node) {
-    seen[key] = 1;
-    var w = el('label', 'ck' + (done[key] ? ' done' : '')), b = el('input');
-    b.type = 'checkbox'; b.checked = !!done[key];
+  // Check marks are saved by a small private helper service, so they follow Ryan across browsers.
+  // The password is typed once per browser and kept only in that browser. Nothing works without it.
+  var API = 'https://daily-view-api-rspeltz-8081.vercel.app/api/state';
+  // Until the service is switched on, check marks fall back to this browser only ("local").
+  var boxes = {}, pass = '', local = false, mine = {};
+  try { pass = localStorage.getItem('dv-pass') || ''; mine = JSON.parse(localStorage.getItem('dv-done') || '{}') || {}; } catch (e) { mine = {}; }
+  var keep = function () { try { localStorage.setItem('dv-done', JSON.stringify(mine)); } catch (e) {} };
+  var say = function (t) { var m = $('ckmsg'); m.textContent = t || ''; m.hidden = !t; };
+  var call = function (body) {
+    return fetch(API, { method: body ? 'POST' : 'GET', headers: { 'Content-Type': 'application/json', 'X-DV-Pass': pass }, body: body ? JSON.stringify(body) : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j.status = r.status; return j; }); });
+  };
+  var paint = function (done) {
+    Object.keys(boxes).forEach(function (k) { var x = boxes[k], on = !!done[k]; x.b.checked = on; x.b.disabled = false; x.w.classList.toggle('done', on); });
+  };
+  var lock = function (text) {
+    Object.keys(boxes).forEach(function (k) { boxes[k].b.disabled = true; });
+    $('lock').hidden = false; $('clear').hidden = true; $('locknote').textContent = text;
+  };
+  function sync() {
+    return call().then(function (j) {
+      if (j.status === 200) { paint(j.done || {}); $('lock').hidden = true; $('clear').hidden = false; say(''); return true; }
+      if (j.status === 401) { var had = pass; pass = ''; try { localStorage.removeItem('dv-pass'); } catch (e) {} lock(had ? 'That password did not work. Try again.' : 'Enter your password once to turn on the check boxes in this browser.'); return false; }
+      if (j.status === 503) {
+        local = true;
+        Object.keys(mine).forEach(function (k) { if (!boxes[k]) delete mine[k]; }); keep();
+        paint(mine); $('lock').hidden = true; $('clear').hidden = false; return false;
+      }
+      lock('Check-offs could not load. Reload the page to try again.'); return false;
+    }).catch(function () { lock('Check-offs could not load. Reload the page to try again.'); return false; });
+  }
+  function ck(key, node, ids) {
+    var w = el('label', 'ck'), b = el('input');
+    b.type = 'checkbox'; b.disabled = true;
+    boxes[key] = { w: w, b: b };
     b.addEventListener('change', function () {
-      if (b.checked) done[key] = todayStr; else delete done[key];
-      w.classList.toggle('done', b.checked); save();
+      var on = b.checked;
+      w.classList.toggle('done', on); say('');
+      if (local) { if (on) mine[key] = todayStr; else delete mine[key]; keep(); return; }
+      b.disabled = true;
+      var undo = function (t) { b.checked = !on; w.classList.toggle('done', !on); b.disabled = false; say(t); };
+      call({ key: key, on: on, ids: ids || [] }).then(function (j) {
+        if (j.status === 200) { b.disabled = false; return; }
+        if (j.status === 401) { undo(''); sync(); return; }
+        undo(j.error === 'ghl' ? 'That task was not ' + (on ? 'closed' : 'reopened') + ' in GHL (' + (j.message || 'no answer') + '). Nothing was changed.' : 'That check mark was not saved. Try again.');
+      }).catch(function () { undo('That check mark was not saved. Check your connection and try again.'); });
     });
     w.append(b, node);
     return w;
@@ -281,18 +327,22 @@ details.card li { color: var(--fg); font-size: 14px; }
     d.tasks.slice().sort(function (a, b) { return a.due < b.due ? -1 : 1; }).forEach(function (t) {
       var li = el('li'), row = el('div', 'row');
       row.append(el('div', null, t.title)); row.append(dueTag(t.due));
-      li.append(ck('t|' + t.title + '|' + t.due, row)); $('tasks').append(li);
+      li.append(ck('t|' + (t.ids ? t.ids.join(',') : t.title + '|' + t.due), row, t.ids)); $('tasks').append(li);
     });
 
-    // Forget check marks for items that are no longer on the page.
-    Object.keys(done).forEach(function (k) { if (!seen[k]) delete done[k]; });
-    save();
-    var clr = $('clear');
-    clr.hidden = false;
-    clr.addEventListener('click', function () {
-      done = {}; save();
-      document.querySelectorAll('.ck').forEach(function (w) { w.classList.remove('done'); w.firstChild.checked = false; });
+    $('clear').addEventListener('click', function () {
+      if (local) { mine = {}; keep(); paint({}); return; }
+      call({ clear: true }).then(function (j) { if (j.status === 200) paint({}); else say('The check marks were not cleared. Try again.'); })
+        .catch(function () { say('The check marks were not cleared. Try again.'); });
     });
+    $('lockform').addEventListener('submit', function (e) {
+      e.preventDefault();
+      pass = $('lockpw').value; $('lockpw').value = '';
+      if (!pass) return;
+      $('locknote').textContent = 'Checking…';
+      sync().then(function (ok) { if (ok) { try { localStorage.setItem('dv-pass', pass); } catch (e2) {} } });
+    });
+    sync();
   }
 })();
 </script>

@@ -198,83 +198,145 @@
   {
    "title": "New leads through ARIVE: fill in Lead Type and Referred By (2 leads, 1 test contact)",
    "due": "2026-11-30",
-   "n": 3
+   "n": 3,
+   "ids": [
+    "D0VN7GuEWHDXauqq9SP9",
+    "QKjzj8mH0JJ5wlVB89Xm",
+    "kiFiCJpOSpVdPKoJbyPj"
+   ]
   },
   {
    "title": "Touch base with Christopher",
-   "due": "2026-11-30"
+   "due": "2026-11-30",
+   "ids": [
+    "hOafW02FjCn5WS08QGvm"
+   ]
   },
   {
    "title": "Update the Maxam Mortgage sub-account (for Claude)",
-   "due": "2026-11-23"
+   "due": "2026-11-23",
+   "ids": [
+    "GaGbThWSyH6n44LGeeb4"
+   ]
   },
   {
    "title": "Send Roy his AI Audit",
-   "due": "2026-11-20"
+   "due": "2026-11-20",
+   "ids": [
+    "3b33HbZ8U3ksoyapKgRb"
+   ]
   },
   {
    "title": "Load GO! Coaching material for December's package",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "ids": [
+    "eUHnwfjMFcUuRuZ6JIjs"
+   ]
   },
   {
    "title": "Borrower follow-up: new build completion (name in GHL)",
-   "due": "2026-11-18"
+   "due": "2026-11-18",
+   "ids": [
+    "M7BQ0zWcAtKukFstSamy"
+   ]
   },
   {
    "title": "Call the 27 webinar registrants: panel invite first",
-   "due": "2026-11-17"
+   "due": "2026-11-17",
+   "ids": [
+    "4WpG5i0l6kMQb1MC9ZQT"
+   ]
   },
   {
    "title": "Record the buy-before-you-sell voice memo",
-   "due": "2026-12-14"
+   "due": "2026-12-14",
+   "ids": [
+    "tv6JqssJmBQ3PSiQTq1f"
+   ]
   },
   {
    "title": "Playbook markup with Jason, Natalie and Zac",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "ids": [
+    "zF49C23MeuPMKh52SwQP"
+   ]
   },
   {
    "title": "Drop one past ChatGPT promo pack into the Second Brain",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "ids": [
+    "HC7RjYZ610ohjpawBCza"
+   ]
   },
   {
    "title": "Blog settings: confirm them, then open a GHL ticket",
-   "due": "2026-11-14"
+   "due": "2026-11-14",
+   "ids": [
+    "e4vFHVtbDK88E2QNOtjh"
+   ]
   },
   {
    "title": "Panelist details: Irina (Dec 8 panel)",
-   "due": "2026-11-10"
+   "due": "2026-11-10",
+   "ids": [
+    "99ooc1PV5HhhmLZaZMje"
+   ]
   },
   {
    "title": "Upload the first weekly video and its transcript",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "ids": [
+    "GRSG95oS8lEBSKFltwFp"
+   ]
   },
   {
    "title": "Decide on the webinar Make workflow cleanup",
-   "due": "2026-12-03"
+   "due": "2026-12-03",
+   "ids": [
+    "jhUPD9FftFwYDzDJG9hK"
+   ]
   },
   {
    "title": "WalletHub award: publish the post and schedule the press release",
-   "due": "2026-12-02"
+   "due": "2026-12-02",
+   "ids": [
+    "MwoUdaI0pQXgIqN7XDLi"
+   ]
   },
   {
    "title": "Re-upload the team roster to the Compliance GPT",
-   "due": "2026-12-07"
+   "due": "2026-12-07",
+   "ids": [
+    "8wbKzwxU0u0yZxl8audX"
+   ]
   },
   {
    "title": "Manual audit: 17 GHL workflows that look broken",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "ids": [
+    "t6XyAcImKQpSycTLrZwM"
+   ]
   },
   {
    "title": "Past clients not in GHL: salvage the ones you can (47)",
-   "due": "2026-12-14"
+   "due": "2026-12-14",
+   "ids": [
+    "yJH5syOdtJNQsQMphnPM"
+   ]
   },
   {
    "title": "OneDrive cleanup: duplicates, Personal Vault, To Sort",
-   "due": "2026-12-18"
+   "due": "2026-12-18",
+   "ids": [
+    "yzkGulAgRMb5Z1dbpvxS"
+   ]
   },
   {
    "title": "Reach out to Brenda (promised after the first of the year)",
-   "due": "2027-01-05"
+   "due": "2027-01-05",
+   "ids": [
+    "a2eHWzAdAGVUpPYmtMsH"
+   ]
   }
  ],
  "appointments": [
