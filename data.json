@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:35:45Z",
+ "updated": "2026-11-30T04:43:04Z",
  "leads": {
   "month": "2026-11",
   "count": 8,
@@ -294,7 +294,13 @@
    "date": "2026-11-30",
    "sort": "10:30",
    "time": "10:30 AM",
-   "title": "Personal (to 11:15 AM)"
+   "title": "Family (to 11:15 AM)"
+  },
+  {
+   "date": "2026-11-30",
+   "sort": "13:20",
+   "time": "1:20 PM",
+   "title": "Family, marked free (to 2:30 PM)"
   },
   {
    "date": "2026-11-30",
@@ -312,7 +318,13 @@
    "date": "2026-11-30",
    "sort": "17:00",
    "time": "5:00 PM",
-   "title": "Personal (to 5:45 PM)"
+   "title": "Family (to 5:45 PM)"
+  },
+  {
+   "date": "2026-12-01",
+   "sort": "07:00",
+   "time": "7:00 AM",
+   "title": "Family"
   },
   {
    "date": "2026-12-01",
@@ -324,13 +336,13 @@
    "date": "2026-12-01",
    "sort": "13:00",
    "time": "1:00 PM",
-   "title": "Personal (to 2:00 PM)"
+   "title": "Family (to 2:00 PM)"
   },
   {
    "date": "2026-12-01",
    "sort": "17:00",
    "time": "5:00 PM",
-   "title": "Personal (to 6:00 PM)"
+   "title": "Family (to 6:00 PM)"
   }
  ]
 }
