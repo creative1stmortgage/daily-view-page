@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T04:50:56Z",
+ "updated": "2026-11-30T05:00:27Z",
  "leads": {
   "month": "2026-11",
-  "count": 8,
+  "count": 9,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in the month, owner Ryan. One test contact left out. Two of the 8 still need Lead Type and Referred By."
+  "note": "Contacts with a New Lead Created Date in the month, owner Ryan, counted in GHL."
  },
  "panel": {
   "date": "2026-12-08",
