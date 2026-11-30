@@ -26,6 +26,15 @@ a { color: var(--c0); }
 .brand img { width: 64px; height: 64px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px var(--line); }
 .brand .org { font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
 .stale { border: 1px solid var(--warn); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
+.focus { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--c0); border-radius: 10px; padding: clamp(12px, 2vw, 18px); display: grid; gap: 8px; }
+.focus .label { font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.focus .hl { font-size: clamp(24px, 4.5vw, 36px); font-weight: 600; line-height: 1.15; }
+.focus .detail { font-size: 15px; color: var(--muted); }
+.week { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); gap: 6px; margin-top: 4px; }
+.week div { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 13px; color: var(--muted); }
+.week div b { display: block; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; font-weight: 600; }
+.week div.on { border-color: var(--c0); color: var(--fg); }
+.week div.on b { color: var(--c0); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); gap: 10px; }
 .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; text-decoration: none; color: inherit; }
 .tile .label { font-size: 13px; color: var(--muted); }
@@ -85,6 +94,8 @@ details.card li { color: var(--fg); font-size: 14px; }
     <p class="muted"><span id="today"></span> · Numbers last refreshed <span id="asof">—</span>.</p>
     <div class="stale" id="stale" hidden>These numbers are more than a day old. Ask Claude to "refresh the Daily View."</div>
   </header>
+
+  <section class="focus" id="focus" hidden></section>
 
   <div class="tiles" id="tiles"></div>
 
@@ -198,6 +209,19 @@ details.card li { color: var(--fg); font-size: 14px; }
     tile('AI answers naming us', Math.round(100 * S.named / S.answers) + '%', null, S.named + ' of ' + S.answers + ' · open Sentinel', null, S.named / S.answers, S.url);
     var R = d.reviews;
     tile('Google reviews', String(R.count), 'of ' + R.target, (R.target - R.count) + ' to go for the press release · as of ' + short(R.asof), null, R.count / R.target);
+
+    var cf = d.callFocus || [];
+    if (cf.length) {
+      var wkd = fmt(todayStr, { weekday: 'short' }), F = $('focus'), now = null;
+      cf.forEach(function (c) { if (c.day === wkd) now = c; });
+      F.append(el('div', 'label', "Today's calls · " + fmt(todayStr, { weekday: 'long' })));
+      F.append(el('div', 'hl', now ? now.title : 'No call block today'));
+      if (now && now.detail) F.append(el('div', 'detail', now.detail));
+      if (!now) F.append(el('div', 'detail', 'Next: ' + cf[0].day + ', ' + cf[0].title));
+      var wk = el('div', 'week');
+      cf.forEach(function (c) { var x = el('div', c.day === wkd ? 'on' : null); x.append(el('b', null, c.day), document.createTextNode(c.title)); wk.append(x); });
+      F.append(wk); F.hidden = false;
+    }
 
     var ap = d.appointments || [];
     var apDay = function (n, label) {
