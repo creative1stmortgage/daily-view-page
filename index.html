@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Daily View | Creative 1st Mortgage</title>
+<style>
+:root {
+  color-scheme: dark;
+  --fg: #e8eaef; --muted: #9aa3b2; --bg: #12151b; --panel: #1b1f27; --line: #2c323d;
+  --ok: #4cc38a; --bad: #f2716b; --warn: #e0a04a; --c0: #5b9bff; --grid: #262b35;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; display: grid; gap: 22px; }
+h1 { font-size: 26px; font-weight: 600; margin: 0; }
+h2 { font-size: 16px; font-weight: 600; margin: 0; }
+p { margin: 0; }
+a { color: var(--c0); }
+.muted { color: var(--muted); font-size: 13px; }
+.take { font-size: 16px; max-width: 75ch; }
+.head { display: grid; gap: 8px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 64px; height: 64px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px var(--line); }
+.brand .org { font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.stale { border: 1px solid var(--warn); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; text-decoration: none; color: inherit; }
+.tile .label { font-size: 13px; color: var(--muted); }
+.tile .big { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tile .big small { font-size: 15px; font-weight: 400; color: var(--muted); }
+.track { height: 6px; background: var(--grid); border-radius: 3px; overflow: hidden; margin: 2px 0; }
+.fill { height: 100%; border-radius: 3px; background: var(--c0); }
+.bad { color: var(--bad); } .warn { color: var(--warn); } .ok { color: var(--ok); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; align-items: start; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 10px; min-width: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+ol.num { list-style: decimal; padding-left: 1.4em; }
+li .sub { display: block; color: var(--muted); font-size: 13px; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: baseline; }
+.tag { font-size: 12px; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--muted); }
+.tag.bad { border-color: var(--bad); color: var(--bad); }
+.tag.warn { border-color: var(--warn); color: var(--warn); }
+.day { display: grid; gap: 6px; }
+.day + .day { border-top: 1px solid var(--line); padding-top: 10px; }
+.day h3 { margin: 0; font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.day.today h3 { color: var(--c0); }
+.ev { display: grid; grid-template-columns: 62px 1fr; gap: 8px; }
+.ev .t { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+.ev.key { font-weight: 600; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; }
+.dot.warn { background: var(--warn); } .dot.ok { background: var(--ok); } .dot.bad { background: var(--bad); }
+details { font-size: 13px; color: var(--muted); }
+details summary { cursor: pointer; }
+details ul { margin-top: 8px; gap: 4px; }
+details.card summary { color: var(--fg); font-size: 16px; font-weight: 600; }
+details.card li { color: var(--fg); font-size: 14px; }
+.err { color: var(--bad); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="brand">
+      <img src="logo.png" alt="Creative 1st Mortgage logo" width="64" height="64">
+      <div><div class="org">Creative 1st Mortgage</div><h1>Daily View</h1></div>
+    </div>
+    <p class="take" id="take">Loading…</p>
+    <p class="muted"><span id="today"></span> · Numbers last refreshed <span id="asof">—</span>.</p>
+    <div class="stale" id="stale" hidden>These numbers are more than a day old. Ask Claude to "refresh the Daily View."</div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="cols">
+    <section class="card"><h2>Next 7 days</h2><div id="events"></div></section>
+    <div style="display:grid;gap:12px">
+      <section class="card"><h2>This week's top 3</h2><ol class="num" id="top3"></ol></section>
+      <section class="card"><h2>Leads that need attention</h2><ul id="leads"></ul></section>
+      <section class="card"><h2>Realtor follow-ups</h2><ul id="realtor"></ul></section>
+    </div>
+  </div>
+
+  <div class="cols">
+    <section class="card"><h2>Decisions only you can make</h2><ol class="num" id="decisions"></ol></section>
+    <section class="card"><h2>System watch</h2><ul id="watch"></ul><p class="muted">From the Second Brain's project notes, not a live monitor.</p></section>
+  </div>
+
+  <details class="card" id="taskbox"><summary id="tasksum">Your open GHL tasks</summary><ul id="tasks"></ul></details>
+
+  <details>
+    <summary>How these numbers are counted</summary>
+    <ul>
+      <li>Leads: contacts whose New Lead Created Date falls in the month, owner Ryan, counted in GHL. Test contacts are left out.</li>
+      <li>Tasks: open GHL tasks assigned to Ryan. Overdue and due-today are worked out from today's date each time the page opens.</li>
+      <li>AI visibility: the newest Sentinel run (30 questions on ChatGPT, Gemini and Perplexity).</li>
+      <li>Google reviews: the last count on record, not a live count.</li>
+      <li>No borrower names appear here. Open GHL for the names.</li>
+      <li>The countdowns move on their own. Everything else changes only when Claude refreshes the page.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  var TZ = 'America/New_York';
+  var todayStr = new Date().toLocaleDateString('en-CA', { timeZone: TZ });
+  var toDay = function (s) { var p = s.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 864e5; };
+  var diff = function (s) { return toDay(s) - toDay(todayStr); };
+  var fmt = function (s, opt) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString('en-US', Object.assign({ timeZone: 'UTC' }, opt)); };
+  var short = function (s) { return fmt(s, { month: 'numeric', day: 'numeric' }); };
+  var plural = function (n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); };
+  var inDays = function (n) { return n < 0 ? 'done' : n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n + ' days'; };
+
+  fetch('data.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(draw).catch(function () {
+    $('take').textContent = 'The Daily View did not load. Refresh the page to try again.';
+    $('take').className = 'take err';
+  });
+
+  function dueTag(due) {
+    if (!due) return null;
+    var n = diff(due);
+    if (n < 0) return el('span', 'tag bad', 'overdue since ' + short(due));
+    if (n === 0) return el('span', 'tag warn', 'due today');
+    return el('span', 'tag', 'due ' + short(due));
+  }
+
+  function tile(label, big, small, sub, cls, bar, href) {
+    var t = el(href ? 'a' : 'div', 'tile');
+    if (href) { t.href = href; t.target = '_blank'; t.rel = 'noopener'; }
+    t.append(el('div', 'label', label));
+    var b = el('div', 'big' + (cls ? ' ' + cls : ''), big);
+    if (small) { b.append(' ', el('small', null, small)); }
+    t.append(b);
+    if (bar != null) { var tr = el('div', 'track'), f = el('div', 'fill'); f.style.width = Math.min(100, Math.round(100 * bar)) + '%'; tr.append(f); t.append(tr); }
+    t.append(el('div', 'muted', sub));
+    $('tiles').append(t);
+  }
+
+  function list(id, items) {
+    items.forEach(function (it) {
+      var li = el('li'), row = el('div', 'row');
+      var main = el('div', null, it.text);
+      if (it.where) main.append(el('span', 'sub', it.where));
+      row.append(main);
+      var tag = dueTag(it.due); if (tag) row.append(tag);
+      li.append(row); $(id).append(li);
+    });
+  }
+
+  function draw(d) {
+    $('today').textContent = fmt(todayStr, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    var up = new Date(d.updated);
+    $('asof').textContent = up.toLocaleString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
+    if (Date.now() - up.getTime() > 36 * 36e5) $('stale').hidden = false;
+
+    var overdue = 0, dueToday = 0, open = 0;
+    d.tasks.forEach(function (t) { var n = t.n || 1, x = diff(t.due); open += n; if (x < 0) overdue += n; else if (x === 0) dueToday += n; });
+
+    var L = d.leads, monthName = fmt(L.month + '-01', { month: 'long' });
+    var sameMonth = todayStr.slice(0, 7) === L.month;
+    var p = L.month.split('-'), daysInMonth = new Date(Date.UTC(+p[0], +p[1], 0)).getUTCDate();
+    var left = sameMonth ? daysInMonth - +todayStr.slice(8) : 0;
+    var pd = diff(d.panel.date), wd = diff(d.webinar.date);
+
+    var bits = [L.count + ' leads in ' + monthName + ' against a target of ' + L.target + '.'];
+    bits.push(overdue ? plural(overdue, 'GHL task') + (overdue === 1 ? ' is' : ' are') + ' overdue and ' + dueToday + (dueToday === 1 ? ' is' : ' are') + ' due today.' : dueToday ? plural(dueToday, 'GHL task') + ' due today, none overdue.' : 'No GHL tasks are overdue or due today.');
+    if (pd >= 0) bits.push('The panel is ' + (pd === 0 ? 'today' : pd === 1 ? 'tomorrow' : 'in ' + pd + ' days') + ' with ' + d.panel.confirmed + ' of ' + d.panel.wanted + ' panelists confirmed.');
+    $('take').textContent = bits.join(' ');
+
+    tile('Leads, ' + monthName, String(L.count), 'of ' + L.target, sameMonth ? plural(left, 'day') + ' left in the month' : 'final count for ' + monthName, null, L.count / L.target);
+    tile('Your GHL tasks', String(overdue), 'overdue', dueToday + ' due today · ' + open + ' open', overdue ? 'bad' : 'ok');
+    if (wd >= 0) tile('Dec 2 webinar', inDays(wd), null, fmt(d.webinar.date, { weekday: 'short', month: 'short', day: 'numeric' }) + ', ' + d.webinar.time, wd <= 1 ? 'warn' : null);
+    if (pd >= 0) tile('AI Realtor Panel', inDays(pd), null, d.panel.confirmed + ' of ' + d.panel.wanted + ' panelists confirmed', d.panel.confirmed < d.panel.wanted ? 'warn' : null, d.panel.confirmed / d.panel.wanted);
+    var S = d.sentinel;
+    tile('AI answers naming us', Math.round(100 * S.named / S.answers) + '%', null, S.named + ' of ' + S.answers + ' · open Sentinel', null, S.named / S.answers, S.url);
+    var R = d.reviews;
+    tile('Google reviews', String(R.count), 'of ' + R.target, (R.target - R.count) + ' to go for the press release · as of ' + short(R.asof), null, R.count / R.target);
+
+    var days = {};
+    d.events.forEach(function (e) { var n = diff(e.date); if (n >= 0 && n <= 7) (days[e.date] = days[e.date] || []).push(e); });
+    var keys = Object.keys(days).sort();
+    if (!keys.length) $('events').append(el('p', 'muted', 'Nothing dated in the next 7 days.'));
+    keys.forEach(function (k) {
+      var n = diff(k), box = el('div', 'day' + (n === 0 ? ' today' : ''));
+      box.append(el('h3', null, (n === 0 ? 'Today · ' : n === 1 ? 'Tomorrow · ' : '') + fmt(k, { weekday: 'short', month: 'short', day: 'numeric' })));
+      days[k].forEach(function (e) { var r = el('div', 'ev' + (e.key ? ' key' : '')); r.append(el('div', 't', e.time || '·'), el('div', null, e.title)); box.append(r); });
+      $('events').append(box);
+    });
+
+    d.top3.forEach(function (t) { var li = el('li', null, t.title); li.append(el('span', 'sub', t.next)); $('top3').append(li); });
+    list('leads', d.leadsAttention);
+    list('realtor', d.realtor);
+    d.decisions.forEach(function (t) { $('decisions').append(el('li', null, t)); });
+    d.watch.forEach(function (w) { var li = el('li'); li.append(el('span', 'dot ' + w.level), document.createTextNode(w.text)); $('watch').append(li); });
+
+    $('tasksum').textContent = 'Your open GHL tasks (' + open + '): ' + overdue + ' overdue, ' + dueToday + ' due today';
+    d.tasks.slice().sort(function (a, b) { return a.due < b.due ? -1 : 1; }).forEach(function (t) {
+      var li = el('li'), row = el('div', 'row');
+      row.append(el('div', null, t.title)); row.append(dueTag(t.due));
+      li.append(row); $('tasks').append(li);
+    });
+  }
+})();
+</script>
+</body>
+</html>

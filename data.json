@@ -1,0 +1,280 @@
+{
+ "updated": "2026-11-30T04:14:32Z",
+ "leads": {
+  "month": "2026-11",
+  "count": 8,
+  "target": 30,
+  "note": "Contacts with a New Lead Created Date in the month, owner Ryan. One test contact left out. Two of the 8 still need Lead Type and Referred By."
+ },
+ "panel": {
+  "date": "2026-12-08",
+  "confirmed": 2,
+  "wanted": 4
+ },
+ "webinar": {
+  "date": "2026-12-02",
+  "time": "2 PM ET"
+ },
+ "sentinel": {
+  "named": 28,
+  "answers": 90,
+  "asof": "2026-11-29",
+  "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
+ },
+ "reviews": {
+  "count": 135,
+  "target": 150,
+  "asof": "2026-11-29"
+ },
+ "top3": [
+  {
+   "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
+   "next": "Land the last two panelists. Every DM through 12/7 is about the panel."
+  },
+  {
+   "title": "Dec 2 webinar: Getting Found in AI Search, 2 PM ET",
+   "next": "Last-call email goes Tue 12/1 at 10 AM, after Claude checks the recipients."
+  },
+  {
+   "title": "Daily Realtor outreach",
+   "next": "Give Go Getter the one daily yes. You do friend requests, replies and LinkedIn."
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "title": "Monday update: confirm this week's focus with Claude"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "title": "Meet Heather (panelist #2), then send her details email"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10 AM",
+   "title": "Panel invite email sends to the remaining agents"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "1:40 PM",
+   "title": "STALL reel goes live; Claude locks its DM workflow"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "9 AM",
+   "title": "Claude checks the webinar last-call recipients"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10 AM",
+   "title": "Webinar last-call email sends"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "",
+   "title": "Webinar last call posts in the Agent Accelerator Facebook group"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "1:40 PM",
+   "title": "SWAPS reel goes live"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "1:40 PM",
+   "title": "LEAKS reel goes live"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2 PM",
+   "title": "WEBINAR: Getting Found in AI Search",
+   "key": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After",
+   "title": "Publish the WalletHub award post and schedule the press release (GHL task has the steps)"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "",
+   "title": "Heather's reply on panelist details is due"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "9 AM",
+   "title": "WalletHub press release goes out"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "title": "Monthly brain check; re-upload the team roster to the Compliance GPT"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:45 AM",
+   "title": "AI REALTOR PANEL: panelists arrive 10:45, doors 11 AM, Strategic Roofing, Largo",
+   "key": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "",
+   "title": "Past clients not in GHL: salvage task due"
+  }
+ ],
+ "leadsAttention": [
+  {
+   "text": "2 new leads came in through ARIVE and still need Lead Type and Referred By",
+   "where": "GHL tasks",
+   "due": "2026-11-30"
+  },
+  {
+   "text": "1 borrower follow-up on a new build is waiting on you",
+   "where": "GHL task",
+   "due": "2026-11-18"
+  },
+  {
+   "text": "158 people on the lead revival call list (back seat to the panel this week)",
+   "where": "GHL smart list",
+   "due": ""
+  }
+ ],
+ "realtor": [
+  {
+   "text": "Send Roy the AI Audit he asked for",
+   "where": "GHL task",
+   "due": "2026-11-20"
+  },
+  {
+   "text": "Call the 27 webinar registrants: panel invite first",
+   "where": "GHL smart list",
+   "due": "2026-11-17"
+  },
+  {
+   "text": "Touch base with Christopher (asked for the early panel invite)",
+   "where": "GHL task",
+   "due": "2026-11-30"
+  },
+  {
+   "text": "Send Irina her panelist details and confirm how to reach her",
+   "where": "GHL task",
+   "due": "2026-11-10"
+  }
+ ],
+ "decisions": [
+  "AE-155 (intent to proceed article, graded YELLOW): publish, fix or drop?",
+  "GO! Coaching: December is your last month. Renew lower, or leave? Capture the coursework first?",
+  "Instinct (WhatsApp bot): give it a defined scope or retire it?",
+  "Go Getter: try Adam by hand (Simple Daily row).",
+  "Webinar Make workflow cleanup: decide Thu 12/3, after the webinar.",
+  "Make account housekeeping: still TBD.",
+  "Past-client cleanup: which of the 47 can you reach? (due 12/14)"
+ ],
+ "watch": [
+  {
+   "level": "warn",
+   "text": "Make webinar path: cleanup still open. Dec 2 is its first real test."
+  },
+  {
+   "level": "warn",
+   "text": "Make weekly video path: never tested. No weekly video recorded yet."
+  },
+  {
+   "level": "warn",
+   "text": "Playbook markup from Jason and Natalie: waiting since 11/8."
+  },
+  {
+   "level": "ok",
+   "text": "Authority Engine: on at about 3 drafts a week. Review mid-December."
+  },
+  {
+   "level": "ok",
+   "text": "Daily outreach: 6 AM pick runs Mon to Sat, Go Getter sends at 9 AM."
+  }
+ ],
+ "tasks": [
+  {
+   "title": "New leads through ARIVE: fill in Lead Type and Referred By (2 leads, 1 test contact)",
+   "due": "2026-11-30",
+   "n": 3
+  },
+  {
+   "title": "Touch base with Christopher",
+   "due": "2026-11-30"
+  },
+  {
+   "title": "Update the Maxam Mortgage sub-account (for Claude)",
+   "due": "2026-11-23"
+  },
+  {
+   "title": "Send Roy his AI Audit",
+   "due": "2026-11-20"
+  },
+  {
+   "title": "Load GO! Coaching material for December's package",
+   "due": "2026-12-11"
+  },
+  {
+   "title": "Borrower follow-up: new build completion (name in GHL)",
+   "due": "2026-11-18"
+  },
+  {
+   "title": "Call the 27 webinar registrants: panel invite first",
+   "due": "2026-11-17"
+  },
+  {
+   "title": "Record the buy-before-you-sell voice memo",
+   "due": "2026-12-14"
+  },
+  {
+   "title": "Playbook markup with Jason, Natalie and Zac",
+   "due": "2026-12-11"
+  },
+  {
+   "title": "Drop one past ChatGPT promo pack into the Second Brain",
+   "due": "2026-12-11"
+  },
+  {
+   "title": "Blog settings: confirm them, then open a GHL ticket",
+   "due": "2026-11-14"
+  },
+  {
+   "title": "Panelist details: Irina (Dec 8 panel)",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Upload the first weekly video and its transcript",
+   "due": "2026-12-11"
+  },
+  {
+   "title": "Decide on the webinar Make workflow cleanup",
+   "due": "2026-12-03"
+  },
+  {
+   "title": "WalletHub award: publish the post and schedule the press release",
+   "due": "2026-12-02"
+  },
+  {
+   "title": "Re-upload the team roster to the Compliance GPT",
+   "due": "2026-12-07"
+  },
+  {
+   "title": "Manual audit: 17 GHL workflows that look broken",
+   "due": "2026-12-11"
+  },
+  {
+   "title": "Past clients not in GHL: salvage the ones you can (47)",
+   "due": "2026-12-14"
+  },
+  {
+   "title": "OneDrive cleanup: duplicates, Personal Vault, To Sort",
+   "due": "2026-12-18"
+  },
+  {
+   "title": "Reach out to Brenda (promised after the first of the year)",
+   "due": "2027-01-05"
+  }
+ ]
+}
