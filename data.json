@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T10:20:28Z",
+ "updated": "2026-12-01T10:20:58Z",
  "leads": {
-  "month": "2026-11",
-  "count": 9,
+  "month": "2026-12",
+  "count": 0,
   "target": 30,
   "note": "Contacts with a New Lead Created Date in the month, owner Ryan, counted in GHL. Test contacts left out."
  },
@@ -29,33 +29,18 @@
  "top3": [
   {
    "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
-   "next": "Land the last two panelists. Every DM through 12/7 is about the panel."
+   "next": "Two more panelists needed. Candidate meetings today at 2 PM and 3:30 PM, and Wed at 3 PM."
   },
   {
-   "title": "Dec 2 webinar: Getting Found in AI Search, 2 PM ET",
-   "next": "Last-call email goes Tue 12/1 at 10 AM, after Claude checks the recipients."
+   "title": "Dec 2 webinar: Getting Found in AI Search, Wed 2 PM ET",
+   "next": "Last-call email goes today at 10 AM, after Claude checks the recipients at 9 AM."
   },
   {
-   "title": "Daily Realtor outreach",
-   "next": "Give Go Getter the one daily yes. You do friend requests, replies and LinkedIn."
+   "title": "Calls that can become loans",
+   "next": "The lead revival list (158), the 27 webinar registrants, and the new-build borrower follow-up."
   }
  ],
  "events": [
-  {
-   "date": "2026-11-30",
-   "time": "",
-   "title": "Monday update: confirm this week's focus with Claude"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10 AM",
-   "title": "Panel invite email sends to the remaining agents"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "1:40 PM",
-   "title": "STALL reel goes live; Claude locks its DM workflow"
-  },
   {
    "date": "2026-12-01",
    "time": "9 AM",
@@ -77,6 +62,16 @@
    "title": "SWAPS reel goes live"
   },
   {
+   "date": "2026-12-01",
+   "time": "2 PM",
+   "title": "Meet Mike (panelist candidate)"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "3:30 PM",
+   "title": "Meet Victoria (panelist candidate)"
+  },
+  {
    "date": "2026-12-02",
    "time": "1:40 PM",
    "title": "LEAKS reel goes live"
@@ -86,6 +81,11 @@
    "time": "2 PM",
    "title": "WEBINAR: Getting Found in AI Search",
    "key": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "3 PM",
+   "title": "Meet Sam (panelist candidate)"
   },
   {
    "date": "2026-12-02",
@@ -108,6 +108,16 @@
    "title": "Meet Heather (panelist #2)"
   },
   {
+   "date": "2026-12-03",
+   "time": "",
+   "title": "Decide on the webinar Make workflow cleanup"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "title": "Target: panelists 3 and 4 confirmed"
+  },
+  {
    "date": "2026-12-07",
    "time": "",
    "title": "Monthly brain check; re-upload the team roster to the Compliance GPT"
@@ -126,14 +136,19 @@
  ],
  "leadsAttention": [
   {
-   "text": "2 new leads came in through ARIVE and still need Lead Type and Referred By",
-   "where": "GHL tasks",
-   "due": "2026-11-30"
-  },
-  {
    "text": "1 borrower follow-up on a new build is waiting on you",
    "where": "GHL task",
    "due": "2026-11-18"
+  },
+  {
+   "text": "1 borrower is pre-approved: call the buyer's agent",
+   "where": "GHL task",
+   "due": "2026-11-30"
+  },
+  {
+   "text": "1 call to the person who referred a new lead",
+   "where": "GHL task",
+   "due": "2026-12-01"
   },
   {
    "text": "158 people on the lead revival call list (back seat to the panel this week)",
@@ -143,34 +158,24 @@
  ],
  "realtor": [
   {
-   "text": "Send Roy the AI Audit he asked for",
-   "where": "GHL task",
-   "due": "2026-11-20"
-  },
-  {
    "text": "Call the 27 webinar registrants: panel invite first",
    "where": "GHL smart list",
    "due": "2026-11-17"
   },
   {
-   "text": "Touch base with Christopher (asked for the early panel invite)",
+   "text": "Reach out to Brenda (promised after the first of the year)",
    "where": "GHL task",
-   "due": "2026-11-30"
-  },
-  {
-   "text": "Send Irina her panelist details and confirm how to reach her",
-   "where": "GHL task",
-   "due": "2026-11-10"
+   "due": "2027-01-05"
   }
  ],
  "decisions": [
-  "AE-155 (intent to proceed article, graded YELLOW): publish, fix or drop?",
-  "GO! Coaching: December is your last month. Renew lower, or leave? Capture the coursework first?",
-  "Instinct (WhatsApp bot): give it a defined scope or retire it?",
-  "Go Getter: try Adam by hand (Simple Daily row).",
+  "Scout's social posts: review the 11/30 set (the 11/24 set was never loaded).",
+  "GO! Coaching: December is your last month. Renew lower, or leave?",
+  "Past-client cleanup: which of the 47 can you reach? (due 12/14)",
   "Webinar Make workflow cleanup: decide Thu 12/3, after the webinar.",
-  "Make account housekeeping: still TBD.",
-  "Past-client cleanup: which of the 47 can you reach? (due 12/14)"
+  "Authority Engine: your 2 to 3 sentence take on the St. Pete affordability topic.",
+  "Reels: the two 72-hour reads need your numbers.",
+  "On hold: Instinct's scope, a site footer question, and Make account housekeeping."
  ],
  "watch": [
   {
@@ -196,20 +201,17 @@
  ],
  "tasks": [
   {
-   "title": "New leads through ARIVE: fill in Lead Type and Referred By (2 leads, 1 test contact)",
-   "due": "2026-11-30",
-   "n": 3,
+   "title": "Call the person who referred a new lead (name in GHL)",
+   "due": "2026-12-01",
    "ids": [
-    "D0VN7GuEWHDXauqq9SP9",
-    "QKjzj8mH0JJ5wlVB89Xm",
-    "kiFiCJpOSpVdPKoJbyPj"
+    "zlaUSb0l6ukZ3Pu2bdFl"
    ]
   },
   {
-   "title": "Touch base with Christopher",
+   "title": "Borrower pre-approved: call the buyer's agent (names in GHL)",
    "due": "2026-11-30",
    "ids": [
-    "hOafW02FjCn5WS08QGvm"
+    "BjVklquKCq6IBFgPrOCE"
    ]
   },
   {
@@ -217,20 +219,6 @@
    "due": "2026-11-23",
    "ids": [
     "GaGbThWSyH6n44LGeeb4"
-   ]
-  },
-  {
-   "title": "Send Roy his AI Audit",
-   "due": "2026-11-20",
-   "ids": [
-    "3b33HbZ8U3ksoyapKgRb"
-   ]
-  },
-  {
-   "title": "Load GO! Coaching material for December's package",
-   "due": "2026-12-11",
-   "ids": [
-    "eUHnwfjMFcUuRuZ6JIjs"
    ]
   },
   {
@@ -248,10 +236,31 @@
    ]
   },
   {
-   "title": "Record the buy-before-you-sell voice memo",
-   "due": "2026-12-14",
+   "title": "Blog settings: confirm them, then open a GHL ticket",
+   "due": "2026-11-14",
    "ids": [
-    "tv6JqssJmBQ3PSiQTq1f"
+    "e4vFHVtbDK88E2QNOtjh"
+   ]
+  },
+  {
+   "title": "WalletHub award: publish the post and schedule the press release",
+   "due": "2026-12-02",
+   "ids": [
+    "MwoUdaI0pQXgIqN7XDLi"
+   ]
+  },
+  {
+   "title": "Decide on the webinar Make workflow cleanup",
+   "due": "2026-12-03",
+   "ids": [
+    "jhUPD9FftFwYDzDJG9hK"
+   ]
+  },
+  {
+   "title": "Load GO! Coaching material for December's package",
+   "due": "2026-12-11",
+   "ids": [
+    "eUHnwfjMFcUuRuZ6JIjs"
    ]
   },
   {
@@ -269,20 +278,6 @@
    ]
   },
   {
-   "title": "Blog settings: confirm them, then open a GHL ticket",
-   "due": "2026-11-14",
-   "ids": [
-    "e4vFHVtbDK88E2QNOtjh"
-   ]
-  },
-  {
-   "title": "Panelist details: Irina (Dec 8 panel)",
-   "due": "2026-11-10",
-   "ids": [
-    "99ooc1PV5HhhmLZaZMje"
-   ]
-  },
-  {
    "title": "Upload the first weekly video and its transcript",
    "due": "2026-12-11",
    "ids": [
@@ -290,31 +285,17 @@
    ]
   },
   {
-   "title": "Decide on the webinar Make workflow cleanup",
-   "due": "2026-12-03",
-   "ids": [
-    "jhUPD9FftFwYDzDJG9hK"
-   ]
-  },
-  {
-   "title": "WalletHub award: publish the post and schedule the press release",
-   "due": "2026-12-02",
-   "ids": [
-    "MwoUdaI0pQXgIqN7XDLi"
-   ]
-  },
-  {
-   "title": "Re-upload the team roster to the Compliance GPT",
-   "due": "2026-12-07",
-   "ids": [
-    "8wbKzwxU0u0yZxl8audX"
-   ]
-  },
-  {
    "title": "Manual audit: 17 GHL workflows that look broken",
    "due": "2026-12-11",
    "ids": [
     "t6XyAcImKQpSycTLrZwM"
+   ]
+  },
+  {
+   "title": "Record the buy-before-you-sell voice memo",
+   "due": "2026-12-14",
+   "ids": [
+    "tv6JqssJmBQ3PSiQTq1f"
    ]
   },
   {
@@ -341,46 +322,16 @@
  ],
  "appointments": [
   {
-   "date": "2026-11-30",
-   "sort": "09:00",
-   "time": "9:00 am - 9:30 am",
-   "title": "Start Claude video editing (freeze ends)"
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "10:30",
-   "time": "10:30 am - 11:15 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "13:20",
-   "time": "1:20 pm - 2:30 pm",
-   "title": "Family, marked free"
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "14:00",
-   "time": "2:00 pm - 2:30 pm",
-   "title": "30 Minute Call with Matthew (Realtor)"
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "17:00",
-   "time": "5:00 pm - 5:45 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-01",
    "sort": "07:00",
    "time": "7:00 am",
    "title": "Family"
+  },
+  {
+   "date": "2026-12-01",
+   "sort": "09:00",
+   "time": "9:00 am - 9:15 am",
+   "title": "Schedule the Dec 2 webinar last-call email in GHL"
   },
   {
    "date": "2026-12-01",
@@ -396,8 +347,68 @@
   },
   {
    "date": "2026-12-01",
+   "sort": "14:00",
+   "time": "2:00 pm - 2:30 pm",
+   "title": "30 Minute Call with Mike (Realtor)"
+  },
+  {
+   "date": "2026-12-01",
+   "sort": "16:15",
+   "time": "4:15 pm - 4:45 pm",
+   "title": "Initial Mortgage Consult (name in GHL)"
+  },
+  {
+   "date": "2026-12-01",
    "sort": "17:00",
    "time": "5:00 pm - 6:00 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "07:00",
+   "time": "7:00 am",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "14:00",
+   "time": "2:00 pm - 3:00 pm",
+   "title": "Webinar How to Get Found In AI Search"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "15:00",
+   "time": "3:00 pm - 3:30 pm",
+   "title": "30 Minute Call with Sam (Realtor)"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "15:30",
+   "time": "3:30 pm - 4:00 pm",
+   "title": "WalletHub award: publish website post + buy/schedule EIN release"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "16:15",
+   "time": "4:15 pm - 5:15 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "17:30",
+   "time": "5:30 pm - 6:15 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-02",
+   "sort": "18:30",
+   "time": "6:30 pm - 8:00 pm",
    "title": "Family"
   }
  ],
