@@ -391,5 +391,15 @@
    "day": "Fri",
    "title": "Realtor Focus Calls"
   }
+ ],
+ "bots": [
+  {
+   "bot": "Constraint",
+   "text": "First finding is ready for your okay before it goes to Core Four (it's about follow-up on leads already in hand)."
+  },
+  {
+   "bot": "Chief of Staff",
+   "text": "Live as of 12/2. Tell it an order in Claude and every bot reads it before its next run."
+  }
  ]
 }

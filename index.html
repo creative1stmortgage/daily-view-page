@@ -115,6 +115,8 @@ details.card li { color: var(--fg); font-size: 14px; }
 
   <section class="focus" id="focus" hidden></section>
 
+  <section class="card" id="botsbox" hidden><h2>From the bots</h2><ul id="bots"></ul><p class="muted" id="botsnote"></p></section>
+
   <div class="tiles" id="tiles"></div>
 
   <div class="cols">
@@ -323,6 +325,12 @@ details.card li { color: var(--fg); font-size: 14px; }
     d.top3.forEach(function (t) { var li = el('li'), x = el('div', null, t.title); x.append(el('span', 'sub', t.next)); li.append(ck('3|' + t.title, x)); $('top3').append(li); });
     list('leads', d.leadsAttention);
     list('realtor', d.realtor);
+    var bots = d.bots || [];
+    if (bots.length) {
+      $('botsbox').hidden = false;
+      bots.forEach(function (x) { var li = el('li'), t = el('div', null, ''); t.append(el('strong', null, x.bot + ': ')); t.append(document.createTextNode(x.text)); li.append(ck('b|' + x.bot + '|' + x.text, t)); $('bots').append(li); });
+      $('botsnote').textContent = 'From the Chief of Staff, at the last refresh. Talk to it in Claude to give the bots an order.';
+    }
     d.decisions.forEach(function (t) { var li = el('li'); li.append(ck('d|' + t, el('div', null, t))); $('decisions').append(li); });
     d.watch.forEach(function (w) { var li = el('li'); li.append(el('span', 'dot ' + w.level), document.createTextNode(w.text)); $('watch').append(li); });
 
