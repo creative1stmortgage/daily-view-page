@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T10:13:11Z",
+ "updated": "2026-12-02T19:51:30Z",
  "leads": {
   "month": "2026-12",
   "count": 0,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. None so far; test contacts would be left out."
+  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. None for Ryan so far (2 December leads went to other loan officers); test contacts would be left out."
  },
  "panel": {
   "date": "2026-12-08",
@@ -29,7 +29,7 @@
  "top3": [
   {
    "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
-   "next": "Mike is panelist #3. Meet Sam today at 3 PM (expected #4) and Heather Thu at 1 PM. Waiting on Heather's and Sam's details."
+   "next": "Mike is panelist #3. Meet Heather Thu 12/3 at 1 PM and Sam Fri 12/4 at noon (moved; expected #4). Waiting on Heather's and Sam's details."
   },
   {
    "title": "Dec 2 webinar: Getting Found in AI Search, today 2 PM ET",
@@ -51,11 +51,6 @@
    "time": "2 PM",
    "title": "WEBINAR: Getting Found in AI Search",
    "key": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "3 PM",
-   "title": "Meet Sam (panelist candidate)"
   },
   {
    "date": "2026-12-02",
@@ -91,6 +86,11 @@
    "date": "2026-12-04",
    "time": "",
    "title": "Target: panelists 3 and 4 confirmed"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12 PM",
+   "title": "Meet Sam (panelist candidate, moved from Wed)"
   },
   {
    "date": "2026-12-07",
@@ -292,12 +292,6 @@
   },
   {
    "date": "2026-12-02",
-   "sort": "15:00",
-   "time": "3:00 pm - 3:30 pm",
-   "title": "30 Minute Call with Sam (Realtor)"
-  },
-  {
-   "date": "2026-12-02",
    "sort": "15:30",
    "time": "3:30 pm - 4:00 pm",
    "title": "WalletHub award: publish website post + buy/schedule EIN release"
@@ -395,7 +389,7 @@
  "bots": [
   {
    "bot": "Constraint",
-   "text": "This week's finding went to Zac and Natalie 12/2: follow-up on open files. Replies due Fri 12/4."
+   "text": "This week's finding went to The Core Four chat 12/2: follow-up on open files. Zac and Natalie confirm or push back by Fri 12/4."
   },
   {
    "bot": "Chief of Staff",
