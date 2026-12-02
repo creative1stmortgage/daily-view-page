@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T10:20:58Z",
+ "updated": "2026-12-02T10:13:11Z",
  "leads": {
   "month": "2026-12",
   "count": 0,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in the month, owner Ryan, counted in GHL. Test contacts left out."
+  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. None so far; test contacts would be left out."
  },
  "panel": {
   "date": "2026-12-08",
-  "confirmed": 2,
+  "confirmed": 3,
   "wanted": 4
  },
  "webinar": {
@@ -16,7 +16,7 @@
   "time": "2 PM ET"
  },
  "sentinel": {
-  "named": 28,
+  "named": 29,
   "answers": 90,
   "asof": "2026-11-30",
   "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
@@ -29,48 +29,18 @@
  "top3": [
   {
    "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
-   "next": "Two more panelists needed. Candidate meetings today at 2 PM and 3:30 PM, and Wed at 3 PM."
+   "next": "Mike is panelist #3. Meet Sam today at 3 PM (expected #4) and Heather Thu at 1 PM. Waiting on Heather's and Sam's details."
   },
   {
-   "title": "Dec 2 webinar: Getting Found in AI Search, Wed 2 PM ET",
-   "next": "Last-call email goes today at 10 AM, after Claude checks the recipients at 9 AM."
+   "title": "Dec 2 webinar: Getting Found in AI Search, today 2 PM ET",
+   "next": "After it: publish the WalletHub post. Same deck goes to Living Vogue (Sarasota) Thu 3 PM."
   },
   {
    "title": "Calls that can become loans",
-   "next": "The lead revival list (158), the 27 webinar registrants, and the new-build borrower follow-up."
+   "next": "The lead revival list (158), Roy's AI Audit, the 27 webinar registrants, and the new-build borrower follow-up."
   }
  ],
  "events": [
-  {
-   "date": "2026-12-01",
-   "time": "9 AM",
-   "title": "Claude checks the webinar last-call recipients"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10 AM",
-   "title": "Webinar last-call email sends"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "",
-   "title": "Webinar last call posts in the Agent Accelerator Facebook group"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "1:40 PM",
-   "title": "SWAPS reel goes live"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "2 PM",
-   "title": "Meet Mike (panelist candidate)"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "3:30 PM",
-   "title": "Meet Victoria (panelist candidate)"
-  },
   {
    "date": "2026-12-02",
    "time": "1:40 PM",
@@ -95,7 +65,7 @@
   {
    "date": "2026-12-02",
    "time": "",
-   "title": "Heather's reply on panelist details is due"
+   "title": "Heather's and Sam's panelist details are due"
   },
   {
    "date": "2026-12-03",
@@ -106,6 +76,11 @@
    "date": "2026-12-03",
    "time": "1 PM",
    "title": "Meet Heather (panelist #2)"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "3 PM",
+   "title": "Present the AI search deck to Living Vogue (Sarasota)"
   },
   {
    "date": "2026-12-03",
@@ -139,16 +114,6 @@
    "text": "1 borrower follow-up on a new build is waiting on you",
    "where": "GHL task",
    "due": "2026-11-18"
-  },
-  {
-   "text": "1 borrower is pre-approved: call the buyer's agent",
-   "where": "GHL task",
-   "due": "2026-11-30"
-  },
-  {
-   "text": "1 call to the person who referred a new lead",
-   "where": "GHL task",
-   "due": "2026-12-01"
   },
   {
    "text": "158 people on the lead revival call list (back seat to the panel this week)",
@@ -200,20 +165,6 @@
   }
  ],
  "tasks": [
-  {
-   "title": "Call the person who referred a new lead (name in GHL)",
-   "due": "2026-12-01",
-   "ids": [
-    "zlaUSb0l6ukZ3Pu2bdFl"
-   ]
-  },
-  {
-   "title": "Borrower pre-approved: call the buyer's agent (names in GHL)",
-   "due": "2026-11-30",
-   "ids": [
-    "BjVklquKCq6IBFgPrOCE"
-   ]
-  },
   {
    "title": "Update the Maxam Mortgage sub-account (for Claude)",
    "due": "2026-11-23",
@@ -322,48 +273,6 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-01",
-   "sort": "07:00",
-   "time": "7:00 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "09:00",
-   "time": "9:00 am - 9:15 am",
-   "title": "Schedule the Dec 2 webinar last-call email in GHL"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "13:00",
-   "time": "1:00 pm - 2:00 pm",
-   "title": "Family, marked free"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "14:00",
-   "time": "2:00 pm - 2:30 pm",
-   "title": "30 Minute Call with Mike (Realtor)"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "16:15",
-   "time": "4:15 pm - 4:45 pm",
-   "title": "Initial Mortgage Consult (name in GHL)"
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "17:00",
-   "time": "5:00 pm - 6:00 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-02",
    "sort": "07:00",
    "time": "7:00 am",
@@ -409,6 +318,54 @@
    "date": "2026-12-02",
    "sort": "18:30",
    "time": "6:30 pm - 8:00 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "07:00",
+   "time": "7:00 am",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "09:00",
+   "time": "9:00 am - 9:45 am",
+   "title": "WalletHub award: send day (outlets + social)"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "09:40",
+   "time": "9:40 am - 5:10 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "12:00",
+   "time": "12:00 pm - 12:30 pm",
+   "title": "30 Minute Call with Irina (Realtor)"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "13:00",
+   "time": "1:00 pm - 1:30 pm",
+   "title": "30 Minute Call with Heather (Realtor)"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "15:00",
+   "time": "3:00 pm - 4:00 pm",
+   "title": "Present Get Found In AI Search to Living Vogue"
+  },
+  {
+   "date": "2026-12-03",
+   "sort": "19:00",
+   "time": "7:00 pm - 8:00 pm",
    "title": "Family"
   }
  ],
