@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:51:30Z",
+ "updated": "2026-12-03T11:15:08Z",
  "leads": {
   "month": "2026-12",
   "count": 0,
@@ -32,8 +32,8 @@
    "next": "Mike is panelist #3. Meet Heather Thu 12/3 at 1 PM and Sam Fri 12/4 at noon (moved; expected #4). Waiting on Heather's and Sam's details."
   },
   {
-   "title": "Dec 2 webinar: Getting Found in AI Search, today 2 PM ET",
-   "next": "After it: publish the WalletHub post. Same deck goes to Living Vogue (Sarasota) Thu 3 PM."
+   "title": "WalletHub release and Living Vogue, today",
+   "next": "The WalletHub release goes out 9 AM ET, then the free outlets and social per the send-day kit. Same AI search deck to Living Vogue (Sarasota) at 3 PM."
   },
   {
    "title": "Calls that can become loans",
@@ -41,27 +41,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-02",
-   "time": "1:40 PM",
-   "title": "LEAKS reel goes live"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "2 PM",
-   "title": "WEBINAR: Getting Found in AI Search",
-   "key": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "After",
-   "title": "Publish the WalletHub award post and schedule the press release (GHL task has the steps)"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "",
-   "title": "Heather's and Sam's panelist details are due"
-  },
   {
    "date": "2026-12-03",
    "time": "9 AM",
@@ -134,18 +113,14 @@
   }
  ],
  "decisions": [
-  "Scout's social posts: review the 11/30 set (the 11/24 set was never loaded).",
-  "GO! Coaching: December is your last month. Renew lower, or leave?",
+  "Webinar Make workflow cleanup: decide today, after the webinar.",
   "Past-client cleanup: which of the 47 can you reach? (due 12/14)",
-  "Webinar Make workflow cleanup: decide Thu 12/3, after the webinar.",
-  "Authority Engine: your 2 to 3 sentence take on the St. Pete affordability topic.",
-  "Reels: the two 72-hour reads need your numbers.",
-  "On hold: Instinct's scope, a site footer question, and Make account housekeeping."
+  "Scout's social posts: review the 11/30 set (the 11/24 set was never loaded)."
  ],
  "watch": [
   {
    "level": "warn",
-   "text": "Make webinar path: cleanup still open. Dec 2 is its first real test."
+   "text": "Make webinar path: cleanup still open. Dec 2 was its first real test."
   },
   {
    "level": "warn",
@@ -208,6 +183,13 @@
    ]
   },
   {
+   "title": "Record the voiceover for the Google AI search tips reel",
+   "due": "2026-12-03",
+   "ids": [
+    "NSNJxpeJkwuI1E472s9Y"
+   ]
+  },
+  {
    "title": "Load GO! Coaching material for December's package",
    "due": "2026-12-11",
    "ids": [
@@ -236,7 +218,7 @@
    ]
   },
   {
-   "title": "Manual audit: 17 GHL workflows that look broken",
+   "title": "Review 17 GHL workflows from the 11/20 audit",
    "due": "2026-12-11",
    "ids": [
     "t6XyAcImKQpSycTLrZwM"
@@ -257,7 +239,7 @@
    ]
   },
   {
-   "title": "OneDrive cleanup: duplicates, Personal Vault, To Sort",
+   "title": "OneDrive cleanup: duplicates and files to sort",
    "due": "2026-12-18",
    "ids": [
     "yzkGulAgRMb5Z1dbpvxS"
@@ -272,48 +254,6 @@
   }
  ],
  "appointments": [
-  {
-   "date": "2026-12-02",
-   "sort": "07:00",
-   "time": "7:00 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "14:00",
-   "time": "2:00 pm - 3:00 pm",
-   "title": "Webinar How to Get Found In AI Search"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "15:30",
-   "time": "3:30 pm - 4:00 pm",
-   "title": "WalletHub award: publish website post + buy/schedule EIN release"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "16:15",
-   "time": "4:15 pm - 5:15 pm",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "17:30",
-   "time": "5:30 pm - 6:15 pm",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "18:30",
-   "time": "6:30 pm - 8:00 pm",
-   "title": "Family"
-  },
   {
    "date": "2026-12-03",
    "sort": "07:00",
@@ -361,6 +301,54 @@
    "sort": "19:00",
    "time": "7:00 pm - 8:00 pm",
    "title": "Family"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "07:00",
+   "time": "7:00 am",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "09:00",
+   "time": "9:00 am - 10:00 am",
+   "title": "Family, marked free"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "09:00",
+   "time": "9:00 am - 10:30 am",
+   "title": "Record Weekly Spark and Midweek Owners Check-In"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "12:00",
+   "time": "12:00 pm - 12:30 pm",
+   "title": "30 Minute Call with Sam (Realtor)"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "12:30",
+   "time": "12:30 pm - 1:30 pm",
+   "title": "Site Visit for AI Panel Event"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "14:00",
+   "time": "2:00 pm - 2:20 pm",
+   "title": "Coaching call (details in Outlook)"
+  },
+  {
+   "date": "2026-12-04",
+   "sort": "17:00",
+   "time": "5:00 pm - 8:00 pm",
+   "title": "Family"
   }
  ],
  "callFocus": [
@@ -390,6 +378,10 @@
   {
    "bot": "Constraint",
    "text": "This week's finding went to The Core Four chat 12/2: follow-up on open files. Zac and Natalie confirm or push back by Fri 12/4."
+  },
+  {
+   "bot": "Constraint",
+   "text": "Jason's side is paused until the Maxam workflows match ours."
   },
   {
    "bot": "Chief of Staff",
