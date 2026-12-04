@@ -29,11 +29,11 @@
  "top3": [
   {
    "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
-   "next": "Mike is panelist #3. Meet Heather Thu 12/3 at 1 PM and Sam Fri 12/4 at noon (moved; expected #4). Waiting on Heather's and Sam's details."
+   "next": "Mike is panelist #3. Ryan meets Sam today at noon to confirm him as #4. Heather may be out; if she drops, three panelists is enough. Panel kit for Luma drafted 12/4."
   },
   {
-   "title": "WalletHub release and Living Vogue, today",
-   "next": "The WalletHub release goes out 9 AM ET, then the free outlets and social per the send-day kit. Same AI search deck to Living Vogue (Sarasota) at 3 PM."
+   "title": "WalletHub release follow-through",
+   "next": "The release went out 12/3 and the deck went to Living Vogue. Next: the repost task and the Facebook follow-up."
   },
   {
    "title": "Calls that can become loans",
@@ -42,24 +42,9 @@
  ],
  "events": [
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "time": "9 AM",
-   "title": "WalletHub press release goes out"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "1 PM",
-   "title": "Meet Heather (panelist #2)"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "3 PM",
-   "title": "Present the AI search deck to Living Vogue (Sarasota)"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Decide on the webinar Make workflow cleanup"
+   "title": "Irina's panel question and new headshot due"
   },
   {
    "date": "2026-12-04",
@@ -113,7 +98,7 @@
   }
  ],
  "decisions": [
-  "Webinar Make workflow cleanup: decide today, after the webinar.",
+  "Webinar Make workflow cleanup: the decision was due 12/3, still open.",
   "Past-client cleanup: which of the 47 can you reach? (due 12/14)",
   "Scout's social posts: review the 11/30 set (the 11/24 set was never loaded)."
  ],
