@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T11:14:13Z",
+ "updated": "2026-12-07T11:13:26Z",
  "leads": {
   "month": "2026-12",
-  "count": 1,
+  "count": 3,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 1 for Ryan so far (2 other December leads went to other loan officers); no test contacts this month."
+  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers); no test contacts this month."
  },
  "panel": {
   "date": "2026-12-08",
@@ -70,6 +70,11 @@
    "due": "2026-11-18"
   },
   {
+   "text": "2 new leads from ARIVE need Lead Type and Referred By",
+   "where": "GHL task",
+   "due": "2026-12-07"
+  },
+  {
    "text": "158 people on the lead revival call list (back seat to the panel this week)",
    "where": "GHL smart list",
    "due": ""
@@ -82,22 +87,21 @@
    "due": "2026-11-17"
   },
   {
-   "text": "Irina: get her panel question and new headshot",
-   "where": "GHL task",
-   "due": "2026-12-04"
-  },
-  {
    "text": "Reach out to Brenda (promised after the first of the year)",
    "where": "GHL task",
    "due": "2027-01-05"
   }
  ],
  "decisions": [
-  "Zac's panel attendee call list and script: okay it so Zac can call before Dec 8.",
+  "AEO: two yes or no questions from today's Monday loop (weekly runs for all 30 questions; a new affordability post). Reply in GHL or chat today.",
   "AEO: yes or no on adding the reviews question to the broker page FAQ (was due 12/4).",
-  "GO! Coaching: December is the last month. Renew at a lower level or leave?"
+  "Zac's panel attendee call list and script: okay it so Zac can call before Dec 8."
  ],
  "watch": [
+  {
+   "level": "warn",
+   "text": "Instagram DMs: Go Getter hit Meta's daily send limit 12/5, so 15 Instagram messages rolled to today."
+  },
   {
    "level": "warn",
    "text": "Make webinar path: the Dec 2 recording isn't in the playlist yet, so the first real run hasn't started."
@@ -113,10 +117,6 @@
   {
    "level": "ok",
    "text": "Authority Engine: on at about 3 drafts a week. Review mid-December."
-  },
-  {
-   "level": "ok",
-   "text": "Daily outreach: 6 AM pick runs Mon to Sat, Go Getter sends at 9 AM."
   }
  ],
  "tasks": [
@@ -191,11 +191,27 @@
    ]
   },
   {
-   "title": "Check the duplicate St. Pete FHA blog posts",
-   "due": "2026-12-04",
+   "title": "AEO: yes or no on running all 30 questions weekly in Keyword.com",
+   "due": "2026-12-07",
    "ids": [
-    "5MCFvR867mVdyQ49cSpX"
+    "3EwCn4YuEpSrFoobHc2R"
    ]
+  },
+  {
+   "title": "AEO: yes or no on a new affordability post at a new address",
+   "due": "2026-12-07",
+   "ids": [
+    "cSYOirLI3p2E6NytD9FA"
+   ]
+  },
+  {
+   "title": "2 new leads came in through ARIVE: fill in Lead Type and Referred By (names in GHL)",
+   "due": "2026-12-07",
+   "ids": [
+    "V8Kx3mP0747YXQF5larC",
+    "hkBLrv0TSzt2qe186zIi"
+   ],
+   "n": 2
   },
   {
    "title": "AEO: answer the 8 interview questions (down payment page)",
@@ -209,20 +225,6 @@
    "due": "2026-12-04",
    "ids": [
     "RuNHOJomvdIlSx2JwqJZ"
-   ]
-  },
-  {
-   "title": "Add the Dec 2 webinar recording to the webinar playlist",
-   "due": "2026-12-04",
-   "ids": [
-    "T8A50TGu2ED1Y0JKBYgi"
-   ]
-  },
-  {
-   "title": "Irina: get her panel question and new headshot",
-   "due": "2026-12-04",
-   "ids": [
-    "FvFh4CM1apy56AbJeGaT"
    ]
   },
   {
@@ -256,16 +258,46 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-05",
-   "sort": "11:00",
-   "time": "11:00 am",
+   "date": "2026-12-07",
+   "sort": "09:15",
+   "time": "9:15 am - 10:15 am",
    "title": "Family"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "sort": "10:00",
-   "time": "10:00 am - 1:00 pm",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-07",
+   "sort": "12:30",
+   "time": "12:30 pm - 1:30 pm",
+   "title": "Site Visit for AI Panel Event"
+  },
+  {
+   "date": "2026-12-07",
+   "sort": "17:00",
+   "time": "5:00 pm - 5:45 pm",
    "title": "Family"
+  },
+  {
+   "date": "2026-12-08",
+   "sort": "10:00",
+   "time": "10:00 am - 11:00 am",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-08",
+   "sort": "11:00",
+   "time": "11:00 am - 2:00 pm",
+   "title": "Realtor Panel and AI Class event (details in Outlook)"
+  },
+  {
+   "date": "2026-12-08",
+   "sort": "13:00",
+   "time": "1:00 pm - 2:00 pm",
+   "title": "Webinar (details in Outlook)"
   }
  ],
  "callFocus": [
@@ -293,8 +325,16 @@
  ],
  "bots": [
   {
+   "bot": "Nack",
+   "text": "2 items today: 2027 license renewals before the 12/31 deadline, and a lender recertification notice from 12/5 that needs an owner."
+  },
+  {
    "bot": "Constraint",
-   "text": "This week's finding went to The Core Four chat 12/2: follow-up on open files. Zac and Natalie confirm or push back by Fri 12/4."
+   "text": "No Monday finding yet today."
+  },
+  {
+   "bot": "Constraint",
+   "text": "Last week's finding (12/2) went to The Core Four chat: follow-up on open files. Replies were due Fri 12/4."
   },
   {
    "bot": "Constraint",
@@ -302,7 +342,7 @@
   },
   {
    "bot": "Chief of Staff",
-   "text": "Live as of 12/2. Tell it an order in Claude and every bot reads it before its next run."
+   "text": "Tell it an order in Claude and every bot reads it before its next run."
   }
  ]
 }
