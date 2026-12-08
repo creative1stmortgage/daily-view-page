@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T11:13:26Z",
+ "updated": "2026-12-08T11:19:11Z",
  "leads": {
   "month": "2026-12",
-  "count": 3,
+  "count": 4,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers); no test contacts this month."
+  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 4 for Ryan so far (2 other December leads went to other loan officers; 1 test contact left out)."
  },
  "panel": {
   "date": "2026-12-08",
@@ -18,7 +18,7 @@
  "sentinel": {
   "named": 29,
   "answers": 90,
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
  },
  "reviews": {
@@ -28,29 +28,35 @@
  },
  "top3": [
   {
-   "title": "Fill the room: AI Realtor Panel, Tue Dec 8",
-   "next": "Irina, Mike and Sam are confirmed; Heather may be out, and three is enough. The panelist post went up 12/4. Zac's attendee call list waits on your okay."
+   "title": "Run the AI Realtor Panel today, Tue Dec 8",
+   "next": "Irina, Mike and Sam are on the panel; panelists arrive 10:45, doors 11 AM. Ask every attendee for a Google review (135 of 150)."
   },
   {
-   "title": "WalletHub release follow-through",
-   "next": "The release went out 12/3. Next: the Facebook follow-up, then the one-month repost (task due 1/4)."
+   "title": "Call the files we already have",
+   "next": "You call all 6 pre-approved buyers Wed 12/9; Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
   },
   {
-   "title": "Calls that can become loans",
-   "next": "The lead revival list (158), the 27 webinar registrants, and the new-build borrower follow-up."
+   "title": "Authority Engine: affordability post",
+   "next": "Claude drafts it at its own new address; you send insurance and flood ranges and one real file story."
   }
  ],
  "events": [
-  {
-   "date": "2026-12-07",
-   "time": "",
-   "title": "Monthly brain check; re-upload the team roster to the Compliance GPT"
-  },
   {
    "date": "2026-12-08",
    "time": "10:45 AM",
    "title": "AI REALTOR PANEL: panelists arrive 10:45, doors 11 AM, Strategic Roofing, Largo",
    "key": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "",
+   "title": "Call all 6 pre-approved buyers",
+   "key": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "",
+   "title": "Core Four replies due; all 12 files show a call"
   },
   {
    "date": "2026-12-14",
@@ -60,7 +66,17 @@
   {
    "date": "2026-12-18",
    "time": "",
-   "title": "OneDrive cleanup task due; scheduled Shorts end"
+   "title": "OneDrive cleanup and CE tasks due; scheduled Shorts end"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "GO! Coaching renewal (Jason's) bills"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "",
+   "title": "GO! Coaching renewal (yours) bills"
   }
  ],
  "leadsAttention": [
@@ -70,12 +86,7 @@
    "due": "2026-11-18"
   },
   {
-   "text": "2 new leads from ARIVE need Lead Type and Referred By",
-   "where": "GHL task",
-   "due": "2026-12-07"
-  },
-  {
-   "text": "158 people on the lead revival call list (back seat to the panel this week)",
+   "text": "158 people on the lead revival call list",
    "where": "GHL smart list",
    "due": ""
   }
@@ -93,14 +104,14 @@
   }
  ],
  "decisions": [
-  "AEO: two yes or no questions from today's Monday loop (weekly runs for all 30 questions; a new affordability post). Reply in GHL or chat today.",
-  "AEO: yes or no on adding the reviews question to the broker page FAQ (was due 12/4).",
-  "Zac's panel attendee call list and script: okay it so Zac can call before Dec 8."
+  "GO! Coaching: renew at a lower level or leave? Jason's bills on the 19th, yours on the 21st.",
+  "Keyword.com: one manual run of the 24 older questions now, or wait for 12/28?",
+  "Agent Accelerator: pick the first skills for the community build."
  ],
  "watch": [
   {
    "level": "warn",
-   "text": "Instagram DMs: Go Getter hit Meta's daily send limit 12/5, so 15 Instagram messages rolled to today."
+   "text": "Pre-approved buyer calls: 0 of 6 in the last 14 days."
   },
   {
    "level": "warn",
@@ -116,7 +127,7 @@
   },
   {
    "level": "ok",
-   "text": "Authority Engine: on at about 3 drafts a week. Review mid-December."
+   "text": "Daily outreach: 50 DMs queued for Go Getter today (follow-ups and value messages), plus one birthday note."
   }
  ],
  "tasks": [
@@ -132,6 +143,13 @@
    "due": "2027-01-04",
    "ids": [
     "K3ncz7mkxUIgP2tnZOsP"
+   ]
+  },
+  {
+   "title": "Finish your 2026 CE so Zac can file your 2027 renewal",
+   "due": "2026-12-18",
+   "ids": [
+    "sswYFkaY0p4pej57MePv"
    ]
   },
   {
@@ -170,13 +188,6 @@
    ]
   },
   {
-   "title": "Load GO! Coaching material for December's package",
-   "due": "2026-12-11",
-   "ids": [
-    "eUHnwfjMFcUuRuZ6JIjs"
-   ]
-  },
-  {
    "title": "Review 17 GHL workflows from the 11/20 audit",
    "due": "2026-12-11",
    "ids": [
@@ -191,40 +202,10 @@
    ]
   },
   {
-   "title": "AEO: yes or no on running all 30 questions weekly in Keyword.com",
-   "due": "2026-12-07",
-   "ids": [
-    "3EwCn4YuEpSrFoobHc2R"
-   ]
-  },
-  {
-   "title": "AEO: yes or no on a new affordability post at a new address",
-   "due": "2026-12-07",
-   "ids": [
-    "cSYOirLI3p2E6NytD9FA"
-   ]
-  },
-  {
-   "title": "2 new leads came in through ARIVE: fill in Lead Type and Referred By (names in GHL)",
-   "due": "2026-12-07",
-   "ids": [
-    "V8Kx3mP0747YXQF5larC",
-    "hkBLrv0TSzt2qe186zIi"
-   ],
-   "n": 2
-  },
-  {
    "title": "AEO: answer the 8 interview questions (down payment page)",
    "due": "2026-12-04",
    "ids": [
     "Jra08WwZKnzEy6QcAJv8"
-   ]
-  },
-  {
-   "title": "AEO: yes or no on the reviews question for the broker page FAQ",
-   "due": "2026-12-04",
-   "ids": [
-    "RuNHOJomvdIlSx2JwqJZ"
    ]
   },
   {
@@ -258,30 +239,6 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-07",
-   "sort": "09:15",
-   "time": "9:15 am - 10:15 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-07",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-07",
-   "sort": "12:30",
-   "time": "12:30 pm - 1:30 pm",
-   "title": "Site Visit for AI Panel Event"
-  },
-  {
-   "date": "2026-12-07",
-   "sort": "17:00",
-   "time": "5:00 pm - 5:45 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-08",
    "sort": "10:00",
    "time": "10:00 am - 11:00 am",
@@ -298,6 +255,42 @@
    "sort": "13:00",
    "time": "1:00 pm - 2:00 pm",
    "title": "Webinar (details in Outlook)"
+  },
+  {
+   "date": "2026-12-08",
+   "sort": "14:00",
+   "time": "2:00 pm - 5:00 pm",
+   "title": "Block"
+  },
+  {
+   "date": "2026-12-09",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-09",
+   "sort": "13:00",
+   "time": "1:00 pm - 2:00 pm",
+   "title": "Coaching call (details in Outlook)"
+  },
+  {
+   "date": "2026-12-09",
+   "sort": "14:00",
+   "time": "2:00 pm - 2:30 pm",
+   "title": "Appointment with Kimberly (Realtor)"
+  },
+  {
+   "date": "2026-12-09",
+   "sort": "15:00",
+   "time": "3:00 pm - 3:30 pm",
+   "title": "Initial Mortgage Consult (name in GHL)"
+  },
+  {
+   "date": "2026-12-09",
+   "sort": "17:30",
+   "time": "5:30 pm - 6:15 pm",
+   "title": "Family"
   }
  ],
  "callFocus": [
@@ -326,15 +319,11 @@
  "bots": [
   {
    "bot": "Nack",
-   "text": "2 items today: 2027 license renewals before the 12/31 deadline, and a lender recertification notice from 12/5 that needs an owner."
+   "text": "Nothing new today. License renewals and the lender recertification are with Zac."
   },
   {
    "bot": "Constraint",
-   "text": "No Monday finding yet today."
-  },
-  {
-   "bot": "Constraint",
-   "text": "Last week's finding (12/2) went to The Core Four chat: follow-up on open files. Replies were due Fri 12/4."
+   "text": "12/7 finding posted to The Core Four: call the files we already have. Replies due Fri 12/11."
   },
   {
    "bot": "Constraint",
