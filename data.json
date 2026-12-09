@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:19:11Z",
+ "updated": "2026-12-09T11:20:45Z",
  "leads": {
   "month": "2026-12",
   "count": 4,
@@ -28,8 +28,8 @@
  },
  "top3": [
   {
-   "title": "Run the AI Realtor Panel today, Tue Dec 8",
-   "next": "Irina, Mike and Sam are on the panel; panelists arrive 10:45, doors 11 AM. Ask every attendee for a Google review (135 of 150)."
+   "title": "AI Realtor Panel follow-up (held Tue Dec 8)",
+   "next": "Ask every attendee for a Google review (135 of 150)."
   },
   {
    "title": "Call the files we already have",
@@ -41,12 +41,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-08",
-   "time": "10:45 AM",
-   "title": "AI REALTOR PANEL: panelists arrive 10:45, doors 11 AM, Strategic Roofing, Largo",
-   "key": true
-  },
   {
    "date": "2026-12-09",
    "time": "",
@@ -239,30 +233,6 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-08",
-   "sort": "10:00",
-   "time": "10:00 am - 11:00 am",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-08",
-   "sort": "11:00",
-   "time": "11:00 am - 2:00 pm",
-   "title": "Realtor Panel and AI Class event (details in Outlook)"
-  },
-  {
-   "date": "2026-12-08",
-   "sort": "13:00",
-   "time": "1:00 pm - 2:00 pm",
-   "title": "Webinar (details in Outlook)"
-  },
-  {
-   "date": "2026-12-08",
-   "sort": "14:00",
-   "time": "2:00 pm - 5:00 pm",
-   "title": "Block"
-  },
-  {
    "date": "2026-12-09",
    "sort": "10:00",
    "time": "10:00 am - 12:00 pm",
@@ -290,6 +260,30 @@
    "date": "2026-12-09",
    "sort": "17:30",
    "time": "5:30 pm - 6:15 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-10",
+   "sort": "09:40",
+   "time": "9:40 am - 10:10 am",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-10",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-10",
+   "sort": "14:00",
+   "time": "2:00 pm - 3:00 pm",
+   "title": "Masterclass (details in Outlook)"
+  },
+  {
+   "date": "2026-12-10",
+   "sort": "14:00",
+   "time": "2:00 pm - 4:00 pm",
    "title": "Family"
   }
  ],
