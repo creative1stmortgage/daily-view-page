@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:20:45Z",
+ "updated": "2026-12-10T11:16:57Z",
  "leads": {
   "month": "2026-12",
   "count": 4,
@@ -33,7 +33,7 @@
   },
   {
    "title": "Call the files we already have",
-   "next": "You call all 6 pre-approved buyers Wed 12/9; Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
+   "next": "You call all 6 pre-approved buyers (set for Wed 12/9); Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
   },
   {
    "title": "Authority Engine: affordability post",
@@ -41,12 +41,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-09",
-   "time": "",
-   "title": "Call all 6 pre-approved buyers",
-   "key": true
-  },
   {
    "date": "2026-12-11",
    "time": "",
@@ -121,7 +115,7 @@
   },
   {
    "level": "ok",
-   "text": "Daily outreach: 50 DMs queued for Go Getter today (follow-ups and value messages), plus one birthday note."
+   "text": "Daily outreach: Go Getter DMs run each morning; Instagram capped at 20 a run."
   }
  ],
  "tasks": [
@@ -196,6 +190,13 @@
    ]
   },
   {
+   "title": "Select a lost reason (test contact)",
+   "due": "2026-12-10",
+   "ids": [
+    "yZLyrXhxqZm4mTW7Ps7S"
+   ]
+  },
+  {
    "title": "AEO: answer the 8 interview questions (down payment page)",
    "due": "2026-12-04",
    "ids": [
@@ -233,36 +234,6 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-09",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-09",
-   "sort": "13:00",
-   "time": "1:00 pm - 2:00 pm",
-   "title": "Coaching call (details in Outlook)"
-  },
-  {
-   "date": "2026-12-09",
-   "sort": "14:00",
-   "time": "2:00 pm - 2:30 pm",
-   "title": "Appointment with Kimberly (Realtor)"
-  },
-  {
-   "date": "2026-12-09",
-   "sort": "15:00",
-   "time": "3:00 pm - 3:30 pm",
-   "title": "Initial Mortgage Consult (name in GHL)"
-  },
-  {
-   "date": "2026-12-09",
-   "sort": "17:30",
-   "time": "5:30 pm - 6:15 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-10",
    "sort": "09:40",
    "time": "9:40 am - 10:10 am",
@@ -276,6 +247,12 @@
   },
   {
    "date": "2026-12-10",
+   "sort": "13:00",
+   "time": "1:00 pm - 2:00 pm",
+   "title": "Webinar (details in Outlook)"
+  },
+  {
+   "date": "2026-12-10",
    "sort": "14:00",
    "time": "2:00 pm - 3:00 pm",
    "title": "Masterclass (details in Outlook)"
@@ -284,6 +261,36 @@
    "date": "2026-12-10",
    "sort": "14:00",
    "time": "2:00 pm - 4:00 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-11",
+   "sort": "09:00",
+   "time": "9:00 am - 10:30 am",
+   "title": "Record Weekly Spark and Midweek Owners Check-In"
+  },
+  {
+   "date": "2026-12-11",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-11",
+   "sort": "11:45",
+   "time": "11:45 am",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-11",
+   "sort": "13:30",
+   "time": "1:30 pm - 2:00 pm",
+   "title": "Coaching call (details in Outlook)"
+  },
+  {
+   "date": "2026-12-11",
+   "sort": "17:45",
+   "time": "5:45 pm - 6:15 pm",
    "title": "Family"
   }
  ],
