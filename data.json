@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:16:57Z",
+ "updated": "2026-12-10T12:34:29Z",
  "leads": {
   "month": "2026-12",
   "count": 4,
@@ -16,9 +16,9 @@
   "time": "2 PM ET"
  },
  "sentinel": {
-  "named": 29,
+  "named": 30,
   "answers": 90,
-  "asof": "2026-12-07",
+  "asof": "2026-12-10",
   "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
  },
  "reviews": {
@@ -93,8 +93,8 @@
  ],
  "decisions": [
   "GO! Coaching: renew at a lower level or leave? Jason's bills on the 19th, yours on the 21st.",
-  "Keyword.com: one manual run of the 24 older questions now, or wait for 12/28?",
-  "Agent Accelerator: pick the first skills for the community build."
+  "Agent Accelerator: pick the first skills for the community build.",
+  "Teams notes: any become cards? Post-close Thursday call, Value Created Key on the Daily View, the AE topic run."
  ],
  "watch": [
   {
