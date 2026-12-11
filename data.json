@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:34:29Z",
+ "updated": "2026-12-11T11:15:22Z",
  "leads": {
   "month": "2026-12",
   "count": 4,
@@ -45,6 +45,16 @@
    "date": "2026-12-11",
    "time": "",
    "title": "Core Four replies due; all 12 files show a call"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "",
+   "title": "Open-loops checklist: close every loop by Sunday"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "",
+   "title": "Four Realtor carousels post (Dec 13-14)"
   },
   {
    "date": "2026-12-14",
@@ -162,6 +172,20 @@
    ]
   },
   {
+   "title": "Send thank-you texts to your top 9 agents (GO! Value Bomb)",
+   "due": "2026-12-11",
+   "ids": [
+    "5baymCeGaOClhXs3Euo0"
+   ]
+  },
+  {
+   "title": "Email signature update (details in GHL)",
+   "due": "2026-12-11",
+   "ids": [
+    "hdSX9eljjSqNaNfza9wf"
+   ]
+  },
+  {
    "title": "Upload the first weekly video and its transcript",
    "due": "2026-12-11",
    "ids": [
@@ -191,9 +215,9 @@
   },
   {
    "title": "Select a lost reason (test contact)",
-   "due": "2026-12-10",
+   "due": "2026-12-11",
    "ids": [
-    "yZLyrXhxqZm4mTW7Ps7S"
+    "2DU0YaYzlTJLINRnOp5t"
    ]
   },
   {
@@ -234,36 +258,6 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-10",
-   "sort": "09:40",
-   "time": "9:40 am - 10:10 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-10",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-10",
-   "sort": "13:00",
-   "time": "1:00 pm - 2:00 pm",
-   "title": "Webinar (details in Outlook)"
-  },
-  {
-   "date": "2026-12-10",
-   "sort": "14:00",
-   "time": "2:00 pm - 3:00 pm",
-   "title": "Masterclass (details in Outlook)"
-  },
-  {
-   "date": "2026-12-10",
-   "sort": "14:00",
-   "time": "2:00 pm - 4:00 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-11",
    "sort": "09:00",
    "time": "9:00 am - 10:30 am",
@@ -291,6 +285,12 @@
    "date": "2026-12-11",
    "sort": "17:45",
    "time": "5:45 pm - 6:15 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-12",
+   "sort": "18:00",
+   "time": "6:00 pm - 7:30 pm",
    "title": "Family"
   }
  ],
