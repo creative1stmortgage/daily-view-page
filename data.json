@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T11:15:22Z",
+ "updated": "2026-12-12T11:14:57Z",
  "leads": {
   "month": "2026-12",
-  "count": 4,
+  "count": 3,
   "target": 30,
-  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 4 for Ryan so far (2 other December leads went to other loan officers; 1 test contact left out)."
+  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
  },
  "panel": {
   "date": "2026-12-08",
@@ -42,14 +42,14 @@
  ],
  "events": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "time": "",
-   "title": "Core Four replies due; all 12 files show a call"
+   "title": "Open-loops checklist: close every loop by Sunday"
   },
   {
    "date": "2026-12-13",
    "time": "",
-   "title": "Open-loops checklist: close every loop by Sunday"
+   "title": "Buyer carousels post (Dec 13 and 16)"
   },
   {
    "date": "2026-12-13",
@@ -84,6 +84,11 @@
    "due": "2026-11-18"
   },
   {
+   "text": "1 pre-approved buyer is waiting on a call",
+   "where": "GHL task",
+   "due": "2026-12-11"
+  },
+  {
    "text": "158 people on the lead revival call list",
    "where": "GHL smart list",
    "due": ""
@@ -102,9 +107,9 @@
   }
  ],
  "decisions": [
+  "Past-client salvage: pick the ones you can reach (GHL task due 12/14).",
   "GO! Coaching: renew at a lower level or leave? Jason's bills on the 19th, yours on the 21st.",
-  "Agent Accelerator: pick the first skills for the community build.",
-  "Teams notes: any become cards? Post-close Thursday call, Value Created Key on the Daily View, the AE topic run."
+  "Agent Accelerator: pick the first skills for the community build."
  ],
  "watch": [
   {
@@ -172,6 +177,20 @@
    ]
   },
   {
+   "title": "Select a lost reason (test contact)",
+   "due": "2026-12-12",
+   "ids": [
+    "MpTeuRZiVSeart1PKDWE"
+   ]
+  },
+  {
+   "title": "Pre-approved buyer: call (name in GHL)",
+   "due": "2026-12-11",
+   "ids": [
+    "g8IWvuxKpWd3VzxgnQIH"
+   ]
+  },
+  {
    "title": "Send thank-you texts to your top 9 agents (GO! Value Bomb)",
    "due": "2026-12-11",
    "ids": [
@@ -214,13 +233,6 @@
    ]
   },
   {
-   "title": "Select a lost reason (test contact)",
-   "due": "2026-12-11",
-   "ids": [
-    "2DU0YaYzlTJLINRnOp5t"
-   ]
-  },
-  {
    "title": "AEO: answer the 8 interview questions (down payment page)",
    "due": "2026-12-04",
    "ids": [
@@ -258,39 +270,15 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-11",
-   "sort": "09:00",
-   "time": "9:00 am - 10:30 am",
-   "title": "Record Weekly Spark and Midweek Owners Check-In"
-  },
-  {
-   "date": "2026-12-11",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-11",
-   "sort": "11:45",
-   "time": "11:45 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-11",
-   "sort": "13:30",
-   "time": "1:30 pm - 2:00 pm",
-   "title": "Coaching call (details in Outlook)"
-  },
-  {
-   "date": "2026-12-11",
-   "sort": "17:45",
-   "time": "5:45 pm - 6:15 pm",
-   "title": "Family"
-  },
-  {
    "date": "2026-12-12",
    "sort": "18:00",
    "time": "6:00 pm - 7:30 pm",
+   "title": "Family"
+  },
+  {
+   "date": "2026-12-13",
+   "sort": "06:25",
+   "time": "6:25 am",
    "title": "Family"
   }
  ],
@@ -324,7 +312,7 @@
   },
   {
    "bot": "Constraint",
-   "text": "12/7 finding posted to The Core Four: call the files we already have. Replies due Fri 12/11."
+   "text": "12/7 finding posted to The Core Four: call the files we already have. Replies were due Fri 12/11."
   },
   {
    "bot": "Constraint",
