@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:54:13Z",
+  "updated": "2026-12-14T20:58:32Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -99,9 +99,9 @@
     }
   ],
   "decisions": [
-    "1. The Authority Engine can start a topic without your take. Okay a small change so it never starts one without a \"RYAN TAKE:\" line?",
-    "2. The St. Pete affordability post needs two things from you: a typical homeowners and flood insurance range, and a 2-3 sentence story from a real file, no names.",
-    "3. The FHA and VA loan-limit posts need 2027 numbers before 1/1. Okay the updates?"
+    "1. The St. Pete affordability post needs two things from you: a typical homeowners and flood insurance range, and a 2-3 sentence story from a real file, no names.",
+    "2. The AI Audit email to agents is drafted. Which booking link should it send them to?",
+    "3. The Realtor loan-update emails are being fixed. Should your own loan files trigger them too, or only Zac's?"
   ],
   "watch": [
     {
