@@ -63,6 +63,14 @@ summary { cursor: pointer; }
 .tag { border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 12px; }
 .empty { color: var(--muted); font-size: 14px; }
 ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.q { width: 100%; border-collapse: collapse; font-size: 14px; }
+.q th { text-align: left; color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.q td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.q .late { color: var(--bad); }
+.pill { border-radius: 999px; padding: 1px 8px; font-size: 12px; border: 1px solid var(--line); white-space: nowrap; }
+.pill.p-needs { border-color: var(--warn); color: var(--warn); }
+.pill.p-doing { border-color: var(--ok); color: var(--ok); }
+.pill.p-parked { color: var(--muted); }
 .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); }
 .legend span { display: inline-flex; gap: 6px; align-items: center; }
 </style>
@@ -95,6 +103,12 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
   </section>
 
   <section class="panel">
+    <h2>Job queue</h2>
+    <p class="muted" style="margin-bottom:8px">Bots claim their rows from the Bot Job Queue sheet on each run. A job is done only when it shows proof.</p>
+    <div style="overflow-x:auto"><table class="q" id="queue"></table></div>
+  </section>
+
+  <section class="panel" id="unbox">
     <h2>Work with no bot on it</h2>
     <ul class="plain" id="unassigned"></ul>
   </section>
@@ -199,8 +213,25 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
     free.forEach(function (b) { idle.appendChild(el('li', null, b.name + ' (' + LABEL[b._s].toLowerCase() + '): ' + (b.next || b.role))); });
 
     var un = $('unassigned');
-    (data.unassigned || []).forEach(function (t) { un.appendChild(el('li', null, t)); });
-    if (!(data.unassigned || []).length) un.appendChild(el('li', 'empty', 'Nothing waiting for an owner.'));
+    var noOwner = (data.queue || []).filter(function (q) { return !q.owner; }).map(function (q) { return q.id + ': ' + q.job; }).concat(data.unassigned || []);
+    noOwner.forEach(function (t) { un.appendChild(el('li', null, t)); });
+    if (!noOwner.length) un.appendChild(el('li', 'empty', 'Every job has an owner.'));
+
+    // Job queue, open rows first, nearest due first
+    var qt = $('queue'), today = et(now).ymd;
+    var rank = { 'Needs Ryan': 0, 'Doing': 1, 'Claimed': 2, 'New': 3, 'Parked': 4, 'Done': 5 };
+    var rows = (data.queue || []).slice().sort(function (a, b) { return (rank[a.status] - rank[b.status]) || (a.due || '9').localeCompare(b.due || '9'); });
+    if (!rows.length) { var tr0 = el('tr'); tr0.appendChild(el('td', 'empty', 'The queue is empty.')); qt.appendChild(tr0); }
+    else {
+      var hr = el('tr'); ['Job', 'Owner', 'Due', 'State'].forEach(function (h) { hr.appendChild(el('th', null, h)); }); qt.appendChild(hr);
+      rows.forEach(function (q) {
+        var tr = el('tr'); tr.appendChild(el('td', null, q.id + ' ' + q.job)); tr.appendChild(el('td', null, q.owner || 'No owner'));
+        var late = q.due && q.due < today && q.status !== 'Done' && q.status !== 'Parked';
+        tr.appendChild(el('td', late ? 'late' : null, q.due ? dueText(q.due + ' 17:00').replace(/, 5:00 PM$/, '') + (late ? ' (late)' : '') : ''));
+        var st = el('td'), pl = el('span', 'pill ' + ({ 'Needs Ryan': 'p-needs', 'Doing': 'p-doing', 'Claimed': 'p-doing', 'Parked': 'p-parked' }[q.status] || ''), q.status); st.appendChild(pl); tr.appendChild(st);
+        qt.appendChild(tr);
+      });
+    }
 
     // Legend
     ORDER.forEach(function (k) { var s = el('span'); s.appendChild(el('span', 'dot s-' + k)); s.appendChild(document.createTextNode(LABEL[k])); $('legend').appendChild(s); });
