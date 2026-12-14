@@ -1,376 +1,376 @@
 {
- "updated": "2026-12-14T15:22:09Z",
- "leads": {
-  "month": "2026-12",
-  "count": 3,
-  "target": 30,
-  "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
- },
- "panel": {
-  "date": "2026-12-08",
-  "confirmed": 3,
-  "wanted": 4
- },
- "webinar": {
-  "date": "2026-12-02",
-  "time": "2 PM ET"
- },
- "sentinel": {
-  "named": 30,
-  "answers": 90,
-  "asof": "2026-12-10",
-  "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
- },
- "reviews": {
-  "count": 135,
-  "target": 150,
-  "asof": "2026-11-29"
- },
- "top3": [
-  {
-   "title": "AI Realtor Panel follow-up (held Tue Dec 8)",
-   "next": "Ask every attendee for a Google review (135 of 150)."
+  "updated": "2026-12-14T20:48:59Z",
+  "leads": {
+    "month": "2026-12",
+    "count": 3,
+    "target": 30,
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
   },
-  {
-   "title": "Call the files we already have",
-   "next": "You call all 6 pre-approved buyers (set for Wed 12/9); Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
+  "panel": {
+    "date": "2026-12-08",
+    "confirmed": 3,
+    "wanted": 4
   },
-  {
-   "title": "Authority Engine: affordability post",
-   "next": "Claude drafts it at its own new address; you send insurance and flood ranges and one real file story."
-  }
- ],
- "events": [
-  {
-   "date": "2026-12-14",
-   "time": "",
-   "title": "Past clients not in GHL: salvage task due"
+  "webinar": {
+    "date": "2026-12-02",
+    "time": "2 PM ET"
   },
-  {
-   "date": "2026-12-16",
-   "time": "10 AM",
-   "title": "Buyer carousel posts (Citizens carousel)"
+  "sentinel": {
+    "named": 30,
+    "answers": 90,
+    "asof": "2026-12-10",
+    "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
   },
-  {
-   "date": "2026-12-18",
-   "time": "",
-   "title": "OneDrive cleanup and CE tasks due; scheduled Shorts end"
+  "reviews": {
+    "count": 135,
+    "target": 150,
+    "asof": "2026-11-29"
   },
-  {
-   "date": "2026-12-19",
-   "time": "",
-   "title": "GO! Coaching renewal (Jason's) bills",
-   "key": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "",
-   "title": "GO! Coaching renewal (yours) bills",
-   "key": true
-  }
- ],
- "leadsAttention": [
-  {
-   "text": "1 borrower follow-up on a new build is waiting on you",
-   "where": "GHL task",
-   "due": "2026-11-18"
-  },
-  {
-   "text": "158 people on the lead revival call list",
-   "where": "GHL smart list",
-   "due": ""
-  }
- ],
- "realtor": [
-  {
-   "text": "Call the 27 webinar registrants: panel invite first",
-   "where": "GHL smart list",
-   "due": "2026-11-17"
-  },
-  {
-   "text": "Send thank-you texts to your top 9 agents (last day 12/18)",
-   "where": "GHL task",
-   "due": "2026-12-11"
-  },
-  {
-   "text": "Reach out to Brenda (promised after the first of the year)",
-   "where": "GHL task",
-   "due": "2027-01-05"
-  }
- ],
- "decisions": [
-  "Past-client salvage: pick the ones you can reach (GHL task due 12/14).",
-  "GO! Coaching: renew at a lower level or leave? Jason's bills on the 19th, yours on the 21st.",
-  "Agent Accelerator: pick the first skills for the community build."
- ],
- "watch": [
-  {
-   "level": "warn",
-   "text": "Pre-approved buyer calls: 0 of 6 in the last 14 days."
-  },
-  {
-   "level": "warn",
-   "text": "Make webinar path: the Dec 2 recording isn't in the playlist yet, so the first real run hasn't started."
-  },
-  {
-   "level": "warn",
-   "text": "Make weekly video path: never tested. No weekly video recorded yet."
-  },
-  {
-   "level": "warn",
-   "text": "Playbook markup from Jason and Natalie: waiting since 11/8."
-  },
-  {
-   "level": "ok",
-   "text": "Daily outreach: Go Getter DMs run each morning; Instagram capped at 20 a run."
-  }
- ],
- "tasks": [
-  {
-   "title": "Reach out to Brenda (promised after the first of the year)",
-   "due": "2027-01-05",
-   "ids": [
-    "a2eHWzAdAGVUpPYmtMsH"
-   ]
-  },
-  {
-   "title": "Repost the WalletHub award (WFLA copy) on social",
-   "due": "2027-01-04",
-   "ids": [
-    "K3ncz7mkxUIgP2tnZOsP"
-   ]
-  },
-  {
-   "title": "Finish your 2026 CE so Zac can file your 2027 renewal",
-   "due": "2026-12-18",
-   "ids": [
-    "sswYFkaY0p4pej57MePv"
-   ]
-  },
-  {
-   "title": "OneDrive cleanup: duplicates and files to sort",
-   "due": "2026-12-18",
-   "ids": [
-    "yzkGulAgRMb5Z1dbpvxS"
-   ]
-  },
-  {
-   "title": "AEO: send the DSCR numbers for the vacant-property post",
-   "due": "2026-12-14",
-   "ids": [
-    "HymCw7xGriXBrKgLESFf"
-   ]
-  },
-  {
-   "title": "Record 4 buyer reels (Reel 3, A, B, C)",
-   "due": "2026-12-14",
-   "ids": [
-    "SkoC1o83FRuQeCM7nKvq"
-   ]
-  },
-  {
-   "title": "Refresh the website sitemap so the new pages show up",
-   "due": "2026-12-14",
-   "ids": [
-    "2EQHQBb8odZyPGsCRnpl"
-   ]
-  },
-  {
-   "title": "Record the buy-before-you-sell voice memo",
-   "due": "2026-12-14",
-   "ids": [
-    "tv6JqssJmBQ3PSiQTq1f"
-   ]
-  },
-  {
-   "title": "Past clients not in GHL: salvage the ones you can (47)",
-   "due": "2026-12-14",
-   "ids": [
-    "yJH5syOdtJNQsQMphnPM"
-   ]
-  },
-  {
-   "title": "Audit follow-up call (test contact)",
-   "due": "2026-12-11",
-   "ids": [
-    "1juYlQ8PoU6X9IfKb3m7"
-   ]
-  },
-  {
-   "title": "Run deep AI audit (test contact)",
-   "due": "2026-12-11",
-   "ids": [
-    "LNkPOtZj38bBrdOAQOrw"
-   ]
-  },
-  {
-   "title": "2 welcome-call tasks: new Agent Accelerator member (name in GHL)",
-   "due": "2026-12-11",
-   "n": 2,
-   "ids": [
-    "k0WXMsSqK5iJ4A1DB6uR",
-    "xNcfGZdOd6vdxT6sLb3j"
-   ]
-  },
-  {
-   "title": "Send thank-you texts to your top 9 agents (GO! Value Bomb)",
-   "due": "2026-12-11",
-   "ids": [
-    "5baymCeGaOClhXs3Euo0"
-   ]
-  },
-  {
-   "title": "Email signature update (details in GHL)",
-   "due": "2026-12-11",
-   "ids": [
-    "hdSX9eljjSqNaNfza9wf"
-   ]
-  },
-  {
-   "title": "Upload the first weekly video and its transcript",
-   "due": "2026-12-11",
-   "ids": [
-    "GRSG95oS8lEBSKFltwFp"
-   ]
-  },
-  {
-   "title": "Drop one past ChatGPT promo pack into the Second Brain",
-   "due": "2026-12-11",
-   "ids": [
-    "HC7RjYZ610ohjpawBCza"
-   ]
-  },
-  {
-   "title": "Review 17 GHL workflows from the 11/20 audit",
-   "due": "2026-12-11",
-   "ids": [
-    "t6XyAcImKQpSycTLrZwM"
-   ]
-  },
-  {
-   "title": "Playbook markup with Jason, Natalie and Zac",
-   "due": "2026-12-11",
-   "ids": [
-    "zF49C23MeuPMKh52SwQP"
-   ]
-  },
-  {
-   "title": "AEO: answer the 8 interview questions (down payment page)",
-   "due": "2026-12-04",
-   "ids": [
-    "Jra08WwZKnzEy6QcAJv8"
-   ]
-  },
-  {
-   "title": "Update the Maxam Mortgage sub-account (for Claude)",
-   "due": "2026-11-23",
-   "ids": [
-    "GaGbThWSyH6n44LGeeb4"
-   ]
-  },
-  {
-   "title": "Borrower follow-up: new build completion (name in GHL)",
-   "due": "2026-11-18",
-   "ids": [
-    "M7BQ0zWcAtKukFstSamy"
-   ]
-  },
-  {
-   "title": "Call the 27 webinar registrants: panel invite first",
-   "due": "2026-11-17",
-   "ids": [
-    "4WpG5i0l6kMQb1MC9ZQT"
-   ]
-  },
-  {
-   "title": "Blog settings: confirm them, then open a GHL ticket",
-   "due": "2026-11-14",
-   "ids": [
-    "e4vFHVtbDK88E2QNOtjh"
-   ]
-  }
- ],
- "appointments": [
-  {
-   "date": "2026-12-14",
-   "sort": "08:00",
-   "time": "8:00 am - 2:00 pm",
-   "title": "Travel"
-  },
-  {
-   "date": "2026-12-14",
-   "sort": "08:20",
-   "time": "8:20 am",
-   "title": "Family"
-  },
-  {
-   "date": "2026-12-14",
-   "sort": "10:00",
-   "time": "10:00 am - 10:30 am",
-   "title": "Meeting about a January event (details in Outlook)"
-  },
-  {
-   "date": "2026-12-15",
-   "sort": "10:00",
-   "time": "10:00 am - 12:00 pm",
-   "title": "Green Selling Time"
-  },
-  {
-   "date": "2026-12-15",
-   "sort": "13:00",
-   "time": "1:00 pm - 2:00 pm",
-   "title": "Winning AI Search in Financial Services"
-  },
-  {
-   "date": "2026-12-15",
-   "sort": "15:15",
-   "time": "3:15 pm - 5:05 pm",
-   "title": "Family"
-  }
- ],
- "callFocus": [
-  {
-   "day": "Mon",
-   "title": "Realtor Calls"
-  },
-  {
-   "day": "Tue",
-   "title": "Pipeline Updates"
-  },
-  {
-   "day": "Wed",
-   "title": "Preapprovals"
-  },
-  {
-   "day": "Thu",
-   "title": "Database",
-   "detail": "Birthdays, Annual Reviews, Post Closing Calls"
-  },
-  {
-   "day": "Fri",
-   "title": "Realtor Focus Calls"
-  }
- ],
- "bots": [
-  {
-   "bot": "Constraint",
-   "text": "Today's Monday run isn't in yet; it reads the replies that were due Fri 12/11."
-  },
-  {
-   "bot": "Nack",
-   "text": "Nothing new since 12/7. License renewals and the lender recertification are with Zac."
-  },
-  {
-   "bot": "Constraint",
-   "text": "12/7 finding posted to The Core Four: call the files we already have. Replies were due Fri 12/11."
-  },
-  {
-   "bot": "Constraint",
-   "text": "Jason's side is paused until the Maxam workflows match ours."
-  },
-  {
-   "bot": "Chief of Staff",
-   "text": "Tell it an order in Claude and every bot reads it before its next run."
-  }
- ]
+  "top3": [
+    {
+      "title": "AI Realtor Panel follow-up (held Tue Dec 8)",
+      "next": "Ask every attendee for a Google review (135 of 150)."
+    },
+    {
+      "title": "Call the files we already have",
+      "next": "You call all 6 pre-approved buyers (set for Wed 12/9); Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
+    },
+    {
+      "title": "Authority Engine: affordability post",
+      "next": "Claude drafts it at its own new address; you send insurance and flood ranges and one real file story."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "time": "",
+      "title": "Past clients not in GHL: salvage task due"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10 AM",
+      "title": "Buyer carousel posts (Citizens carousel)"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "title": "OneDrive cleanup and CE tasks due; scheduled Shorts end"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "",
+      "title": "GO! Coaching renewal (Jason's) bills",
+      "key": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "",
+      "title": "GO! Coaching renewal (yours) bills",
+      "key": true
+    }
+  ],
+  "leadsAttention": [
+    {
+      "text": "1 borrower follow-up on a new build is waiting on you",
+      "where": "GHL task",
+      "due": "2026-11-18"
+    },
+    {
+      "text": "158 people on the lead revival call list",
+      "where": "GHL smart list",
+      "due": ""
+    }
+  ],
+  "realtor": [
+    {
+      "text": "Call the 27 webinar registrants: panel invite first",
+      "where": "GHL smart list",
+      "due": "2026-11-17"
+    },
+    {
+      "text": "Send thank-you texts to your top 9 agents (last day 12/18)",
+      "where": "GHL task",
+      "due": "2026-12-11"
+    },
+    {
+      "text": "Reach out to Brenda (promised after the first of the year)",
+      "where": "GHL task",
+      "due": "2027-01-05"
+    }
+  ],
+  "decisions": [
+    "1. This week's focus is drafted: turn the panel into 3 Realtor appointments by Fri, call every working file, okay the GHL follow-up fixes. Okay it as this week's top 3, or change one?",
+    "2. GO! Coaching bills Jason on the 19th and you on the 21st. Renew at a lower level, or leave?",
+    "3. Realtor loan-update emails haven't gone out in 30 days because six workflows check the wrong value. Okay the fix?"
+  ],
+  "watch": [
+    {
+      "level": "warn",
+      "text": "Pre-approved buyer calls: 0 of 6 in the last 14 days."
+    },
+    {
+      "level": "warn",
+      "text": "Make webinar path: the Dec 2 recording isn't in the playlist yet, so the first real run hasn't started."
+    },
+    {
+      "level": "warn",
+      "text": "Make weekly video path: never tested. No weekly video recorded yet."
+    },
+    {
+      "level": "warn",
+      "text": "Playbook markup from Jason and Natalie: waiting since 11/8."
+    },
+    {
+      "level": "ok",
+      "text": "Daily outreach: Go Getter DMs run each morning; Instagram capped at 20 a run."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Reach out to Brenda (promised after the first of the year)",
+      "due": "2027-01-05",
+      "ids": [
+        "a2eHWzAdAGVUpPYmtMsH"
+      ]
+    },
+    {
+      "title": "Repost the WalletHub award (WFLA copy) on social",
+      "due": "2027-01-04",
+      "ids": [
+        "K3ncz7mkxUIgP2tnZOsP"
+      ]
+    },
+    {
+      "title": "Finish your 2026 CE so Zac can file your 2027 renewal",
+      "due": "2026-12-18",
+      "ids": [
+        "sswYFkaY0p4pej57MePv"
+      ]
+    },
+    {
+      "title": "OneDrive cleanup: duplicates and files to sort",
+      "due": "2026-12-18",
+      "ids": [
+        "yzkGulAgRMb5Z1dbpvxS"
+      ]
+    },
+    {
+      "title": "AEO: send the DSCR numbers for the vacant-property post",
+      "due": "2026-12-14",
+      "ids": [
+        "HymCw7xGriXBrKgLESFf"
+      ]
+    },
+    {
+      "title": "Record 4 buyer reels (Reel 3, A, B, C)",
+      "due": "2026-12-14",
+      "ids": [
+        "SkoC1o83FRuQeCM7nKvq"
+      ]
+    },
+    {
+      "title": "Refresh the website sitemap so the new pages show up",
+      "due": "2026-12-14",
+      "ids": [
+        "2EQHQBb8odZyPGsCRnpl"
+      ]
+    },
+    {
+      "title": "Record the buy-before-you-sell voice memo",
+      "due": "2026-12-14",
+      "ids": [
+        "tv6JqssJmBQ3PSiQTq1f"
+      ]
+    },
+    {
+      "title": "Past clients not in GHL: salvage the ones you can (47)",
+      "due": "2026-12-14",
+      "ids": [
+        "yJH5syOdtJNQsQMphnPM"
+      ]
+    },
+    {
+      "title": "Audit follow-up call (test contact)",
+      "due": "2026-12-11",
+      "ids": [
+        "1juYlQ8PoU6X9IfKb3m7"
+      ]
+    },
+    {
+      "title": "Run deep AI audit (test contact)",
+      "due": "2026-12-11",
+      "ids": [
+        "LNkPOtZj38bBrdOAQOrw"
+      ]
+    },
+    {
+      "title": "2 welcome-call tasks: new Agent Accelerator member (name in GHL)",
+      "due": "2026-12-11",
+      "n": 2,
+      "ids": [
+        "k0WXMsSqK5iJ4A1DB6uR",
+        "xNcfGZdOd6vdxT6sLb3j"
+      ]
+    },
+    {
+      "title": "Send thank-you texts to your top 9 agents (GO! Value Bomb)",
+      "due": "2026-12-11",
+      "ids": [
+        "5baymCeGaOClhXs3Euo0"
+      ]
+    },
+    {
+      "title": "Email signature update (details in GHL)",
+      "due": "2026-12-11",
+      "ids": [
+        "hdSX9eljjSqNaNfza9wf"
+      ]
+    },
+    {
+      "title": "Upload the first weekly video and its transcript",
+      "due": "2026-12-11",
+      "ids": [
+        "GRSG95oS8lEBSKFltwFp"
+      ]
+    },
+    {
+      "title": "Drop one past ChatGPT promo pack into the Second Brain",
+      "due": "2026-12-11",
+      "ids": [
+        "HC7RjYZ610ohjpawBCza"
+      ]
+    },
+    {
+      "title": "Review 17 GHL workflows from the 11/20 audit",
+      "due": "2026-12-11",
+      "ids": [
+        "t6XyAcImKQpSycTLrZwM"
+      ]
+    },
+    {
+      "title": "Playbook markup with Jason, Natalie and Zac",
+      "due": "2026-12-11",
+      "ids": [
+        "zF49C23MeuPMKh52SwQP"
+      ]
+    },
+    {
+      "title": "AEO: answer the 8 interview questions (down payment page)",
+      "due": "2026-12-04",
+      "ids": [
+        "Jra08WwZKnzEy6QcAJv8"
+      ]
+    },
+    {
+      "title": "Update the Maxam Mortgage sub-account (for Claude)",
+      "due": "2026-11-23",
+      "ids": [
+        "GaGbThWSyH6n44LGeeb4"
+      ]
+    },
+    {
+      "title": "Borrower follow-up: new build completion (name in GHL)",
+      "due": "2026-11-18",
+      "ids": [
+        "M7BQ0zWcAtKukFstSamy"
+      ]
+    },
+    {
+      "title": "Call the 27 webinar registrants: panel invite first",
+      "due": "2026-11-17",
+      "ids": [
+        "4WpG5i0l6kMQb1MC9ZQT"
+      ]
+    },
+    {
+      "title": "Blog settings: confirm them, then open a GHL ticket",
+      "due": "2026-11-14",
+      "ids": [
+        "e4vFHVtbDK88E2QNOtjh"
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "date": "2026-12-14",
+      "sort": "08:00",
+      "time": "8:00 am - 2:00 pm",
+      "title": "Travel"
+    },
+    {
+      "date": "2026-12-14",
+      "sort": "08:20",
+      "time": "8:20 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-14",
+      "sort": "10:00",
+      "time": "10:00 am - 10:30 am",
+      "title": "Meeting about a January event (details in Outlook)"
+    },
+    {
+      "date": "2026-12-15",
+      "sort": "10:00",
+      "time": "10:00 am - 12:00 pm",
+      "title": "Green Selling Time"
+    },
+    {
+      "date": "2026-12-15",
+      "sort": "13:00",
+      "time": "1:00 pm - 2:00 pm",
+      "title": "Winning AI Search in Financial Services"
+    },
+    {
+      "date": "2026-12-15",
+      "sort": "15:15",
+      "time": "3:15 pm - 5:05 pm",
+      "title": "Family"
+    }
+  ],
+  "callFocus": [
+    {
+      "day": "Mon",
+      "title": "Realtor Calls"
+    },
+    {
+      "day": "Tue",
+      "title": "Pipeline Updates"
+    },
+    {
+      "day": "Wed",
+      "title": "Preapprovals"
+    },
+    {
+      "day": "Thu",
+      "title": "Database",
+      "detail": "Birthdays, Annual Reviews, Post Closing Calls"
+    },
+    {
+      "day": "Fri",
+      "title": "Realtor Focus Calls"
+    }
+  ],
+  "bots": [
+    {
+      "bot": "Chief of Staff",
+      "text": "One place now: answer the numbered decisions in Claude by voice (\"Chief of Staff: 1 yes, 2 leave...\"). Other bots no longer message you."
+    },
+    {
+      "bot": "Constraint",
+      "text": "Today's Monday run started late (computer was asleep at 5:35); its finding isn't in yet."
+    },
+    {
+      "bot": "Nack",
+      "text": "Nothing new since 12/7. License renewals and the lender recertification are with Zac."
+    },
+    {
+      "bot": "Constraint",
+      "text": "12/7 finding posted to The Core Four: call the files we already have. Replies were due Fri 12/11."
+    },
+    {
+      "bot": "Constraint",
+      "text": "Jason's side is paused until the Maxam workflows match ours."
+    }
+  ]
 }
