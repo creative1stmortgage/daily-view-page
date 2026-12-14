@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:48:59Z",
+  "updated": "2026-12-14T20:54:13Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -99,9 +99,9 @@
     }
   ],
   "decisions": [
-    "1. This week's focus is drafted: turn the panel into 3 Realtor appointments by Fri, call every working file, okay the GHL follow-up fixes. Okay it as this week's top 3, or change one?",
-    "2. GO! Coaching bills Jason on the 19th and you on the 21st. Renew at a lower level, or leave?",
-    "3. Realtor loan-update emails haven't gone out in 30 days because six workflows check the wrong value. Okay the fix?"
+    "1. The Authority Engine can start a topic without your take. Okay a small change so it never starts one without a \"RYAN TAKE:\" line?",
+    "2. The St. Pete affordability post needs two things from you: a typical homeowners and flood insurance range, and a 2-3 sentence story from a real file, no names.",
+    "3. The FHA and VA loan-limit posts need 2027 numbers before 1/1. Okay the updates?"
   ],
   "watch": [
     {
