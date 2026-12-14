@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:14:57Z",
+ "updated": "2026-12-14T15:22:09Z",
  "leads": {
   "month": "2026-12",
   "count": 3,
@@ -42,24 +42,14 @@
  ],
  "events": [
   {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Open-loops checklist: close every loop by Sunday"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Buyer carousels post (Dec 13 and 16)"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Four Realtor carousels post (Dec 13-14)"
-  },
-  {
    "date": "2026-12-14",
    "time": "",
    "title": "Past clients not in GHL: salvage task due"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10 AM",
+   "title": "Buyer carousel posts (Citizens carousel)"
   },
   {
    "date": "2026-12-18",
@@ -69,12 +59,14 @@
   {
    "date": "2026-12-19",
    "time": "",
-   "title": "GO! Coaching renewal (Jason's) bills"
+   "title": "GO! Coaching renewal (Jason's) bills",
+   "key": true
   },
   {
    "date": "2026-12-21",
    "time": "",
-   "title": "GO! Coaching renewal (yours) bills"
+   "title": "GO! Coaching renewal (yours) bills",
+   "key": true
   }
  ],
  "leadsAttention": [
@@ -82,11 +74,6 @@
    "text": "1 borrower follow-up on a new build is waiting on you",
    "where": "GHL task",
    "due": "2026-11-18"
-  },
-  {
-   "text": "1 pre-approved buyer is waiting on a call",
-   "where": "GHL task",
-   "due": "2026-12-11"
   },
   {
    "text": "158 people on the lead revival call list",
@@ -99,6 +86,11 @@
    "text": "Call the 27 webinar registrants: panel invite first",
    "where": "GHL smart list",
    "due": "2026-11-17"
+  },
+  {
+   "text": "Send thank-you texts to your top 9 agents (last day 12/18)",
+   "where": "GHL task",
+   "due": "2026-12-11"
   },
   {
    "text": "Reach out to Brenda (promised after the first of the year)",
@@ -163,6 +155,27 @@
    ]
   },
   {
+   "title": "AEO: send the DSCR numbers for the vacant-property post",
+   "due": "2026-12-14",
+   "ids": [
+    "HymCw7xGriXBrKgLESFf"
+   ]
+  },
+  {
+   "title": "Record 4 buyer reels (Reel 3, A, B, C)",
+   "due": "2026-12-14",
+   "ids": [
+    "SkoC1o83FRuQeCM7nKvq"
+   ]
+  },
+  {
+   "title": "Refresh the website sitemap so the new pages show up",
+   "due": "2026-12-14",
+   "ids": [
+    "2EQHQBb8odZyPGsCRnpl"
+   ]
+  },
+  {
    "title": "Record the buy-before-you-sell voice memo",
    "due": "2026-12-14",
    "ids": [
@@ -177,17 +190,26 @@
    ]
   },
   {
-   "title": "Select a lost reason (test contact)",
-   "due": "2026-12-12",
+   "title": "Audit follow-up call (test contact)",
+   "due": "2026-12-11",
    "ids": [
-    "MpTeuRZiVSeart1PKDWE"
+    "1juYlQ8PoU6X9IfKb3m7"
    ]
   },
   {
-   "title": "Pre-approved buyer: call (name in GHL)",
+   "title": "Run deep AI audit (test contact)",
    "due": "2026-12-11",
    "ids": [
-    "g8IWvuxKpWd3VzxgnQIH"
+    "LNkPOtZj38bBrdOAQOrw"
+   ]
+  },
+  {
+   "title": "2 welcome-call tasks: new Agent Accelerator member (name in GHL)",
+   "due": "2026-12-11",
+   "n": 2,
+   "ids": [
+    "k0WXMsSqK5iJ4A1DB6uR",
+    "xNcfGZdOd6vdxT6sLb3j"
    ]
   },
   {
@@ -270,15 +292,39 @@
  ],
  "appointments": [
   {
-   "date": "2026-12-12",
-   "sort": "18:00",
-   "time": "6:00 pm - 7:30 pm",
+   "date": "2026-12-14",
+   "sort": "08:00",
+   "time": "8:00 am - 2:00 pm",
+   "title": "Travel"
+  },
+  {
+   "date": "2026-12-14",
+   "sort": "08:20",
+   "time": "8:20 am",
    "title": "Family"
   },
   {
-   "date": "2026-12-13",
-   "sort": "06:25",
-   "time": "6:25 am",
+   "date": "2026-12-14",
+   "sort": "10:00",
+   "time": "10:00 am - 10:30 am",
+   "title": "Meeting about a January event (details in Outlook)"
+  },
+  {
+   "date": "2026-12-15",
+   "sort": "10:00",
+   "time": "10:00 am - 12:00 pm",
+   "title": "Green Selling Time"
+  },
+  {
+   "date": "2026-12-15",
+   "sort": "13:00",
+   "time": "1:00 pm - 2:00 pm",
+   "title": "Winning AI Search in Financial Services"
+  },
+  {
+   "date": "2026-12-15",
+   "sort": "15:15",
+   "time": "3:15 pm - 5:05 pm",
    "title": "Family"
   }
  ],
@@ -307,8 +353,12 @@
  ],
  "bots": [
   {
+   "bot": "Constraint",
+   "text": "Today's Monday run isn't in yet; it reads the replies that were due Fri 12/11."
+  },
+  {
    "bot": "Nack",
-   "text": "Nothing new today. License renewals and the lender recertification are with Zac."
+   "text": "Nothing new since 12/7. License renewals and the lender recertification are with Zac."
   },
   {
    "bot": "Constraint",
