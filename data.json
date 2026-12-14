@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:58:32Z",
+  "updated": "2026-12-14T21:02:02Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -100,8 +100,8 @@
   ],
   "decisions": [
     "1. The St. Pete affordability post needs two things from you: a typical homeowners and flood insurance range, and a 2-3 sentence story from a real file, no names.",
-    "2. The AI Audit email to agents is drafted. Which booking link should it send them to?",
-    "3. The Realtor loan-update emails are being fixed. Should your own loan files trigger them too, or only Zac's?"
+    "2. The AI Audit email now sends agents to the AI Audit calendar. Okay the email as drafted, or change something?",
+    "3. The Realtor loan-update fixes are okayed, including adding the missing steps for your files. Who makes them: Claude, Zac, or EmpowerLO?"
   ],
   "watch": [
     {
