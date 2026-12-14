@@ -1,0 +1,135 @@
+{
+  "updated": "2026-12-14T20:30:00Z",
+  "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
+  "bots": [
+    {
+      "id": "ryan", "name": "Ryan", "tier": "lead", "reports_to": "", "role": "Broker/Owner. Sets the orders every bot follows.",
+      "runs_on": "", "schedule": "", "sched": null, "last_proof": null,
+      "status": "lead", "task": "", "needs_you": "", "next": "", "skills": [], "tools": []
+    },
+    {
+      "id": "advisory", "name": "Advisory Board 2.0", "tier": "lead", "reports_to": "ryan", "role": "Outside advice on big calls.",
+      "runs_on": "Claude chat", "schedule": "When Ryan asks", "sched": null, "last_proof": null,
+      "status": "idle", "task": "", "needs_you": "", "next": "Ask it to weigh in on a decision.",
+      "skills": ["Board seats"], "tools": ["Claude"]
+    },
+    {
+      "id": "cos", "name": "Chief of Staff", "tier": "lead", "reports_to": "ryan", "role": "Writes the Daily View brief and passes Ryan's orders to every bot.",
+      "runs_on": "Laptop (Claude desktop app)", "schedule": "Mon to Sat, 6:00 AM",
+      "sched": {"days": [1,2,3,4,5,6], "at": "06:00", "grace_min": 90}, "last_proof": "2026-12-14T15:22:09Z",
+      "status": "working", "task": "Today's brief ran at 10:22 AM, not 6, because the laptop app wasn't open at 6.",
+      "needs_you": "", "next": "Tomorrow 6:00 AM brief.",
+      "skills": ["chief-of-staff", "Daily View refresh"], "tools": ["GHL", "Outlook", "Google Drive", "GitHub"]
+    },
+    {
+      "id": "nack", "name": "Nack", "tier": "manager", "reports_to": "cos", "role": "Ops manager. Daily check on renewals, recertifications and admin.",
+      "runs_on": "Laptop (part of the 6 AM run)", "schedule": "Mon to Sat, with the 6 AM run",
+      "sched": {"days": [1,2,3,4,5,6], "at": "06:00", "grace_min": 120}, "last_proof": "2026-12-14T15:25:12Z",
+      "status": "waiting", "task": "Tracking 2027 license renewals (due Dec 31) and one lender recertification.",
+      "needs_you": "", "waiting_on": "Zac files each renewal once that person's CE is done.", "next": "Tomorrow's ops check.",
+      "skills": ["nack", "admin-worker", "ghl-troubleshooting"], "tools": ["Google Drive", "GHL"]
+    },
+    {
+      "id": "constraint", "name": "Constraint Bot", "tier": "manager", "reports_to": "cos", "role": "Finds the one thing slowing loans down each week.",
+      "runs_on": "Laptop (Claude desktop app)", "schedule": "Mondays, 5:35 AM",
+      "sched": {"days": [1], "at": "05:35", "grace_min": 120}, "last_proof": "2026-12-07T11:32:30Z",
+      "status": "missed", "task": "Today's Monday review didn't run. Last finding (Dec 7) went to The Core Four; replies were due Dec 11.",
+      "needs_you": "Open the Claude desktop app on the laptop so the missed run catches up, then okay its post.",
+      "next": "Catches up the next time the app opens.",
+      "skills": ["constraint-bot"], "tools": ["GHL", "Teams"]
+    },
+    {
+      "id": "strategist", "name": "Creative Strategist", "tier": "manager", "reports_to": "cos", "role": "Planned: content and campaign ideas.",
+      "runs_on": "", "schedule": "", "sched": null, "last_proof": null,
+      "status": "not_built", "task": "", "needs_you": "", "next": "Needs a job description and a first order.", "skills": [], "tools": []
+    },
+    {
+      "id": "deal", "name": "Deal Bot", "tier": "manager", "reports_to": "cos", "role": "Planned: watch every open file and flag the next call.",
+      "runs_on": "", "schedule": "", "sched": null, "last_proof": null,
+      "status": "not_built", "task": "", "needs_you": "", "next": "Needs a job description and a first order.", "skills": [], "tools": []
+    },
+    {
+      "id": "brand", "name": "Brand Bot", "tier": "manager", "reports_to": "cos", "role": "Planned: reviews, listings and brand checks.",
+      "runs_on": "", "schedule": "", "sched": null, "last_proof": null,
+      "status": "not_built", "task": "", "needs_you": "", "next": "Needs a job description and a first order.", "skills": [], "tools": []
+    },
+    {
+      "id": "claude", "name": "Claude", "tier": "crew", "reports_to": "ryan", "role": "Builder: website, GHL fixes, Authority Engine, AEO loop, dashboards.",
+      "runs_on": "Claude Duet, cloud and laptop", "schedule": "On request, plus overnight Authority Engine runs",
+      "sched": null, "last_proof": "2026-12-14T19:46:26Z",
+      "status": "needs_you", "task": "Building this bot board. Tonight: fact-check fixes and a rerun on 3 article drafts.",
+      "needs_you": "DSCR numbers for the vacant-property post (or a yes for Zac to pull them), your 8 down payment interview answers, and a yes to publish the lost-loan workflow.",
+      "next": "Program pages are ready for your review.",
+      "skills": ["Authority Engine", "AEO Monday Loop", "Daily View", "Sentinel"], "tools": ["GHL", "Google Drive", "GitHub", "Keyword.com", "Website"]
+    },
+    {
+      "id": "scout", "name": "Scout", "tier": "crew", "reports_to": "ryan", "role": "Overnight worker (ChatGPT). Picks up task files in the raw folder.",
+      "runs_on": "ChatGPT", "schedule": "Overnight and on request",
+      "sched": null, "last_proof": "2026-12-14T19:54:07Z",
+      "status": "working", "task": "Today: social post scheduling, artwork review and a Search Console baseline.",
+      "needs_you": "", "next": "Reads new task files tonight.",
+      "skills": ["social-posts"], "tools": ["Google Drive", "Canva", "GHL Social Planner"]
+    },
+    {
+      "id": "gogetter", "name": "Go Getter", "tier": "crew", "reports_to": "ryan", "role": "Sends the daily Realtor DMs after your yes.",
+      "runs_on": "Meta Muse", "schedule": "Mon to Sat, 9:00 AM",
+      "sched": {"days": [1,2,3,4,5,6], "at": "09:00", "grace_min": 240}, "last_proof": "2026-12-14T19:21:03Z",
+      "status": "needs_you", "task": "Sent 10 DMs this afternoon. The morning list was empty until the sheet filled.",
+      "needs_you": "12 Realtors need a step only you can take: 10 friend requests, 1 follow and 1 manual send.",
+      "next": "Tomorrow 9:00 AM.",
+      "skills": ["Realtor outreach"], "tools": ["Facebook", "Instagram", "Outreach sheet"]
+    },
+    {
+      "id": "codex", "name": "Codex", "tier": "crew", "reports_to": "ryan", "role": "Growth Engine and call summaries.",
+      "runs_on": "Codex", "schedule": "On request",
+      "sched": null, "last_proof": "2026-12-14T17:58:17Z",
+      "status": "idle", "task": "Wrote a voiceover Reels skill today. Nothing queued after that.",
+      "needs_you": "", "next": "Give it the next job.",
+      "skills": ["Call summaries", "Reels voiceover"], "tools": ["Google Drive"]
+    },
+    {
+      "id": "instinct", "name": "Instinct", "tier": "crew", "reports_to": "ryan", "role": "Chat on WhatsApp.",
+      "runs_on": "WhatsApp", "schedule": "When you message it",
+      "sched": null, "last_proof": null,
+      "status": "idle", "task": "", "needs_you": "", "next": "Chat only. No standing job.",
+      "skills": [], "tools": ["WhatsApp"]
+    },
+    {
+      "id": "r-bot-check", "name": "Daily bot check", "tier": "routine", "reports_to": "cos", "role": "Checks every bot left its proof, fixes the Daily View if it's missing.",
+      "runs_on": "Cloud routine", "schedule": "Mon to Sat, 7:15 AM",
+      "sched": {"days": [1,2,3,4,5,6], "at": "07:15", "grace_min": 60}, "last_proof": "2026-12-14T12:16:18Z",
+      "status": "working", "task": "Ran today and flagged the late 6 AM run.", "needs_you": "", "next": "Tomorrow 7:15 AM.", "skills": [], "tools": []
+    },
+    {
+      "id": "r-aeo", "name": "AEO Monday Loop", "tier": "routine", "reports_to": "claude", "role": "Measures how often AI names Creative 1st and picks the next page to fix.",
+      "runs_on": "Cloud routine", "schedule": "Mondays, 4:46 AM",
+      "sched": {"days": [1], "at": "04:46", "grace_min": 60}, "last_proof": "2026-12-14T09:49:45Z",
+      "status": "needs_you", "task": "Named in 33% of AI answers this week, up from 23% at the start.",
+      "needs_you": "DSCR numbers for the vacant-property post (same ask as Claude's).", "next": "Next Monday.", "skills": [], "tools": []
+    },
+    {
+      "id": "r-sentinel", "name": "Sentinel refresh", "tier": "routine", "reports_to": "claude", "role": "Updates the Sentinel page. Laptop runs it, the cloud backs it up.",
+      "runs_on": "Laptop, cloud backup at 9:40", "schedule": "Tuesdays, 9:00 AM",
+      "sched": {"days": [2], "at": "09:00", "grace_min": 60}, "last_proof": "2026-12-10T12:34:14Z",
+      "status": "working", "task": "Last refresh Dec 10. Next one tomorrow.", "needs_you": "", "next": "Tue 9:00 AM, backup 9:40 AM.", "skills": [], "tools": []
+    },
+    {
+      "id": "r-teams", "name": "Teams watch", "tier": "routine", "reports_to": "cos", "role": "Flags build or do asks from the team in Teams.",
+      "runs_on": "Cloud routine", "schedule": "Mon to Sat, 9:47 AM, 1:47 PM, 3:47 PM",
+      "sched": {"days": [1,2,3,4,5,6], "at": "09:47", "grace_min": 90}, "last_proof": "2026-12-14T17:49:01Z",
+      "status": "working", "task": "Last check 12:49 PM.", "needs_you": "", "next": "Next check 3:48 PM.", "skills": [], "tools": []
+    },
+    {
+      "id": "r-brief", "name": "Morning brief and check-ins", "tier": "routine", "reports_to": "cos", "role": "Your Claude Duet brief and the check-ins through the day.",
+      "runs_on": "Cloud routine", "schedule": "Daily brief, check-ins every 3 hours",
+      "sched": {"days": [0,1,2,3,4,5,6], "at": "08:27", "grace_min": 60}, "last_proof": "2026-12-14T17:59:29Z",
+      "status": "working", "task": "Brief and check-ins ran today.", "needs_you": "", "next": "Next check-in 4:57 PM.", "skills": [], "tools": []
+    }
+  ],
+  "unassigned": [
+    "Team playbook: pull every checklist and SOP Zac sends (due Dec 19) into one playbook.",
+    "Past-client salvage list: pick who to reach and hand the calls out.",
+    "Agent Accelerator: first skills for the community build.",
+    "Jason's account: copy today's GHL fixes once browser access is set up."
+  ]
+}

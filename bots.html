@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bot Board | Creative 1st Mortgage</title>
+<style>
+:root {
+  color-scheme: dark;
+  --fg: #e8eaef; --muted: #9aa3b2; --bg: #12151b; --panel: #1b1f27; --line: #2c323d;
+  --ok: #4cc38a; --bad: #f2716b; --warn: #e0a04a; --info: #5b9bff; --idle: #7d8696;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+.wrap { padding: clamp(10px, 2.2vw, 24px); padding-bottom: 40px; display: grid; gap: clamp(14px, 2vw, 22px); }
+h1 { font-size: 26px; font-weight: 600; margin: 0; }
+h2 { font-size: 16px; font-weight: 600; margin: 0 0 10px; }
+p { margin: 0; }
+a { color: var(--info); }
+.muted { color: var(--muted); font-size: 13px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 56px; height: 56px; border-radius: 50%; box-shadow: 0 0 0 1px var(--line); }
+.brand .org { font-size: 13px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.stale { border: 1px solid var(--warn); color: var(--warn); border-radius: 10px; padding: 10px 14px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.chip[aria-pressed="true"] { border-color: var(--fg); }
+.chip b { font-weight: 700; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+.s-working .dot, .dot.s-working { background: var(--ok); }
+.s-needs_you .dot, .dot.s-needs_you { background: var(--warn); }
+.s-waiting .dot, .dot.s-waiting { background: var(--info); }
+.s-missed .dot, .dot.s-missed { background: var(--bad); }
+.s-idle .dot, .dot.s-idle { background: var(--idle); }
+.s-not_built .dot, .dot.s-not_built { background: transparent; border: 1px dashed var(--idle); }
+.asks { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.asks li { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: baseline; }
+.asks .who { font-weight: 600; }
+.tier { display: grid; gap: 10px; }
+.tier-name { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.row { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--idle); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; }
+.card.s-working { border-left-color: var(--ok); }
+.card.s-needs_you { border-left-color: var(--warn); }
+.card.s-waiting { border-left-color: var(--info); }
+.card.s-missed { border-left-color: var(--bad); }
+.card.s-not_built { border-style: dashed; border-left-style: solid; opacity: .75; }
+.card.s-lead { border-left-color: var(--fg); }
+.top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.name { font-weight: 600; font-size: 16px; }
+.badge { font-size: 12px; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+.task { font-size: 14px; }
+.ask { background: rgba(224,160,74,.1); border: 1px solid rgba(224,160,74,.35); border-radius: 8px; padding: 6px 8px; font-size: 14px; }
+.wait { background: rgba(91,155,255,.08); border: 1px solid rgba(91,155,255,.3); border-radius: 8px; padding: 6px 8px; font-size: 14px; }
+.miss { background: rgba(242,113,107,.1); border: 1px solid rgba(242,113,107,.35); border-radius: 8px; padding: 6px 8px; font-size: 14px; }
+details { font-size: 13px; color: var(--muted); }
+summary { cursor: pointer; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.tag { border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 12px; }
+.empty { color: var(--muted); font-size: 14px; }
+ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <img src="logo.png" alt="">
+    <div>
+      <div class="org">Creative 1st Mortgage</div>
+      <h1>Bot Board</h1>
+      <p class="muted" id="updated">Loading…</p>
+    </div>
+  </div>
+  <div class="stale" id="stale" hidden>This board is more than a day old. Ask Claude to "refresh the bot board."</div>
+
+  <div class="chips" id="chips" role="group" aria-label="Filter by state"></div>
+
+  <section class="panel" id="needs">
+    <h2>Needs you</h2>
+    <ul class="asks" id="asks"></ul>
+  </section>
+
+  <section id="chart" class="tier" aria-label="Org chart"></section>
+
+  <section class="panel">
+    <h2>No task assigned</h2>
+    <p class="muted" style="margin-bottom:8px">These bots are free. Hand one of them a job from the list below.</p>
+    <ul class="plain" id="idle"></ul>
+  </section>
+
+  <section class="panel">
+    <h2>Work with no bot on it</h2>
+    <ul class="plain" id="unassigned"></ul>
+  </section>
+
+  <div class="legend" id="legend"></div>
+  <p class="muted"><a href="./">Back to the Daily View</a></p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  var LABEL = { working: 'Working', needs_you: 'Needs you', waiting: 'Waiting on someone', missed: 'Missed its run', idle: 'No task', not_built: 'Not built yet' };
+  var ORDER = ['needs_you', 'missed', 'waiting', 'working', 'idle', 'not_built'];
+  var TIERS = [['lead', 'Leadership'], ['manager', 'Managers'], ['crew', 'Crew'], ['routine', 'Scheduled routines']];
+  var TZ = 'America/New_York';
+  var fmtParts = new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false, weekday: 'short' });
+  var DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  var et = function (d) {
+    var p = {}; fmtParts.formatToParts(d).forEach(function (x) { p[x.type] = x.value; });
+    var h = p.hour === '24' ? '00' : p.hour;
+    return { ymd: p.year + '-' + p.month + '-' + p.day, hm: h + ':' + p.minute, dow: DOW[p.weekday] };
+  };
+  var mins = function (hm) { var a = hm.split(':'); return +a[0] * 60 + +a[1]; };
+  // The latest time this bot should have left proof, as "YYYY-MM-DD HH:MM" Eastern, counting its grace time.
+  var lastDue = function (s, now) {
+    for (var i = 0; i < 8; i++) {
+      var p = et(new Date(now.getTime() - i * 864e5));
+      if (s.days.indexOf(p.dow) < 0) continue;
+      if (i === 0 && mins(p.hm) < mins(s.at) + (s.grace_min || 60)) continue;
+      return p.ymd + ' ' + s.at;
+    }
+    return null;
+  };
+  var dueText = function (due) {
+    var a = due.split(' '), d = a[0].split('-'), t = a[1].split(':'), h = +t[0];
+    var day = new Date(Date.UTC(+d[0], +d[1] - 1, +d[2])).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' });
+    return day + ', ' + ((h % 12) || 12) + ':' + t[1] + (h < 12 ? ' AM' : ' PM');
+  };
+  var when = function (iso) {
+    var d = new Date(iso);
+    return d.toLocaleString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  };
+
+  fetch('bots.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(draw).catch(function () {
+    $('updated').textContent = 'The bot list could not load. Try again in a minute.';
+  });
+
+  function draw(data) {
+    var now = new Date();
+    var updated = new Date(data.updated);
+    $('updated').textContent = 'Updated ' + when(data.updated) + ' Eastern. ' + (data.note || '');
+    $('stale').hidden = now - updated < 26 * 36e5;
+
+    var bots = data.bots.map(function (b) {
+      var s = b.status;
+      if (b.sched && b.last_proof && s !== 'not_built') {
+        var due = lastDue(b.sched, now);
+        var p = et(new Date(b.last_proof));
+        if (due && (p.ymd + ' ' + p.hm) < due) { s = 'missed'; b._late = "Hasn't run since " + when(b.last_proof) + '. It was due ' + dueText(due) + '.'; }
+      }
+      b._s = s; return b;
+    });
+    var byId = {}; bots.forEach(function (b) { byId[b.id] = b; });
+
+    // Filter chips
+    var filter = null, counts = {};
+    bots.forEach(function (b) { if (b._s !== 'lead') counts[b._s] = (counts[b._s] || 0) + 1; });
+    var chips = $('chips');
+    var all = el('button', 'chip'); all.innerHTML = '<b>' + bots.filter(function (b) { return b._s !== 'lead'; }).length + '</b> All';
+    all.setAttribute('aria-pressed', 'true'); chips.appendChild(all);
+    var btns = [all];
+    ORDER.forEach(function (k) {
+      if (!counts[k]) return;
+      var c = el('button', 'chip s-' + k); c.appendChild(el('span', 'dot'));
+      var t = el('span'); t.innerHTML = '<b>' + counts[k] + '</b> '; t.appendChild(document.createTextNode(LABEL[k])); c.appendChild(t);
+      c.setAttribute('aria-pressed', 'false'); c.dataset.k = k; chips.appendChild(c); btns.push(c);
+    });
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        filter = b.dataset.k || null;
+        btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        paintChart();
+      });
+    });
+
+    // Needs you: every ask, missed runs first
+    var asks = $('asks');
+    var list = bots.filter(function (b) { return b._s === 'missed' || b.needs_you; });
+    list.sort(function (a, b) { return (a._s === 'missed' ? 0 : 1) - (b._s === 'missed' ? 0 : 1); });
+    if (!list.length) asks.appendChild(el('li', 'empty', 'Nothing needs you right now.'));
+    list.forEach(function (b) {
+      var li = el('li'); li.appendChild(el('span', 'dot s-' + b._s));
+      var t = el('div'); t.appendChild(el('span', 'who', b.name + ': '));
+      t.appendChild(document.createTextNode(b.needs_you || b._late || 'Missed its run.'));
+      li.appendChild(t); asks.appendChild(li);
+    });
+
+    // Idle and not built
+    var idle = $('idle');
+    var free = bots.filter(function (b) { return b._s === 'idle' || b._s === 'not_built'; });
+    if (!free.length) idle.appendChild(el('li', 'empty', 'Every bot has a job.'));
+    free.forEach(function (b) { idle.appendChild(el('li', null, b.name + ' (' + LABEL[b._s].toLowerCase() + '): ' + (b.next || b.role))); });
+
+    var un = $('unassigned');
+    (data.unassigned || []).forEach(function (t) { un.appendChild(el('li', null, t)); });
+    if (!(data.unassigned || []).length) un.appendChild(el('li', 'empty', 'Nothing waiting for an owner.'));
+
+    // Legend
+    ORDER.forEach(function (k) { var s = el('span'); s.appendChild(el('span', 'dot s-' + k)); s.appendChild(document.createTextNode(LABEL[k])); $('legend').appendChild(s); });
+
+    function card(b) {
+      var c = el('article', 'card s-' + b._s);
+      var top = el('div', 'top'); top.appendChild(el('span', 'name', b.name));
+      if (LABEL[b._s]) { var bd = el('span', 'badge s-' + b._s); bd.appendChild(el('span', 'dot')); bd.appendChild(document.createTextNode(LABEL[b._s])); top.appendChild(bd); }
+      c.appendChild(top);
+      c.appendChild(el('p', 'muted', b.role));
+      if (b.reports_to && byId[b.reports_to]) c.appendChild(el('p', 'muted', 'Reports to ' + byId[b.reports_to].name));
+      if (b.task) c.appendChild(el('p', 'task', b.task));
+      if (b._late) c.appendChild(el('p', 'miss', b._late));
+      if (b.needs_you) c.appendChild(el('p', 'ask', 'Needs you: ' + b.needs_you));
+      if (b.waiting_on) c.appendChild(el('p', 'wait', 'Waiting on: ' + b.waiting_on));
+      if (b.next) c.appendChild(el('p', 'muted', 'Next: ' + b.next));
+      if (b.runs_on || (b.skills || []).length || (b.tools || []).length) {
+        var d = el('details'); d.appendChild(el('summary', null, 'How it runs'));
+        if (b.runs_on) d.appendChild(el('p', null, 'Runs on: ' + b.runs_on + (b.schedule ? ', ' + b.schedule : '')));
+        if (b.last_proof) d.appendChild(el('p', null, 'Last proof: ' + when(b.last_proof)));
+        var tags = el('div', 'tags');
+        (b.skills || []).forEach(function (s) { tags.appendChild(el('span', 'tag', 'skill: ' + s)); });
+        (b.tools || []).forEach(function (s) { tags.appendChild(el('span', 'tag', s)); });
+        if (tags.childNodes.length) d.appendChild(tags);
+        c.appendChild(d);
+      }
+      return c;
+    }
+
+    function paintChart() {
+      var chart = $('chart'); chart.innerHTML = '';
+      TIERS.forEach(function (t) {
+        var items = bots.filter(function (b) { return b.tier === t[0] && (!filter || b._s === filter || (b._s === 'lead' && !filter)); });
+        if (!items.length) return;
+        var wrap = el('div', 'tier'); wrap.appendChild(el('div', 'tier-name', t[1]));
+        var row = el('div', 'row'); items.forEach(function (b) { row.appendChild(card(b)); });
+        wrap.appendChild(row); chart.appendChild(wrap);
+      });
+    }
+    paintChart();
+  }
+})();
+</script>
+</body>
+</html>
