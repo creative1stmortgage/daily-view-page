@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:02:02Z",
+  "updated": "2026-12-15T11:17:16Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -28,33 +28,44 @@
   },
   "top3": [
     {
-      "title": "AI Realtor Panel follow-up (held Tue Dec 8)",
-      "next": "Ask every attendee for a Google review (135 of 150)."
+      "title": "Turn the panel into Realtor appointments",
+      "next": "Recap DM to every attendee; book follow-up calls. Proof: 3 Realtor appointments by Fri 12/18."
     },
     {
-      "title": "Call the files we already have",
-      "next": "You call all 6 pre-approved buyers (set for Wed 12/9); Zac and Natalie call theirs. Proof: all 12 show a call by Fri 12/11."
+      "title": "Close loans already in the pipeline",
+      "next": "Call every pre-approved and App Completed file, plus the revival list. Proof: every working file shows a call by Fri 12/18."
     },
     {
-      "title": "Authority Engine: affordability post",
-      "next": "Claude drafts it at its own new address; you send insurance and flood ranges and one real file story."
+      "title": "Fix what blocks follow-up (GHL)",
+      "next": "Realtor loan-update fixes (okayed), publish the buyer pre-approval check-in, move the 137 into Not Yet Ready v2."
     }
   ],
   "events": [
     {
-      "date": "2026-12-14",
-      "time": "",
-      "title": "Past clients not in GHL: salvage task due"
+      "date": "2026-12-16",
+      "time": "10 AM",
+      "title": "Buyer carousel post (Citizens carousel)"
     },
     {
       "date": "2026-12-16",
-      "time": "10 AM",
-      "title": "Buyer carousel posts (Citizens carousel)"
+      "time": "",
+      "title": "One hour of pre-approved buyer calls (Constraint Bot's fix)"
     },
     {
       "date": "2026-12-18",
       "time": "",
-      "title": "OneDrive cleanup and CE tasks due; scheduled Shorts end"
+      "title": "Proof day: 3 Realtor appointments and every working file called",
+      "key": true
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "title": "OneDrive cleanup and CE tasks due; thank-you texts last day; scheduled Shorts end"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "title": "Core Four replies due on the constraint post"
     },
     {
       "date": "2026-12-19",
@@ -63,10 +74,9 @@
       "key": true
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "time": "",
-      "title": "GO! Coaching renewal (yours) bills",
-      "key": true
+      "title": "Natalie out through 1/2: her files need dated next steps first"
     }
   ],
   "leadsAttention": [
@@ -93,36 +103,41 @@
       "due": "2026-12-11"
     },
     {
+      "text": "Welcome call: new Agent Accelerator member (name in GHL)",
+      "where": "GHL task",
+      "due": "2026-12-11"
+    },
+    {
       "text": "Reach out to Brenda (promised after the first of the year)",
       "where": "GHL task",
       "due": "2027-01-05"
     }
   ],
   "decisions": [
-    "1. The St. Pete affordability post needs two things from you: a typical homeowners and flood insurance range, and a 2-3 sentence story from a real file, no names.",
-    "2. The AI Audit email now sends agents to the AI Audit calendar. Okay the email as drafted, or change something?",
-    "3. The Realtor loan-update fixes are okayed, including adding the missing steps for your files. Who makes them: Claude, Zac, or EmpowerLO?"
+    "1. Go Getter has held Gina's audit check-in DM since 12/12 because it skips her open panel thread. Swap it for the approved panel recap DM, or leave her for you to write by hand?",
+    "2. Go Getter still can't open a Messenger chat with Brian (tried 12/12 to 12/14), so his recap DM is stuck. Will you send it by hand, or close Facebook for him?",
+    "3. The Realtor loan-update fixes are okayed, but no one is set to make them, so agents still get no updates at those steps. Who makes them: Claude, Zac, or EmpowerLO?"
   ],
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 0 of 6 in the last 14 days."
+      "text": "Pre-approved buyer calls: 6 of 8 not called in 14+ days (12/14)."
+    },
+    {
+      "level": "warn",
+      "text": "Realtor loan-update emails aren't going out at some steps; fix okayed, not made yet."
+    },
+    {
+      "level": "warn",
+      "text": "Revival list: 0 applications so far; buyer pre-approval check-in still a draft."
     },
     {
       "level": "warn",
       "text": "Make webinar path: the Dec 2 recording isn't in the playlist yet, so the first real run hasn't started."
     },
     {
-      "level": "warn",
-      "text": "Make weekly video path: never tested. No weekly video recorded yet."
-    },
-    {
-      "level": "warn",
-      "text": "Playbook markup from Jason and Natalie: waiting since 11/8."
-    },
-    {
       "level": "ok",
-      "text": "Daily outreach: Go Getter DMs run each morning; Instagram capped at 20 a run."
+      "text": "Daily outreach: Go Getter DMs run each morning; Instagram capped at 10 a run."
     }
   ],
   "tasks": [
@@ -204,12 +219,10 @@
       ]
     },
     {
-      "title": "2 welcome-call tasks: new Agent Accelerator member (name in GHL)",
+      "title": "Welcome call: new Agent Accelerator member (name in GHL)",
       "due": "2026-12-11",
-      "n": 2,
       "ids": [
-        "k0WXMsSqK5iJ4A1DB6uR",
-        "xNcfGZdOd6vdxT6sLb3j"
+        "k0WXMsSqK5iJ4A1DB6uR"
       ]
     },
     {
@@ -292,22 +305,10 @@
   ],
   "appointments": [
     {
-      "date": "2026-12-14",
-      "sort": "08:00",
-      "time": "8:00 am - 2:00 pm",
-      "title": "Travel"
-    },
-    {
-      "date": "2026-12-14",
-      "sort": "08:20",
-      "time": "8:20 am",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-14",
-      "sort": "10:00",
-      "time": "10:00 am - 10:30 am",
-      "title": "Meeting about a January event (details in Outlook)"
+      "date": "2026-12-15",
+      "sort": "09:00",
+      "time": "9:00 am - 9:15 am",
+      "title": "Finish GHL sign-in and schedule Zac's reel"
     },
     {
       "date": "2026-12-15",
@@ -325,6 +326,36 @@
       "date": "2026-12-15",
       "sort": "15:15",
       "time": "3:15 pm - 5:05 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-16",
+      "sort": "10:00",
+      "time": "10:00 am - 12:00 pm",
+      "title": "Green Selling Time"
+    },
+    {
+      "date": "2026-12-16",
+      "sort": "10:30",
+      "time": "10:30 am - 11:30 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-16",
+      "sort": "12:00",
+      "time": "12:00 pm - 12:30 pm",
+      "title": "Appointment with Howard (Realtor)"
+    },
+    {
+      "date": "2026-12-16",
+      "sort": "12:55",
+      "time": "12:55 pm - 2:35 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-16",
+      "sort": "17:30",
+      "time": "5:30 pm - 6:15 pm",
       "title": "Family"
     }
   ],
@@ -353,20 +384,20 @@
   ],
   "bots": [
     {
+      "bot": "Outreach",
+      "text": "Two Realtor DMs are stuck and need your call (questions 1 and 2 today)."
+    },
+    {
       "bot": "Chief of Staff",
-      "text": "One place now: answer the numbered decisions in Claude by voice (\"Chief of Staff: 1 yes, 2 leave...\"). Other bots no longer message you."
+      "text": "Today's 3 questions are on the board; answer by number in Claude."
     },
     {
       "bot": "Constraint",
-      "text": "Today's Monday run started late (computer was asleep at 5:35); its finding isn't in yet."
+      "text": "12/14 finding posted to The Core Four: call the pre-approved files. Replies due Fri 12/18."
     },
     {
       "bot": "Nack",
-      "text": "Nothing new since 12/7. License renewals and the lender recertification are with Zac."
-    },
-    {
-      "bot": "Constraint",
-      "text": "12/7 finding posted to The Core Four: call the files we already have. Replies were due Fri 12/11."
+      "text": "Nothing new today. License renewals and the lender recertification are with Zac."
     },
     {
       "bot": "Constraint",
