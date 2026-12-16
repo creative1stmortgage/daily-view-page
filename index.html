@@ -88,13 +88,6 @@ li .sub { display: block; color: var(--muted); font-size: 13px; }
 .old > summary { cursor: pointer; font-size: 14px; }
 .old ul { margin-top: 8px; }
 .old li { color: var(--fg); font-size: 14px; }
-/* Your answers: folds up; open or closed is remembered in this browser. */
-.fold { display: block; }
-.fold > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 8px; min-height: 32px; }
-.fold > summary::-webkit-details-marker { display: none; }
-.fold > summary::after { content: "\203A"; color: var(--muted); margin-left: auto; transition: transform .15s; }
-.fold[open] > summary::after { transform: rotate(90deg); }
-.fold-body { display: grid; gap: 12px; margin-top: 12px; }
 .foot { font-size: 13px; color: var(--muted); }
 .foot summary { cursor: pointer; }
 /* Screen: nothing but the password box shows until the password works in this browser. */
@@ -123,13 +116,11 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
     <ol class="qs" id="qs"></ol>
   </section>
 
-  <details class="card fold" id="answersbox" hidden>
-    <summary><h2>Your answers</h2><span class="muted" id="anscount"></span></summary>
-    <div class="fold-body">
-      <p class="muted">Answered = saved. Acted on = Claude filed it where the bot reads it. Done = the bot finished the work.</p>
-      <ul id="answers"></ul>
-    </div>
-  </details>
+  <section class="card" id="answersbox" hidden>
+    <h2>Your answers</h2>
+    <p class="muted">Answered = saved. Acted on = Claude filed it where the bot reads it. Done = the bot finished the work.</p>
+    <ul id="answers"></ul>
+  </section>
 
   <section class="card status" id="status">
     <h2>Status</h2>
@@ -163,12 +154,6 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
   var plural = function (n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); };
   var isOld = function (due) { return !!due && diff(due) < -OLD; };
   var D = null, Q = [], answers = {}, oldItems = [];
-  // Your answers starts folded; remember open/closed in this browser.
-  (function () {
-    var box = document.getElementById('answersbox');
-    try { box.open = localStorage.getItem('dv-answers-open') === '1'; } catch (e) {}
-    box.addEventListener('toggle', function () { try { localStorage.setItem('dv-answers-open', box.open ? '1' : '0'); } catch (e) {} });
-  })();
 
   Promise.all([
     fetch('data.json?v=' + Date.now()).then(function (r) { return r.json(); }),
@@ -319,7 +304,6 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
       .sort(function (x, y) { return (answers[y].changed || '') < (answers[x].changed || '') ? -1 : 1; });
     var box = $('answers'); box.innerHTML = '';
     $('answersbox').hidden = !rest.length;
-    $('anscount').textContent = rest.length ? '(' + rest.length + ')' : '';
     rest.forEach(function (k) {
       var a = answers[k], li = el('li');
       li.append(el('div', null, a.q || k));

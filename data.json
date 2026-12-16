@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:21:43Z",
+  "updated": "2026-12-16T15:07:47Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -428,108 +428,112 @@
   ],
   "mine": [
     {
-      "id": "outreach-live-convo-hold",
-      "q": "Three Realtors (Scott, Jennifer, Ronnie) are in live conversations with you in GHL: keep them out of the automated DMs until you say otherwise?",
-      "why": "Today's run skipped their sequence DMs; Go Getter needs a standing rule.",
+      "id": "ae-355-softened-take",
+      "q": "The reverse mortgage rewrite failed a screening on three phrases in your take: okay Claude's softened wording, or give your own?",
+      "why": "Everything else in the draft passed both screenings; only these phrases read as income or absolute claims.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "okay",
+          "label": "Okay the softened wording"
+        },
+        {
+          "key": "own",
+          "label": "I'll give my own"
+        }
+      ],
+      "rec": {
+        "key": "okay",
+        "why": "It keeps your meaning and only changes the three flagged phrases, so the draft can go back through screening today"
+      },
+      "owner": "Claude",
+      "file_to": "Bot Job Queue Q-019"
+    },
+    {
+      "id": "ae-355-hecm",
+      "q": "Do we place reverse mortgages (HECMs) for clients today?",
+      "why": "The live reverse mortgage post says we don't originate them, and the rewrite has to match.",
       "kind": "yesno",
       "rec": {
-        "key": "yes",
-        "why": "A bot DM in the middle of your own conversation reads as canned; you can hand them back any time"
+        "key": "no",
+        "why": "The live post already says no; answer yes only if you place them through a lender now"
       },
-      "owner": "Go Getter",
-      "file_to": "skills/daily-outreach.md"
+      "owner": "Claude",
+      "file_to": "Bot Job Queue Q-019"
     },
     {
-      "id": "facebook-short-days",
-      "q": "Facebook had 16 open rows today, not 25: leave it short on days like this, or move the extra first touches to Instagram?",
-      "why": "First touches on Facebook stop at 10 because of the friend-request limit.",
+      "id": "ae-356-heloc-pick",
+      "q": "The home equity agreement vs HELOC article was held because the sources won't name a cheaper option: reword and rerun it, drop it, or have Claude cut the one line by hand?",
+      "why": "The writer added a line the sources don't support; a rerun is a paid run.",
       "kind": "ab",
       "options": [
+        {
+          "key": "reword",
+          "label": "Reword and rerun"
+        },
+        {
+          "key": "drop",
+          "label": "Drop it"
+        },
+        {
+          "key": "cut",
+          "label": "Claude cuts the line"
+        }
+      ],
+      "rec": {
+        "key": "cut",
+        "why": "No paid run, and the draft still waits for your review before it goes live"
+      },
+      "owner": "Claude",
+      "file_to": "Bot Job Queue Q-013"
+    },
+    {
+      "id": "ae-278-tipped-income",
+      "q": "The tipped-income article is a finished draft graded YELLOW (it touches underwriting and tax records): publish as is, add your one-line take first, or leave it a draft?",
+      "why": "YELLOW pieces wait for you under the standing publish rule.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "publish",
+          "label": "Publish as is"
+        },
+        {
+          "key": "take",
+          "label": "Add my take first"
+        },
         {
           "key": "leave",
-          "label": "Leave Facebook short"
-        },
-        {
-          "key": "instagram",
-          "label": "Move extras to Instagram"
+          "label": "Leave it a draft"
         }
       ],
       "rec": {
-        "key": "instagram",
-        "why": "It keeps daily volume up without risking the Facebook friend-request limit, as long as Instagram stays at 10 a run"
-      },
-      "owner": "Go Getter",
-      "file_to": "skills/daily-outreach.md"
-    },
-    {
-      "id": "no-channel-agents",
-      "q": "Two Realtors (Domingo, Sonya) never accepted two Facebook friend requests and have no other channel: find another way to reach them, or let them go?",
-      "why": "They're out of the DMs for now, so nothing happens unless you pick.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "other",
-          "label": "Find another way"
-        },
-        {
-          "key": "letgo",
-          "label": "Let them go"
-        }
-      ],
-      "rec": {
-        "key": "letgo",
-        "why": "Two declined requests is a clear signal, and your time this week is on agents who engage"
-      },
-      "owner": "Go Getter",
-      "file_to": "skills/daily-outreach.md"
-    },
-    {
-      "id": "lead-not-contacted-caller",
-      "q": "46 files sit in Lead Not Contacted (16 for 30+ days) and no caller list covers that stage: give it a caller list, or keep it out?",
-      "why": "Deal Bot flagged it on its first run; the bots were told to leave that stage out on 12/2.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "zac",
-          "label": "Zac gets a list"
-        },
-        {
-          "key": "out",
-          "label": "Keep it out"
-        }
-      ],
-      "rec": {
-        "key": "zac",
-        "why": "Zac already calls New Lead, and a short list keeps these from aging out without adding work for you"
+        "key": "take",
+        "why": "A line from you on how you look at tipped income makes it yours and gives the YELLOW topic a human check"
       },
       "owner": "Claude",
-      "file_to": "skills/bots/deal-bot.md"
+      "file_to": "Bot Job Queue Q-014"
     },
     {
-      "id": "fha-va-edits-who",
-      "q": "The 2027 FHA and VA page edits were already live when the overnight run checked them: did you or Zac publish them?",
-      "why": "Nothing in the brain says who did, and the January cleanup needs the same person.",
+      "id": "ae-retry-rule",
+      "q": "When you okay a retry on a held article more than a day old, the engine pays to redo it from scratch: keep that, or allow a cheaper recheck of the finished article if it's under 7 days old and its sources still load?",
+      "why": "The second option relaxes the fresh-source rule, so it needs your okay.",
       "kind": "ab",
       "options": [
         {
-          "key": "me",
-          "label": "I did"
+          "key": "keep",
+          "label": "Keep the full redo"
         },
         {
-          "key": "zac",
-          "label": "Zac did"
-        },
-        {
-          "key": "unsure",
-          "label": "Not sure"
+          "key": "recheck",
+          "label": "Allow the 7-day recheck"
         }
       ],
       "rec": {
-        "key": "unsure",
-        "why": "If neither of you remembers, Claude makes the January edit itself"
+        "key": "recheck",
+        "why": "It costs less and checks the same article you already okayed, with the sources confirmed live"
       },
       "owner": "Claude",
-      "file_to": "handoffs/2026-12-13-overnight-run.md"
+      "file_to": "Bot Job Queue Q-015"
     }
   ]
 }
