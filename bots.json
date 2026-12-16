@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:40:00Z",
+  "updated": "2026-12-16T02:50:00Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -384,10 +384,10 @@
         "at": "09:00",
         "grace_min": 60
       },
-      "last_proof": "2026-12-10T12:28:00Z",
-      "status": "missed",
-      "task": "Tuesday's refresh didn't run on the laptop, and the cloud backup can't push to GitHub.",
-      "needs_you": "Open the Claude desktop app on the laptop so the Sentinel refresh runs, or ask me to refresh it.",
+      "last_proof": "2026-12-16T02:48:00Z",
+      "status": "working",
+      "task": "Refreshed by hand Tuesday night with your yes: week of Dec 14 and the Monday loop report are on the page.",
+      "needs_you": "",
       "next": "Tue Dec 22, 9:00 AM.",
       "skills": [],
       "tools": []
