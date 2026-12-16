@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:59:37Z",
+  "updated": "2026-12-16T11:22:28Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,11 +60,11 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-15T11:17:16Z",
+      "last_proof": "2026-12-16T11:21:43Z",
       "status": "working",
-      "task": "Tuesday's brief ran on time at 6:17 AM with 3 questions for you.",
+      "task": "Wednesday's brief ran at 6:21 AM: 4 overnight answers filed, 5 new questions on the Daily View.",
       "needs_you": "",
-      "next": "Wednesday 6:00 AM brief.",
+      "next": "Pickups at 10 AM, 1 PM and 4 PM; Thursday 6:00 AM brief.",
       "skills": [
         "chief-of-staff",
         "Daily View refresh"
@@ -96,9 +96,9 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-15T11:17:16Z",
+      "last_proof": "2026-12-16T11:21:43Z",
       "status": "waiting",
-      "task": "Nothing new Tuesday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
+      "task": "Nothing new Wednesday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
       "needs_you": "",
       "waiting_on": "Zac files each renewal once that person's CE is done.",
       "next": "Tomorrow's ops check.",
@@ -154,7 +154,7 @@
       "status": "not_built",
       "task": "",
       "needs_you": "",
-      "next": "Needs a job description and a first order.",
+      "next": "Job description approved 12/16; needs its first test run.",
       "skills": [],
       "tools": []
     },
@@ -163,17 +163,32 @@
       "name": "Deal Bot",
       "tier": "manager",
       "reports_to": "cos",
-      "role": "Planned: watch every open file and flag the next call.",
-      "runs_on": "",
-      "schedule": "",
-      "sched": null,
-      "last_proof": null,
-      "status": "not_built",
-      "task": "",
-      "needs_you": "",
-      "next": "Needs a job description and a first order.",
-      "skills": [],
-      "tools": []
+      "role": "Watches every open file and builds each caller's list in GHL.",
+      "runs_on": "Laptop (part of the 6 AM run)",
+      "schedule": "Mon to Sat, with the 6 AM run",
+      "sched": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "06:00",
+        "grace_min": 120
+      },
+      "last_proof": "2026-12-16T11:12:00Z",
+      "status": "needs_you",
+      "task": "First run Wednesday: 6 pre-approved files past 14 days since a call; 0 unanswered messages.",
+      "needs_you": "Answer question 4 on the Daily View (who calls Lead Not Contacted).",
+      "next": "Thursday's run with the 6 AM brief.",
+      "skills": [
+        "deal-bot"
+      ],
+      "tools": [
+        "GHL"
+      ]
     },
     {
       "id": "brand",
@@ -188,7 +203,7 @@
       "status": "not_built",
       "task": "",
       "needs_you": "",
-      "next": "Needs a job description and a first order.",
+      "next": "Job description approved 12/16; needs its first test run.",
       "skills": [],
       "tools": []
     },
@@ -201,11 +216,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-16T02:40:00Z",
+      "last_proof": "2026-12-16T03:29:58Z",
       "status": "working",
-      "task": "Bot board and job queue. The BRRRR article is now a draft in GHL.",
+      "task": "Open queue jobs: three article posts, the affordability post, and two new jobs from your answers (Q-011, Q-012).",
       "needs_you": "",
-      "next": "Wiring this board into the 6 AM run.",
+      "next": "Close Q-001 and Q-008 to Q-010 with proof by Dec 18.",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -264,10 +279,10 @@
         "grace_min": 240
       },
       "last_proof": "2026-12-15T15:16:53Z",
-      "status": "needs_you",
-      "task": "Sent Tuesday's DMs and filed its report.",
-      "needs_you": "The friend requests and follows only you can do.",
-      "next": "Wednesday 9:00 AM.",
+      "status": "working",
+      "task": "Sent Tuesday's DMs and filed its report. Your friend requests and follows are done.",
+      "needs_you": "",
+      "next": "Wednesday 9:00 AM, plus Gina's recap DM (Q-007).",
       "skills": [
         "Realtor outreach"
       ],
@@ -488,6 +503,13 @@
       "status": "Parked"
     },
     {
+      "id": "Q-006",
+      "job": "Realtor loan-update fixes",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Done"
+    },
+    {
       "id": "Q-007",
       "job": "Send Gina the approved panel recap DM",
       "owner": "Go Getter",
@@ -511,6 +533,20 @@
     {
       "id": "Q-010",
       "job": "Add your take to the live-work draft and check it",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-011",
+      "job": "Stop Make checking the old August transcript",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-012",
+      "job": "Get future article topics from the Autocomplete project",
       "owner": "Claude",
       "due": "2026-12-18",
       "status": "New"
