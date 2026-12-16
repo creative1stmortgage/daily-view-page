@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:08:22Z",
+  "updated": "2026-12-16T21:09:17Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -532,10 +532,10 @@
     },
     {
       "id": "Q-010",
-      "job": "Live-work article: ready, waits on your \"Publish it\"",
+      "job": "Live-work article: publish it (you said go) and check it live",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-011",
@@ -553,17 +553,17 @@
     },
     {
       "id": "Q-013",
-      "job": "Home equity vs HELOC article: cut the one line by hand",
+      "job": "Home equity vs HELOC article: line cut, waits for your review",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-014",
-      "job": "Tipped-income article: add your take and screen it",
+      "job": "Tipped-income article: okay the softened take",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-015",
@@ -574,24 +574,24 @@
     },
     {
       "id": "Q-016",
-      "job": "Your take for the assumable mortgage article",
+      "job": "Assumable mortgage article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-017",
-      "job": "Your take for the property tax bill article",
+      "job": "Property tax bill article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-018",
-      "job": "Your take for the mortgage hardship help article",
+      "job": "Mortgage hardship help article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-019",
@@ -612,6 +612,69 @@
       "job": "Lead Not Contacted: call list of recent files worth another try",
       "owner": "Claude",
       "due": "2026-12-18",
+      "status": "Done"
+    },
+    {
+      "id": "Q-022",
+      "job": "Fix how the board reads Go Getter's runs",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-023",
+      "job": "Does the daily bot check still exist? Check and answer",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-024",
+      "job": "Turn off the Teams watch",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-025",
+      "job": "Take the retired morning brief off the board",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-026",
+      "job": "Log Go Getter's report and update the outreach sheet",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-027",
+      "job": "Build the remaining two bots",
+      "owner": "Claude",
+      "due": "2026-12-16",
+      "status": "New"
+    },
+    {
+      "id": "Q-028",
+      "job": "Build the Creative Strategist bot",
+      "owner": "Claude",
+      "due": "2026-12-16",
+      "status": "New"
+    },
+    {
+      "id": "Q-029",
+      "job": "Build the Brand Bot",
+      "owner": "Claude",
+      "due": "2026-12-16",
+      "status": "New"
+    },
+    {
+      "id": "Q-030",
+      "job": "Make reels from Jason's and Zac's voiceovers",
+      "owner": "Codex",
+      "due": "2026-12-16",
       "status": "New"
     }
   ]
