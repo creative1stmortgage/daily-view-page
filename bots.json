@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:50:00Z",
+  "updated": "2026-12-16T05:45:51Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -454,10 +454,10 @@
   "queue": [
     {
       "id": "Q-001",
-      "job": "3 held article drafts: your picks needed",
+      "job": "3 article drafts: confirm live and close",
       "owner": "Claude",
       "due": "2026-12-15",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-002",
@@ -475,10 +475,10 @@
     },
     {
       "id": "Q-004",
-      "job": "Past clients not in GHL: pick the ones you can reach",
+      "job": "Past clients not in GHL: go through the list 5 at a time in a chat",
       "owner": "Ryan",
       "due": "2026-12-14",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-005",
@@ -486,6 +486,20 @@
       "owner": "Claude",
       "due": "",
       "status": "Parked"
+    },
+    {
+      "id": "Q-006",
+      "job": "Realtor loan-update fixes in GHL",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Done"
+    },
+    {
+      "id": "Q-007",
+      "job": "Send Gina the approved panel recap DM",
+      "owner": "Go Getter",
+      "due": "2026-12-17",
+      "status": "New"
     }
   ]
 }
