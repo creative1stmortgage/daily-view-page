@@ -113,11 +113,6 @@
       "due": "2027-01-05"
     }
   ],
-  "decisions": [
-    "1. Go Getter has held Gina's audit check-in DM since 12/12 because it skips her open panel thread. Swap it for the approved panel recap DM, or leave her for you to write by hand?",
-    "2. Go Getter still can't open a Messenger chat with Brian (tried 12/12 to 12/14), so his recap DM is stuck. Will you send it by hand, or close Facebook for him?",
-    "3. The Realtor loan-update fixes are okayed, but no one is set to make them, so agents still get no updates at those steps. Who makes them: Claude, Zac, or EmpowerLO?"
-  ],
   "watch": [
     {
       "level": "warn",
@@ -402,6 +397,112 @@
     {
       "bot": "Constraint",
       "text": "Jason's side is paused until the Maxam workflows match ours."
+    }
+  ],
+  "mine": [
+    {
+      "id": "gina-audit-dm",
+      "q": "Gina's held DM: swap in the approved panel recap DM, or leave her for you to write by hand?",
+      "why": "Go Getter has held her audit check-in since 12/12 because it skips her open panel thread.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "A",
+          "label": "Swap in the recap DM"
+        },
+        {
+          "key": "B",
+          "label": "Leave her for me"
+        }
+      ],
+      "rec": {
+        "key": "A",
+        "why": "The recap DM is already approved and she has waited 4 days; it keeps her warm without you writing anything"
+      },
+      "owner": "Go Getter",
+      "file_to": "skills/daily-outreach.md (Outreach Sheet row)"
+    },
+    {
+      "id": "brian-messenger-dm",
+      "q": "Brian's recap DM is stuck: send it by hand, or close Facebook for him?",
+      "why": "Go Getter couldn't open a Messenger chat with him on 12/12, 12/13 or 12/14.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "A",
+          "label": "I'll send it by hand"
+        },
+        {
+          "key": "B",
+          "label": "Close Facebook for him"
+        }
+      ],
+      "rec": {
+        "key": "A",
+        "why": "It's one message and under a minute from your phone; closing Facebook drops a Realtor you're already friends with"
+      },
+      "owner": "Go Getter",
+      "file_to": "Outreach Sheet row"
+    },
+    {
+      "id": "realtor-update-fixes-owner",
+      "q": "Who makes the okayed Realtor loan-update fixes?",
+      "why": "The fixes are okayed, but nobody is set to make them, so agents still get no updates at those steps. Asked 12/14 and 12/15.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "claude",
+          "label": "Claude"
+        },
+        {
+          "key": "zac",
+          "label": "Zac"
+        },
+        {
+          "key": "empowerlo",
+          "label": "EmpowerLO"
+        }
+      ],
+      "rec": {
+        "key": "claude",
+        "why": "It's a value swap in six workflows plus three new steps; Claude can make it in the GHL web app, test one workflow first, and keep Zac on calls"
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-12-13-overnight-run.md"
+    },
+    {
+      "id": "affordability-post-gaps",
+      "q": "Affordability post: use Scout's version, or give your own insurance range and file story?",
+      "why": "The draft has two blanks (flood insurance range, a real file story). Asked 3 times; the post waits on it.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "A",
+          "label": "Use Scout's version"
+        },
+        {
+          "key": "B",
+          "label": "I'll give my own (type it below)"
+        }
+      ],
+      "rec": {
+        "key": "B",
+        "why": "rules.md says no numbers without a verified source, and Scout's version leans on a made-up +$250 a month example. A range from one recent quote you've seen, plus 2 or 3 sentences from a real file with no names, is the safe fix"
+      },
+      "owner": "Claude",
+      "file_to": "ads/2026/2026-12-13-web-none-fl-how-much-house-afford-st-pete-v1/page.md"
+    },
+    {
+      "id": "ai-audit-email-ok",
+      "q": "Okay the AI Audit email as drafted?",
+      "why": "The booking link is filled in and checked live (12/14). This is the last step before it can go out.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "Nothing is left open in the draft; if you want changes, tap No and type them"
+      },
+      "owner": "Claude",
+      "file_to": "ads/2026/2026-12-13-email-none-fl-ai-audit-template-v1/page.md"
     }
   ]
 }
