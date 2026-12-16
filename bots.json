@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:22:28Z",
+  "updated": "2026-12-16T15:08:26Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -179,9 +179,9 @@
         "grace_min": 120
       },
       "last_proof": "2026-12-16T11:12:00Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "First run Wednesday: 6 pre-approved files past 14 days since a call; 0 unanswered messages.",
-      "needs_you": "Answer question 4 on the Daily View (who calls Lead Not Contacted).",
+      "needs_you": "",
       "next": "Thursday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
@@ -472,7 +472,7 @@
       "job": "3 article drafts: confirm live and close",
       "owner": "Claude",
       "due": "2026-12-15",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-002",
@@ -521,7 +521,7 @@
       "job": "Publish the St. Pete affordability post",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-009",
@@ -547,6 +547,69 @@
     {
       "id": "Q-012",
       "job": "Get future article topics from the Autocomplete project",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "Done"
+    },
+    {
+      "id": "Q-013",
+      "job": "Home equity vs HELOC article: your pick (reword, drop or cut a line)",
+      "owner": "Ryan",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-014",
+      "job": "Tipped-income article draft: publish, add your take, or leave",
+      "owner": "Ryan",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-015",
+      "job": "Retry rule for held articles: full redo or 7-day recheck",
+      "owner": "Ryan",
+      "due": "2026-12-23",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-016",
+      "job": "Your take for the assumable mortgage article",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-017",
+      "job": "Your take for the property tax bill article",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-018",
+      "job": "Your take for the mortgage hardship help article",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-019",
+      "job": "Reverse mortgage rewrite: okay the softened take",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-020",
+      "job": "Bring two Realtors back for a friend-request re-check after 2 weeks",
+      "owner": "Claude",
+      "due": "2026-12-30",
+      "status": "New"
+    },
+    {
+      "id": "Q-021",
+      "job": "Lead Not Contacted: call list of recent files worth another try",
       "owner": "Claude",
       "due": "2026-12-18",
       "status": "New"
