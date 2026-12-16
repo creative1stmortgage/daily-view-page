@@ -73,6 +73,34 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
 .pill.p-parked { color: var(--muted); }
 .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); }
 .legend span { display: inline-flex; gap: 6px; align-items: center; }
+/* Actions: Ryan answers, hands out jobs and moves queue rows from this page. Same password and helper service as the Daily View. */
+.lock { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: grid; gap: 8px; font-size: 14px; color: var(--muted); }
+.lock form, .newjob { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.lock input, .newjob input, .newjob select, .act select, .act input[type=date] { min-height: 40px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; color: var(--fg); font: inherit; font-size: 14px; padding: 6px 10px; }
+.lock input { flex: 1 1 160px; }
+.newjob input[type=text] { flex: 1 1 260px; }
+.act { display: grid; gap: 8px; margin-top: 6px; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opt { min-height: 36px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; color: var(--fg); font: inherit; font-size: 14px; padding: 6px 10px; cursor: pointer; }
+.opt[aria-pressed="true"] { border-color: var(--info); background: rgba(91,155,255,.15); }
+.opt:disabled, .send:disabled, .act textarea:disabled, .newjob :disabled { opacity: .45; cursor: default; }
+.act textarea { width: 100%; min-height: 52px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; color: var(--fg); font: inherit; font-size: 14px; padding: 6px 10px; resize: vertical; }
+.send { min-height: 40px; background: var(--info); border: 0; border-radius: 8px; color: #0b1220; font: inherit; font-size: 14px; font-weight: 600; padding: 6px 16px; cursor: pointer; justify-self: start; }
+.link { background: none; border: 0; color: var(--info); font: inherit; font-size: 13px; padding: 0; cursor: pointer; justify-self: start; }
+.said { font-size: 14px; }
+.steps { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+.steps span { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--muted); }
+.steps span.on { border-color: var(--ok); color: var(--ok); }
+.steps span.now { background: rgba(76,195,138,.15); }
+.err { color: var(--bad); font-size: 13px; }
+.ok-msg { color: var(--ok); font-size: 13px; }
+.asks li > div { display: grid; gap: 4px; min-width: 0; }
+.q tr.actrow td { background: rgba(255,255,255,.02); }
+.q .lastact { display: block; font-size: 12px; color: var(--muted); }
+#mine { border-color: var(--info); }
+.myacts { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.myacts li { display: grid; gap: 4px; border-top: 1px solid var(--line); padding-top: 8px; }
+.myacts li:first-child { border-top: 0; padding-top: 0; }
 </style>
 </head>
 <body>
@@ -87,25 +115,49 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
   </div>
   <div class="stale" id="stale" hidden>This board is more than a day old. Ask Claude to "refresh the bot board."</div>
 
+  <section class="lock" id="lock" hidden>
+    <span id="locknote"></span>
+    <form id="lockform"><input id="lockpw" type="password" autocomplete="current-password" aria-label="Daily View password" placeholder="Password"><button class="send" type="submit">Unlock</button></form>
+  </section>
+
   <div class="chips" id="chips" role="group" aria-label="Filter by state"></div>
 
-  <section class="panel" id="needs">
+  <section class="panel" id="mine">
     <h2>Needs you</h2>
+    <p class="muted" style="margin-bottom:10px">Answer right here. Claude picks your answer up, puts it in the Bot Job Queue for the right bot, and it moves from Answered to Acted on to Done.</p>
     <ul class="asks" id="asks"></ul>
+  </section>
+
+  <section class="panel">
+    <h2>Give a bot a job</h2>
+    <p class="muted" style="margin-bottom:10px">One line on what you want done. It becomes a row in the Bot Job Queue, and the bot claims it on its next run.</p>
+    <form class="newjob" id="newjob">
+      <input type="text" id="nj-job" maxlength="300" placeholder="The job, in one line" aria-label="The job">
+      <select id="nj-owner" aria-label="Which bot"></select>
+      <input type="date" id="nj-due" aria-label="Due date">
+      <button class="send" type="submit" id="nj-send">Add job</button>
+    </form>
+    <p class="muted" id="nj-msg" style="margin-top:8px" hidden></p>
   </section>
 
   <section id="chart" class="tier" aria-label="Org chart"></section>
 
   <section class="panel">
     <h2>No task assigned</h2>
-    <p class="muted" style="margin-bottom:8px">These bots are free. Hand one of them a job from the list below.</p>
+    <p class="muted" style="margin-bottom:8px">These bots are free. Tap one to hand it a job.</p>
     <ul class="plain" id="idle"></ul>
   </section>
 
   <section class="panel">
     <h2>Job queue</h2>
-    <p class="muted" style="margin-bottom:8px">Bots claim their rows from the Bot Job Queue sheet on each run. A job is done only when it shows proof.</p>
+    <p class="muted" style="margin-bottom:8px">Bots claim their rows from the Bot Job Queue sheet on each run. A job is done only when it shows proof. Tap Act on a row to answer it, move its date, hand it to another bot, park it or drop it.</p>
     <div style="overflow-x:auto"><table class="q" id="queue"></table></div>
+  </section>
+
+  <section class="panel" id="myactsbox" hidden>
+    <h2>Your board actions</h2>
+    <p class="muted" style="margin-bottom:8px">Last 7 days. Answered = saved. Acted on = Claude put it in the queue. Done = the bot finished it.</p>
+    <ul class="myacts" id="myacts"></ul>
   </section>
 
   <section class="panel" id="unbox">
@@ -152,7 +204,133 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
     return d.toLocaleString('en-US', { timeZone: TZ, weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   };
 
-  fetch('bots.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(draw).catch(function () {
+  // ---------- Actions: same password and helper service as the Daily View (Vercel project daily-view-api) ----------
+  // Every action is saved as an "answer" with an id that starts "bb-". Claude's answer pickup (ANSWERS.md in the
+  // daily-view repo) files it into the Bot Job Queue sheet, and the owning bot claims it on its next run.
+  // Nothing here sends a message, posts, pays or deletes. Ryan's typed words stay in the private store, never in bots.json.
+  var API = 'https://daily-view-api-rspeltz-8081.vercel.app/api/state';
+  var OWNERS = ['Claude', 'Scout', 'Nack', 'Constraint Bot', 'Go Getter', 'Codex', 'Ryan'];
+  var pass = '', unlocked = false, local = false, answers = {}, redraw = function () {};
+  try { pass = localStorage.getItem('dv-pass') || ''; } catch (e) {}
+  var call = function (body) {
+    return fetch(API, { method: body ? 'POST' : 'GET', headers: { 'Content-Type': 'application/json', 'X-DV-Pass': pass }, body: body ? JSON.stringify(body) : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j.status = r.status; return j; }); });
+  };
+  var lock = function (text) { unlocked = false; $('lock').hidden = false; $('locknote').textContent = text; redraw(); };
+  var LOCKED = 'Enter your Daily View password to answer and hand out jobs from this page. This browser remembers it.';
+  function sync() {
+    return call().then(function (j) {
+      if (j.status === 200) { unlocked = true; local = false; answers = j.answers || {}; $('lock').hidden = true; redraw(); return true; }
+      if (j.status === 401) { var had = pass; pass = ''; try { localStorage.removeItem('dv-pass'); } catch (e) {} lock(had ? 'That password did not work. Try again.' : LOCKED); return false; }
+      if (j.status === 503) { local = true; lock('Actions cannot be saved yet: the helper service has no password set.'); return false; }
+      lock('Your answers could not load. Reload the page to try again.'); return false;
+    }).catch(function () { lock('Your answers could not load. Reload the page to try again.'); return false; });
+  }
+  $('lockform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = $('lockpw').value.trim(); if (!v) return;
+    pass = v; $('lockpw').value = '';
+    sync().then(function (ok) { if (ok) { try { localStorage.setItem('dv-pass', pass); } catch (e2) {} } });
+  });
+  // A short, stable tag for an ask, so the same ask keeps the same answer until its wording changes.
+  var hash = function (s) { var h = 5381; for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36); };
+  var STEP = [['answered', 'Answered'], ['acted', 'Acted on'], ['done', 'Done']];
+  function steps(state) {
+    var s = el('div', 'steps'), hit = false;
+    STEP.slice().reverse().forEach(function (x) { if (x[0] === state) hit = true; x.on = hit; });
+    STEP.forEach(function (x) { s.appendChild(el('span', (x.on ? 'on' : '') + (x[0] === state ? ' now' : ''), x[1])); });
+    return s;
+  }
+  var saidText = function (a) { return (a.label || a.choice || '') + (a.text ? (a.label || a.choice ? ' · ' : '') + '"' + a.text + '"' : ''); };
+  function ownerSelect(current) {
+    var s = el('select'); s.setAttribute('aria-label', 'Hand it to');
+    OWNERS.forEach(function (o) { if (o === current) return; var op = el('option', null, o); op.value = o; s.appendChild(op); });
+    return s;
+  }
+  // One answer box. s = { id, q, owner, file_to, ph, options: [{ key, label, pick: 'owner'|'date', needText }] }
+  function actBox(s) {
+    var a = answers[s.id];
+    if (!a) return askBox(s);
+    var box = el('div', 'act');
+    box.appendChild(el('div', 'said', 'You said: ' + saidText(a)));
+    box.appendChild(steps(a.state));
+    if (a.note) box.appendChild(el('div', 'muted', a.note));
+    if (a.state === 'answered') {
+      var ch = el('button', 'link', 'Change my answer'); ch.type = 'button';
+      ch.addEventListener('click', function () { box.replaceWith(askBox(s, a)); });
+      box.appendChild(ch);
+    }
+    return box;
+  }
+  function askBox(s, prev) {
+    var box = el('div', 'act'), chosen = null, btns = [], extra = el('div'), extraIn = null;
+    var row = el('div', 'opts');
+    var showExtra = function (o) {
+      extra.innerHTML = ''; extraIn = null;
+      if (o.pick === 'owner') { extraIn = ownerSelect(s.owner); extra.appendChild(extraIn); }
+      if (o.pick === 'date') { extraIn = el('input'); extraIn.type = 'date'; extraIn.min = et(new Date()).ymd; extraIn.setAttribute('aria-label', 'New due date'); extra.appendChild(extraIn); }
+    };
+    s.options.forEach(function (o) {
+      var b = el('button', 'opt', o.label); b.type = 'button';
+      b.setAttribute('aria-pressed', String(!!prev && prev.choice === o.key));
+      if (prev && prev.choice === o.key) chosen = o;
+      b.addEventListener('click', function () { chosen = o; btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); showExtra(o); });
+      btns.push(b); row.appendChild(b);
+    });
+    var ta = el('textarea'); ta.maxLength = 1500; ta.placeholder = s.ph || 'Your take (optional). No borrower names.';
+    ta.setAttribute('aria-label', 'Your answer: ' + s.q);
+    if (prev && prev.text) ta.value = prev.text;
+    var send = el('button', 'send', 'Send'); send.type = 'button';
+    var msg = el('div', 'err'); msg.hidden = true;
+    var fail = function (t) { send.disabled = false; send.textContent = 'Send'; msg.hidden = false; msg.textContent = t; };
+    send.addEventListener('click', function () {
+      var text = ta.value.trim();
+      if (!chosen && !text) return fail('Pick an answer or type one first.');
+      if (chosen && chosen.needText && !text) return fail('Type your answer in the box first.');
+      if (chosen && chosen.pick && !(extraIn && extraIn.value)) return fail(chosen.pick === 'date' ? 'Pick the new date first.' : 'Pick who gets it first.');
+      var label = chosen ? chosen.label + (chosen.pick ? ': ' + extraIn.value : '') : '';
+      send.disabled = true; send.textContent = 'Saving…'; msg.hidden = true;
+      call({ answer: { id: s.id, q: s.q, choice: chosen ? chosen.key : '', label: label, text: text, owner: chosen && chosen.pick === 'owner' ? extraIn.value : (s.owner || ''), file_to: s.file_to || 'Bot Job Queue' } }).then(function (j) {
+        if (j.status === 200) { answers = j.answers || answers; redraw(); return; }
+        if (j.status === 401) { sync(); return; }
+        if (j.answers) answers = j.answers;
+        fail(j.message || 'That was not saved. Try again.');
+      }).catch(function () { fail('That was not saved. Check your connection and try again.'); });
+    });
+    box.appendChild(row); box.appendChild(extra); box.appendChild(ta); box.appendChild(send); box.appendChild(msg);
+    return box;
+  }
+  // What Ryan can do with a queue row.
+  function queueSpec(q) {
+    var o = [];
+    if (q.status === 'Needs Ryan') o.push({ key: 'answer', label: 'Here is my answer', needText: true }, { key: 'go', label: 'Go ahead as planned' });
+    if (q.status === 'Parked') o.push({ key: 'restart', label: 'Start it again' });
+    o.push({ key: 'due', label: 'Move the due date', pick: 'date' }, { key: 'owner', label: 'Hand it to another bot', pick: 'owner' });
+    if (q.status !== 'Parked') o.push({ key: 'park', label: 'Park it' });
+    o.push({ key: 'drop', label: 'Drop it' });
+    return {
+      id: 'bb-' + q.id.toLowerCase() + '-' + hash(q.status + '|' + q.due + '|' + q.owner + '|' + q.job),
+      q: 'Queue ' + q.id + ' (' + (q.owner || 'no owner') + ', ' + q.status + '): ' + q.job,
+      owner: q.owner || '', file_to: 'Bot Job Queue ' + q.id, options: o,
+      ph: q.status === 'Needs Ryan' ? 'Your answer, 2 or 3 sentences. No borrower names.' : 'Anything the bot should know (optional). No borrower names.'
+    };
+  }
+  // Newest board action on a queue row, any day this week.
+  function lastAct(qid) {
+    var pre = 'bb-' + qid.toLowerCase() + '-', best = null;
+    Object.keys(answers).forEach(function (k) { if (k.indexOf(pre) === 0 && (!best || (answers[k].changed || '') > (answers[best].changed || ''))) best = k; });
+    return best ? answers[best] : null;
+  }
+  var focusJob = function (owner, prefill) {
+    var s = $('nj-owner'); if (owner) s.value = owner;
+    var j = $('nj-job'); if (prefill && !j.value) j.value = prefill;
+    j.scrollIntoView({ behavior: 'smooth', block: 'center' }); j.focus();
+  };
+
+  fetch('bots.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+    draw(d);
+    if (pass) sync(); else lock(LOCKED);
+  }).catch(function () {
     $('updated').textContent = 'The bot list could not load. Try again in a minute.';
   });
 
@@ -194,44 +372,139 @@ ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
       });
     });
 
-    // Needs you: every ask, missed runs first
-    var asks = $('asks');
-    var list = bots.filter(function (b) { return b._s === 'missed' || b.needs_you; });
-    list.sort(function (a, b) { return (a._s === 'missed' ? 0 : 1) - (b._s === 'missed' ? 0 : 1); });
-    if (!list.length) asks.appendChild(el('li', 'empty', 'Nothing needs you right now.'));
-    list.forEach(function (b) {
-      var li = el('li'); li.appendChild(el('span', 'dot s-' + b._s));
-      var t = el('div'); t.appendChild(el('span', 'who', b.name + ': '));
-      t.appendChild(document.createTextNode(b.needs_you || b._late || 'Missed its run.'));
-      li.appendChild(t); asks.appendChild(li);
-    });
+    var queue = (data.queue || []).filter(function (q) { return q.status !== 'Dropped'; });
+    var today = et(now).ymd;
 
-    // Idle and not built
+    // Needs you: missed runs, then bot asks, then queue rows waiting on Ryan. Each one can be answered right here.
+    var openAsk = {};
+    function drawAsks() {
+      var asks = $('asks'); asks.innerHTML = '';
+      var list = bots.filter(function (b) { return b._s === 'missed' || b.needs_you; });
+      list.sort(function (a, b) { return (a._s === 'missed' ? 0 : 1) - (b._s === 'missed' ? 0 : 1); });
+      var stuck = queue.filter(function (q) { return q.status === 'Needs Ryan'; });
+      if (!list.length && !stuck.length) asks.appendChild(el('li', 'empty', 'Nothing needs you right now.'));
+      list.forEach(function (b) {
+        var li = el('li'); li.appendChild(el('span', 'dot s-' + b._s));
+        var t = el('div'), p = el('p'); p.appendChild(el('span', 'who', b.name + ': '));
+        var ask = b._s === 'missed' && !b.needs_you ? (b._late || 'Missed its run.') : b.needs_you;
+        p.appendChild(document.createTextNode(ask)); t.appendChild(p);
+        var dv = /Daily View/i.test(ask);
+        if (dv) { var a = el('a', null, 'Answer those on the Daily View'); a.href = './'; t.appendChild(a); }
+        if (unlocked) {
+          var aid = 'bb-ask-' + b.id + '-' + hash(ask);
+          // When the ask lives on the Daily View, keep this box folded so the same question isn't answered twice.
+          if (dv && !answers[aid] && !openAsk[b.id]) {
+            var more = el('button', 'link', 'Something else for ' + b.name + '? Reply here'); more.type = 'button';
+            more.addEventListener('click', function () { openAsk[b.id] = true; drawAsks(); });
+            t.appendChild(more);
+          } else if (b._s === 'missed' && !b.needs_you) {
+            t.appendChild(actBox({ id: 'bb-miss-' + b.id + '-' + hash(b._late || ''), q: b.name + ' missed its run. ' + (b._late || ''), owner: 'Claude', file_to: 'Bot Job Queue (fix a missed run)',
+              options: [{ key: 'rerun', label: 'Run it again now' }, { key: 'why', label: 'Find out why and fix it' }, { key: 'skip', label: 'Skip this run' }] }));
+          } else {
+            t.appendChild(actBox({ id: aid, q: b.name + ' needs you: ' + ask, owner: b.name, file_to: 'Bot Job Queue, or bots/orders.md if it is a standing order',
+              ph: 'Your answer, 2 or 3 sentences. No borrower names.',
+              options: [{ key: 'did', label: 'I did it' }, { key: 'answer', label: 'Here is my answer', needText: true }, { key: 'later', label: 'Not this week' }, { key: 'claude', label: 'Hand it to Claude' }] }));
+          }
+        }
+        li.appendChild(t); asks.appendChild(li);
+      });
+      stuck.forEach(function (q) {
+        var li = el('li'); li.appendChild(el('span', 'dot s-needs_you'));
+        var t = el('div'), p = el('p'); p.appendChild(el('span', 'who', q.id + ' (' + (q.owner || 'no owner') + '): '));
+        p.appendChild(document.createTextNode(q.job)); t.appendChild(p);
+        if (unlocked) t.appendChild(actBox(queueSpec(q)));
+        li.appendChild(t); asks.appendChild(li);
+      });
+    }
+
+    // Idle and not built: tap one to hand it a job.
     var idle = $('idle');
     var free = bots.filter(function (b) { return b._s === 'idle' || b._s === 'not_built'; });
     if (!free.length) idle.appendChild(el('li', 'empty', 'Every bot has a job.'));
-    free.forEach(function (b) { idle.appendChild(el('li', null, b.name + ' (' + LABEL[b._s].toLowerCase() + '): ' + (b.next || b.role))); });
+    free.forEach(function (b) {
+      var li = el('li', null, b.name + ' (' + LABEL[b._s].toLowerCase() + '): ' + (b.next || b.role) + ' ');
+      var built = b._s !== 'not_built', owner = OWNERS.indexOf(b.name) >= 0 ? b.name : 'Claude';
+      var go = el('button', 'link', built ? 'Give it a job' : 'Have Claude build it'); go.type = 'button';
+      go.addEventListener('click', function () { focusJob(owner, owner === b.name ? '' : (built ? 'For ' + b.name + ': ' : 'Build ' + b.name + ': ')); });
+      li.appendChild(go); idle.appendChild(li);
+    });
 
     var un = $('unassigned');
-    var noOwner = (data.queue || []).filter(function (q) { return !q.owner; }).map(function (q) { return q.id + ': ' + q.job; }).concat(data.unassigned || []);
+    var noOwner = queue.filter(function (q) { return !q.owner; }).map(function (q) { return q.id + ': ' + q.job; }).concat(data.unassigned || []);
     noOwner.forEach(function (t) { un.appendChild(el('li', null, t)); });
     if (!noOwner.length) un.appendChild(el('li', 'empty', 'Every job has an owner.'));
 
-    // Job queue, open rows first, nearest due first
-    var qt = $('queue'), today = et(now).ymd;
-    var rank = { 'Needs Ryan': 0, 'Doing': 1, 'Claimed': 2, 'New': 3, 'Parked': 4, 'Done': 5 };
-    var rows = (data.queue || []).slice().sort(function (a, b) { return (rank[a.status] - rank[b.status]) || (a.due || '9').localeCompare(b.due || '9'); });
-    if (!rows.length) { var tr0 = el('tr'); tr0.appendChild(el('td', 'empty', 'The queue is empty.')); qt.appendChild(tr0); }
-    else {
-      var hr = el('tr'); ['Job', 'Owner', 'Due', 'State'].forEach(function (h) { hr.appendChild(el('th', null, h)); }); qt.appendChild(hr);
+    // Job queue, open rows first, nearest due first. "Act" opens the answer box under the row.
+    var openQ = {};
+    function drawQueue() {
+      var qt = $('queue'); qt.innerHTML = '';
+      var rank = { 'Needs Ryan': 0, 'Doing': 1, 'Claimed': 2, 'New': 3, 'Parked': 4, 'Done': 5 };
+      var rows = queue.slice().sort(function (a, b) { return ((rank[a.status] == null ? 9 : rank[a.status]) - (rank[b.status] == null ? 9 : rank[b.status])) || (a.due || '9').localeCompare(b.due || '9'); });
+      if (!rows.length) { var tr0 = el('tr'); tr0.appendChild(el('td', 'empty', 'The queue is empty.')); qt.appendChild(tr0); return; }
+      var hr = el('tr'); ['Job', 'Owner', 'Due', 'State', ''].forEach(function (h) { hr.appendChild(el('th', null, h)); }); qt.appendChild(hr);
       rows.forEach(function (q) {
-        var tr = el('tr'); tr.appendChild(el('td', null, q.id + ' ' + q.job)); tr.appendChild(el('td', null, q.owner || 'No owner'));
+        var tr = el('tr'), jt = el('td', null, q.id + ' ' + q.job), la = lastAct(q.id);
+        if (la) jt.appendChild(el('span', 'lastact', 'You: ' + (la.label || la.choice || 'note') + ' · ' + ({ answered: 'Answered', acted: 'Acted on', done: 'Done' }[la.state] || la.state)));
+        tr.appendChild(jt); tr.appendChild(el('td', null, q.owner || 'No owner'));
         var late = q.due && q.due < today && q.status !== 'Done' && q.status !== 'Parked';
         tr.appendChild(el('td', late ? 'late' : null, q.due ? dueText(q.due + ' 17:00').replace(/, 5:00 PM$/, '') + (late ? ' (late)' : '') : ''));
         var st = el('td'), pl = el('span', 'pill ' + ({ 'Needs Ryan': 'p-needs', 'Doing': 'p-doing', 'Claimed': 'p-doing', 'Parked': 'p-parked' }[q.status] || ''), q.status); st.appendChild(pl); tr.appendChild(st);
-        qt.appendChild(tr);
+        var at = el('td');
+        if (unlocked && q.status !== 'Done') {
+          var b = el('button', 'link', openQ[q.id] ? 'Close' : 'Act'); b.type = 'button';
+          b.setAttribute('aria-expanded', String(!!openQ[q.id]));
+          b.addEventListener('click', function () { openQ[q.id] = !openQ[q.id]; drawQueue(); });
+          at.appendChild(b);
+        }
+        tr.appendChild(at); qt.appendChild(tr);
+        if (unlocked && openQ[q.id] && q.status !== 'Done') {
+          var ar = el('tr', 'actrow'), ac = el('td'); ac.colSpan = 5; ac.appendChild(actBox(queueSpec(q))); ar.appendChild(ac); qt.appendChild(ar);
+        }
       });
     }
+
+    // Give a bot a job
+    var ns = $('nj-owner');
+    OWNERS.forEach(function (o) { var op = el('option', null, o); op.value = o; ns.appendChild(op); });
+    $('nj-due').min = today;
+    $('newjob').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var job = $('nj-job').value.trim(), owner = ns.value, due = $('nj-due').value, m = $('nj-msg');
+      var say = function (t, ok) { m.hidden = false; m.className = ok ? 'ok-msg' : 'err'; m.textContent = t; };
+      if (!job) return say('Type the job first.');
+      var send = $('nj-send'); send.disabled = true; send.textContent = 'Saving…';
+      call({ answer: { id: 'bb-job-' + Date.now().toString(36), q: 'New job for ' + owner + ': ' + job, choice: 'new-job',
+        label: 'Add to the queue' + (due ? ', due ' + due : ''), text: job, owner: owner, file_to: 'Bot Job Queue (new row)' } }).then(function (j) {
+        send.disabled = false; send.textContent = 'Add job';
+        if (j.status === 200) { answers = j.answers || answers; $('nj-job').value = ''; $('nj-due').value = ''; say('Saved. Claude adds it to the queue for ' + owner + ' at the next pickup.', true); redraw(); return; }
+        if (j.status === 401) { sync(); return say('Unlock with your password above first.'); }
+        say(j.message || 'That job was not saved. Try again.');
+      }).catch(function () { send.disabled = false; send.textContent = 'Add job'; say('That job was not saved. Check your connection and try again.'); });
+    });
+
+    // Your board actions, last 7 days, newest first
+    function drawMyActs() {
+      var keys = Object.keys(answers).filter(function (k) { return k.indexOf('bb-') === 0 && now - new Date(answers[k].changed || answers[k].at) < 7 * 864e5; })
+        .sort(function (x, y) { return (answers[y].changed || '') < (answers[x].changed || '') ? -1 : 1; });
+      var box = $('myacts'); box.innerHTML = '';
+      $('myactsbox').hidden = !keys.length;
+      keys.forEach(function (k) {
+        var a = answers[k], li = el('li');
+        li.appendChild(el('div', null, a.q || k));
+        li.appendChild(el('div', 'said muted', 'You said: ' + saidText(a)));
+        li.appendChild(steps(a.state));
+        if (a.note) li.appendChild(el('div', 'muted', a.note));
+        box.appendChild(li);
+      });
+    }
+
+    redraw = function () {
+      drawAsks(); drawQueue(); drawMyActs();
+      var off = !unlocked || local;
+      ['nj-job', 'nj-owner', 'nj-due', 'nj-send'].forEach(function (id) { $(id).disabled = off; });
+      $('nj-job').placeholder = off ? 'Unlock with your password above to add a job' : 'The job, in one line. No borrower names.';
+    };
+    redraw();
 
     // Legend
     ORDER.forEach(function (k) { var s = el('span'); s.appendChild(el('span', 'dot s-' + k)); s.appendChild(document.createTextNode(LABEL[k])); $('legend').appendChild(s); });
