@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:12:00Z",
+  "updated": "2026-12-16T02:40:00Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,11 +60,11 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-14T15:22:09Z",
-      "status": "working",
-      "task": "Today's brief ran at 10:22 AM, not 6, because the laptop app wasn't open at 6.",
-      "needs_you": "",
-      "next": "Tomorrow 6:00 AM brief.",
+      "last_proof": "2026-12-15T11:17:16Z",
+      "status": "needs_you",
+      "task": "Tuesday's brief ran on time at 6:17 AM with 3 questions for you.",
+      "needs_you": "Answer the 3 questions on the Daily View by number.",
+      "next": "Wednesday 6:00 AM brief.",
       "skills": [
         "chief-of-staff",
         "Daily View refresh"
@@ -96,9 +96,9 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-14T15:25:12Z",
+      "last_proof": "2026-12-15T11:17:16Z",
       "status": "waiting",
-      "task": "Tracking 2027 license renewals (due Dec 31) and one lender recertification.",
+      "task": "Nothing new Tuesday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
       "needs_you": "",
       "waiting_on": "Zac files each renewal once that person's CE is done.",
       "next": "Tomorrow's ops check.",
@@ -127,18 +127,19 @@
         "at": "05:35",
         "grace_min": 120
       },
-      "last_proof": "2026-12-07T11:32:30Z",
-      "status": "missed",
-      "task": "Today's Monday review didn't run. Last finding (Dec 7) went to The Core Four; replies were due Dec 11.",
-      "needs_you": "Open the Claude desktop app on the laptop so the missed run catches up, then okay its post.",
-      "next": "Catches up the next time the app opens.",
+      "last_proof": "2026-12-14T20:49:25Z",
+      "status": "waiting",
+      "task": "Monday's review ran late but posted to The Core Four: call the pre-approved files.",
+      "needs_you": "",
+      "next": "Next Monday, 5:35 AM.",
       "skills": [
         "constraint-bot"
       ],
       "tools": [
         "GHL",
         "Teams"
-      ]
+      ],
+      "waiting_on": "The team's replies, due Fri Dec 18."
     },
     {
       "id": "strategist",
@@ -200,11 +201,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-14T19:46:26Z",
+      "last_proof": "2026-12-16T02:40:00Z",
       "status": "needs_you",
-      "task": "Bot board and job queue. Tonight: fact-check fixes and a rerun on 3 article drafts (Q-001).",
-      "needs_you": "DSCR numbers for the vacant-property post (or a yes for Zac to pull them), your 8 down payment interview answers, and a yes to publish the lost-loan workflow.",
-      "next": "Program pages are ready for your review.",
+      "task": "Bot board and job queue. The BRRRR article is now a draft in GHL.",
+      "needs_you": "Review the BRRRR draft in GHL, and give a self-employed take for the business-loss article or drop it.",
+      "next": "Wiring this board into the 6 AM run.",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -228,9 +229,9 @@
       "runs_on": "ChatGPT",
       "schedule": "Overnight and on request",
       "sched": null,
-      "last_proof": "2026-12-14T19:54:07Z",
+      "last_proof": "2026-12-16T01:48:04Z",
       "status": "working",
-      "task": "Today: social post scheduling, artwork review and a Search Console baseline.",
+      "task": "Tuesday: an FHA and VA article check, a wind mitigation FAQ, a LinkedIn checklist and an ADU rent fix.",
       "needs_you": "",
       "next": "Queue job Q-002 once Zac sends his SOPs (due Dec 19).",
       "skills": [
@@ -262,11 +263,11 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-14T19:21:03Z",
+      "last_proof": "2026-12-15T15:16:53Z",
       "status": "needs_you",
-      "task": "Sent 10 DMs this afternoon. The morning list was empty until the sheet filled.",
-      "needs_you": "12 Realtors need a step only you can take: 10 friend requests, 1 follow and 1 manual send.",
-      "next": "Tomorrow 9:00 AM.",
+      "task": "Sent Tuesday's DMs and filed its report.",
+      "needs_you": "Two Realtor DMs are stuck and need your call (questions 1 and 2 on the Daily View), plus the friend requests and follows only you can do.",
+      "next": "Wednesday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -287,7 +288,7 @@
       "sched": null,
       "last_proof": "2026-12-14T17:58:17Z",
       "status": "idle",
-      "task": "Wrote a voiceover Reels skill today. Nothing queued after that.",
+      "task": "Last job Dec 14: a voiceover Reels skill. Nothing queued since.",
       "needs_you": "",
       "next": "Give it the next job.",
       "skills": [
@@ -322,7 +323,7 @@
       "name": "Daily bot check",
       "tier": "routine",
       "reports_to": "cos",
-      "role": "Checks every bot left its proof, fixes the Daily View if it's missing.",
+      "role": "Checks every bot left its proof each morning and posts when one is missing. It can check but not repair.",
       "runs_on": "Cloud routine",
       "schedule": "Mon to Sat, 7:15 AM",
       "sched": {
@@ -337,11 +338,11 @@
         "at": "07:15",
         "grace_min": 60
       },
-      "last_proof": "2026-12-14T12:16:18Z",
+      "last_proof": "2026-12-15T12:16:15Z",
       "status": "working",
-      "task": "Ran today and flagged the late 6 AM run.",
+      "task": "Ran Tuesday at 7:15 AM.",
       "needs_you": "",
-      "next": "Tomorrow 7:15 AM.",
+      "next": "Wednesday 7:15 AM.",
       "skills": [],
       "tools": []
     },
@@ -361,9 +362,9 @@
         "grace_min": 60
       },
       "last_proof": "2026-12-14T09:49:45Z",
-      "status": "needs_you",
-      "task": "Named in 33% of AI answers this week, up from 23% at the start.",
-      "needs_you": "DSCR numbers for the vacant-property post (same ask as Claude's).",
+      "status": "working",
+      "task": "Named in 33% of AI answers last week. Your DSCR take is in for the next post.",
+      "needs_you": "",
       "next": "Next Monday.",
       "skills": [],
       "tools": []
@@ -374,7 +375,7 @@
       "tier": "routine",
       "reports_to": "claude",
       "role": "Updates the Sentinel page. Laptop runs it, the cloud backs it up.",
-      "runs_on": "Laptop, cloud backup at 9:40",
+      "runs_on": "Laptop. The cloud backup can only warn.",
       "schedule": "Tuesdays, 9:00 AM",
       "sched": {
         "days": [
@@ -383,11 +384,11 @@
         "at": "09:00",
         "grace_min": 60
       },
-      "last_proof": "2026-12-10T12:34:14Z",
-      "status": "working",
-      "task": "Last refresh Dec 10. Next one tomorrow.",
-      "needs_you": "",
-      "next": "Tue 9:00 AM, backup 9:40 AM.",
+      "last_proof": "2026-12-10T12:28:00Z",
+      "status": "missed",
+      "task": "Tuesday's refresh didn't run on the laptop, and the cloud backup can't push to GitHub.",
+      "needs_you": "Open the Claude desktop app on the laptop so the Sentinel refresh runs, or ask me to refresh it.",
+      "next": "Tue Dec 22, 9:00 AM.",
       "skills": [],
       "tools": []
     },
@@ -411,11 +412,11 @@
         "at": "09:47",
         "grace_min": 90
       },
-      "last_proof": "2026-12-14T17:49:01Z",
+      "last_proof": "2026-12-15T20:49:24Z",
       "status": "working",
-      "task": "Last check 12:49 PM.",
+      "task": "Last check Tuesday 3:49 PM.",
       "needs_you": "",
-      "next": "Next check 3:48 PM.",
+      "next": "Wednesday 9:47 AM.",
       "skills": [],
       "tools": []
     },
@@ -440,11 +441,11 @@
         "at": "08:27",
         "grace_min": 60
       },
-      "last_proof": "2026-12-14T17:59:29Z",
+      "last_proof": "2026-12-16T01:00:42Z",
       "status": "working",
-      "task": "Brief and check-ins ran today.",
+      "task": "Brief and check-ins ran Tuesday.",
       "needs_you": "",
-      "next": "Next check-in 4:57 PM.",
+      "next": "Wednesday brief 8:27 AM.",
       "skills": [],
       "tools": []
     }
@@ -453,10 +454,10 @@
   "queue": [
     {
       "id": "Q-001",
-      "job": "Fix and rerun 3 article drafts",
+      "job": "3 held article drafts: your picks needed",
       "owner": "Claude",
       "due": "2026-12-15",
-      "status": "Claimed"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-002",
@@ -474,7 +475,7 @@
     },
     {
       "id": "Q-004",
-      "job": "Pick which past clients to reach",
+      "job": "Past clients not in GHL: pick the ones you can reach",
       "owner": "Ryan",
       "due": "2026-12-14",
       "status": "Needs Ryan"
