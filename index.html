@@ -90,12 +90,14 @@ li .sub { display: block; color: var(--muted); font-size: 13px; }
 .old li { color: var(--fg); font-size: 14px; }
 .foot { font-size: 13px; color: var(--muted); }
 .foot summary { cursor: pointer; }
+/* Screen: nothing but the password box shows until the password works in this browser. */
+body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #oldbox, body.locked .foot, body.locked #stale { display: none !important; }
 .foot ul { margin-top: 8px; gap: 4px; }
 .q-tbl { display: grid; gap: 8px; }
 @media (max-width: 420px) { .ev { grid-template-columns: 1fr; gap: 0; } .row { grid-template-columns: 1fr; gap: 4px; } .row .tag { justify-self: start; } }
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="wrap">
   <header class="brand">
     <img src="logo.png" alt="Creative 1st Mortgage logo" width="44" height="44">
@@ -176,16 +178,16 @@ li .sub { display: block; color: var(--muted); font-size: 13px; }
     recount();
   };
   var lock = function (text) {
-    unlocked = false;
+    unlocked = false; document.body.classList.add('locked');
     Object.keys(boxes).forEach(function (k) { boxes[k].b.disabled = true; });
     $('lock').hidden = false; $('locknote').textContent = text; drawMine();
   };
   function sync() {
     return call().then(function (j) {
-      if (j.status === 200) { unlocked = true; answers = j.answers || {}; paint(j.done || {}); $('lock').hidden = true; say(''); drawMine(); return true; }
-      if (j.status === 401) { var had = pass; pass = ''; try { localStorage.removeItem('dv-pass'); } catch (e) {} lock(had ? 'That password did not work. Try again.' : 'Enter your password once to answer and check things off in this browser.'); return false; }
+      if (j.status === 200) { document.body.classList.remove('locked'); unlocked = true; answers = j.answers || {}; paint(j.done || {}); $('lock').hidden = true; say(''); drawMine(); return true; }
+      if (j.status === 401) { var had = pass; pass = ''; try { localStorage.removeItem('dv-pass'); } catch (e) {} lock(had ? 'That password did not work. Try again.' : 'Enter your password to open today\'s Daily View. This browser remembers it.'); return false; }
       if (j.status === 503) {
-        local = true; Object.keys(mine).forEach(function (k) { if (!boxes[k]) delete mine[k]; }); keep();
+        document.body.classList.remove('locked'); local = true; Object.keys(mine).forEach(function (k) { if (!boxes[k]) delete mine[k]; }); keep();
         paint(mine); $('lock').hidden = true; say('Answers cannot be saved yet: the helper service has no password set.'); drawMine(); return false;
       }
       lock('Answers and check-offs could not load. Reload the page to try again.'); return false;
@@ -295,7 +297,7 @@ li .sub { display: block; color: var(--muted); font-size: 13px; }
       list.append(li);
     });
     if (!Q.length) list.append(el('li', 'empty', 'Nothing needs you right now.'));
-    $('minecount').textContent = Q.length ? (open ? plural(open, 'to answer') : 'all answered') : '';
+    $('minecount').textContent = Q.length ? (open ? open + ' to answer' : 'all answered') : '';
     // Answers to questions that are no longer on today's list: last 7 days, newest first.
     var ids = {}; Q.forEach(function (q) { ids[q.id] = 1; });
     var rest = Object.keys(answers).filter(function (k) { return !ids[k] && Date.now() - new Date(answers[k].changed || answers[k].at).getTime() < 7 * 864e5; })
