@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:07:31Z",
+  "updated": "2026-12-16T21:09:17Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -428,52 +428,48 @@
   ],
   "mine": [
     {
-      "id": "ae-273-publish",
-      "q": "Publish the mixed-use live-work article now that your softened take is in and both screenings passed?",
-      "why": "It is the last step on this draft; it is due 12/18.",
-      "kind": "yesno",
+      "id": "ae-278-softened-take",
+      "q": "The tipped-income article failed a second screening because your take reads broader than the lender rule: okay Claude's softened wording, or give your own?",
+      "why": "It is the last gate before this draft comes to you for \"Publish it\"; it is due 12/19.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "okay",
+          "label": "Okay the softened wording"
+        },
+        {
+          "key": "own",
+          "label": "I'll give my own"
+        }
+      ],
       "rec": {
-        "key": "yes",
-        "why": "Both screenings came back READY with no issues, and the take is the wording you approved"
+        "key": "okay",
+        "why": "Softened: \"In my experience, if your tips are reported on your tax returns, lenders will usually look at a two-year history, and in some cases one year can work.\" It keeps your point and matches the Fannie Mae history rule"
       },
       "owner": "Claude",
-      "file_to": "Bot Job Queue Q-010"
+      "file_to": "Bot Job Queue Q-014"
     },
     {
-      "id": "ae-357-take",
-      "q": "Assumable mortgages for buyers: in 2 or 3 sentences, when would you tell a buyer to chase one, and what is the catch?",
-      "why": "Florida searches on this are rising, and the engine can't start the article without your take.",
-      "kind": "text",
+      "id": "ae-356-heloc-review",
+      "q": "The home equity agreement vs HELOC draft has its unsupported line cut: let Claude finish it (tagline, table header, title) and run both screenings, or read it yourself first?",
+      "why": "The draft waits on your review before anything else happens to it.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "finish",
+          "label": "Claude finishes and screens"
+        },
+        {
+          "key": "read",
+          "label": "I'll read it first"
+        }
+      ],
       "rec": {
-        "key": "text",
-        "why": "For example: when the seller's rate is far below today's, it can be worth it, but the buyer has to cover the gap between the price and the loan balance and the servicer has to approve"
+        "key": "finish",
+        "why": "The fixes are mechanical, and you still give the final \"Publish it\" after both screenings pass"
       },
       "owner": "Claude",
-      "file_to": "Bot Job Queue Q-016"
-    },
-    {
-      "id": "ae-358-take",
-      "q": "Pinellas property tax bills: in 2 or 3 sentences, what do new owners get wrong about the bill or their escrow?",
-      "why": "Searches for this tripled this year, and the article needs your take to start.",
-      "kind": "text",
-      "rec": {
-        "key": "text",
-        "why": "For example: the first bill is based on the old owner's exemptions, so the escrow often comes up short the second year"
-      },
-      "owner": "Claude",
-      "file_to": "Bot Job Queue Q-017"
-    },
-    {
-      "id": "ae-359-take",
-      "q": "Behind on the mortgage after a storm or hardship: in 2 or 3 sentences, what do you tell a homeowner who calls you, or should we skip this topic?",
-      "why": "Searches jumped in the last 4 weeks; type \"drop it\" if you'd rather not write about hardship.",
-      "kind": "text",
-      "rec": {
-        "key": "text",
-        "why": "For example: call your servicer first, before you miss another payment, and be wary of anyone who charges a fee to help"
-      },
-      "owner": "Claude",
-      "file_to": "Bot Job Queue Q-018"
+      "file_to": "Bot Job Queue Q-013"
     }
   ]
 }
