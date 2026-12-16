@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:45:51Z",
+  "updated": "2026-12-16T05:59:37Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -61,9 +61,9 @@
         "grace_min": 90
       },
       "last_proof": "2026-12-15T11:17:16Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "Tuesday's brief ran on time at 6:17 AM with 3 questions for you.",
-      "needs_you": "Answer the 3 questions on the Daily View by number.",
+      "needs_you": "",
       "next": "Wednesday 6:00 AM brief.",
       "skills": [
         "chief-of-staff",
@@ -202,9 +202,9 @@
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
       "last_proof": "2026-12-16T02:40:00Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "Bot board and job queue. The BRRRR article is now a draft in GHL.",
-      "needs_you": "Review the BRRRR draft in GHL, and give a self-employed take for the business-loss article or drop it.",
+      "needs_you": "",
       "next": "Wiring this board into the 6 AM run.",
       "skills": [
         "Authority Engine",
@@ -266,7 +266,7 @@
       "last_proof": "2026-12-15T15:16:53Z",
       "status": "needs_you",
       "task": "Sent Tuesday's DMs and filed its report.",
-      "needs_you": "Two Realtor DMs are stuck and need your call (questions 1 and 2 on the Daily View), plus the friend requests and follows only you can do.",
+      "needs_you": "The friend requests and follows only you can do.",
       "next": "Wednesday 9:00 AM.",
       "skills": [
         "Realtor outreach"
@@ -488,17 +488,31 @@
       "status": "Parked"
     },
     {
-      "id": "Q-006",
-      "job": "Realtor loan-update fixes in GHL",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
       "id": "Q-007",
       "job": "Send Gina the approved panel recap DM",
       "owner": "Go Getter",
       "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-008",
+      "job": "Publish the St. Pete affordability post",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-009",
+      "job": "Add your take to the VA renovation draft and check it",
+      "owner": "Claude",
+      "due": "2026-12-18",
+      "status": "New"
+    },
+    {
+      "id": "Q-010",
+      "job": "Add your take to the live-work draft and check it",
+      "owner": "Claude",
+      "due": "2026-12-18",
       "status": "New"
     }
   ]
