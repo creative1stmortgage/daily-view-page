@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:45:23Z",
+  "updated": "2026-12-16T05:58:56Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -401,72 +401,62 @@
   ],
   "mine": [
     {
-      "id": "affordability-post-publish",
-      "q": "Publish the St. Pete affordability post now that your insurance range and roof story are in it?",
-      "why": "Both blanks are filled from your answer this morning; it's the last step before it goes live.",
+      "id": "publish-buyer-checkin",
+      "q": "Publish the Buyer Pre-Approval 30-Day Check-In workflow in GHL?",
+      "why": "Pre-approved buyers with no Realtor get your texts on days 2 to 30; it has sat as a draft since 11/17 and is on this week's Top 3.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "It answers a top buyer question with your own words; tap No and type any change you want first"
+        "why": "The texts are your own words and only go out weekdays 9 to 5; it puts follow-up on files that are already in the pipeline"
       },
       "owner": "Claude",
-      "file_to": "ads/2026/2026-12-13-web-none-fl-how-much-house-afford-st-pete-v1/review.md"
+      "file_to": "handoffs/2026-11-17-buyer-preapproval-checkin.md"
     },
     {
-      "id": "ae-258-take",
-      "q": "VA renovation loan article: give a 2 or 3 sentence take so it can go live, or drop it?",
-      "why": "The draft is done but stays unpublished until it has your view (your rule, 12/15).",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "take",
-          "label": "My take (type below)"
-        },
-        {
-          "key": "drop",
-          "label": "Drop it"
-        }
-      ],
-      "rec": {
-        "key": "take",
-        "why": "Two sentences on when a VA renovation loan makes sense for a St. Pete buyer finishes a post that's already paid for"
-      },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-11-08-authority-engine-repair.md"
-    },
-    {
-      "id": "ae-273-take",
-      "q": "Mixed-use live-work article: give a 2 or 3 sentence take so it can go live, or drop it?",
-      "why": "The draft is done but stays unpublished until it has your view (your rule, 12/15).",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "take",
-          "label": "My take (type below)"
-        },
-        {
-          "key": "drop",
-          "label": "Drop it"
-        }
-      ],
-      "rec": {
-        "key": "take",
-        "why": "A short take on who in St. Pete should look at live-work properties finishes a post that's already paid for"
-      },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-11-08-authority-engine-repair.md"
-    },
-    {
-      "id": "archive-bottleneck-prep",
-      "q": "Move the old 11/17 bottleneck prep handoff to the archive?",
-      "why": "It was prep for a past meeting and has nothing left that isn't tracked elsewhere.",
+      "id": "ryan-own-agent-updates",
+      "q": "Build Realtor updates at Disclosed, Resubmittal and Funded inside your own workflow set, separate from Zac's?",
+      "why": "Your files send the Realtor nothing at those three steps; adding you to Zac's set was undone at your request.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "It clears one of 21 stale handoffs; nothing is deleted, it moves to the archive folder"
+        "why": "You okayed agent updates for your files on 12/14; building them in your own set keeps Zac's untouched"
       },
       "owner": "Claude",
-      "file_to": "archive/archive.md"
+      "file_to": "handoffs/2026-12-13-overnight-run.md"
+    },
+    {
+      "id": "make-august-transcript",
+      "q": "Make keeps checking for a missing August webinar transcript: stop checking it, or do you still want that video?",
+      "why": "It used 99 Make credits in 8 hours on 12/10 to 12/11 looking for the same file.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "stop",
+          "label": "Stop checking it"
+        },
+        {
+          "key": "want",
+          "label": "I still want it"
+        }
+      ],
+      "rec": {
+        "key": "stop",
+        "why": "The row's history is kept and the credits stop; every Make change needs your okay, so this is it"
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-11-01-webinar-make-workflows.md"
+    },
+    {
+      "id": "ae-work-ahead-takes",
+      "q": "Name 2 or 3 future article topics with a one-line take each, so the engine can keep 3 a week going?",
+      "why": "No open topic has your take, so the engine can start 0 articles right now.",
+      "kind": "text",
+      "rec": {
+        "key": "text",
+        "why": "Pick buyer questions you answer on calls every week, for example a topic plus one sentence on what you tell people"
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-11-08-authority-engine-repair.md"
     }
   ]
 }
