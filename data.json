@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:58:56Z",
+  "updated": "2026-12-16T06:01:04Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -411,18 +411,6 @@
       },
       "owner": "Claude",
       "file_to": "handoffs/2026-11-17-buyer-preapproval-checkin.md"
-    },
-    {
-      "id": "ryan-own-agent-updates",
-      "q": "Build Realtor updates at Disclosed, Resubmittal and Funded inside your own workflow set, separate from Zac's?",
-      "why": "Your files send the Realtor nothing at those three steps; adding you to Zac's set was undone at your request.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "You okayed agent updates for your files on 12/14; building them in your own set keeps Zac's untouched"
-      },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-12-13-overnight-run.md"
     },
     {
       "id": "make-august-transcript",
