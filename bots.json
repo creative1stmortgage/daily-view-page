@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:08:26Z",
+  "updated": "2026-12-16T18:08:22Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -525,24 +525,24 @@
     },
     {
       "id": "Q-009",
-      "job": "Add your take to the VA renovation draft and check it",
+      "job": "VA renovation draft: waiting on Zac's take, then rewrite",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Parked"
     },
     {
       "id": "Q-010",
-      "job": "Add your take to the live-work draft and check it",
+      "job": "Live-work article: ready, waits on your \"Publish it\"",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-011",
       "job": "Stop Make checking the old August transcript",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Doing"
     },
     {
       "id": "Q-012",
@@ -553,24 +553,24 @@
     },
     {
       "id": "Q-013",
-      "job": "Home equity vs HELOC article: your pick (reword, drop or cut a line)",
-      "owner": "Ryan",
+      "job": "Home equity vs HELOC article: cut the one line by hand",
+      "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-014",
-      "job": "Tipped-income article draft: publish, add your take, or leave",
-      "owner": "Ryan",
+      "job": "Tipped-income article: add your take and screen it",
+      "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-015",
-      "job": "Retry rule for held articles: full redo or 7-day recheck",
-      "owner": "Ryan",
+      "job": "Build the 7-day recheck for held articles",
+      "owner": "Claude",
       "due": "2026-12-23",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-016",
@@ -595,10 +595,10 @@
     },
     {
       "id": "Q-019",
-      "job": "Reverse mortgage rewrite: okay the softened take",
+      "job": "Reverse mortgage rewrite: live",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "Needs Ryan"
+      "status": "Done"
     },
     {
       "id": "Q-020",
