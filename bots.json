@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:09:17Z",
+  "updated": "2026-12-17T01:33:25Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -278,11 +278,11 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-15T15:16:53Z",
+      "last_proof": "2026-12-17T00:26:44Z",
       "status": "working",
-      "task": "Sent Tuesday's DMs and filed its report. Your friend requests and follows are done.",
+      "task": "Sent Wednesday's DMs and filed its report.",
       "needs_you": "",
-      "next": "Wednesday 9:00 AM, plus Gina's recap DM (Q-007).",
+      "next": "Thursday 9:00 AM, plus Gina's recap DM (Q-007).",
       "skills": [
         "Realtor outreach"
       ],
