@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:16:29Z",
+  "updated": "2026-12-17T15:08:34Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -447,88 +447,80 @@
   ],
   "mine": [
     {
-      "id": "outreach-hand-rows-today",
-      "q": "Today's outreach run stopped because hand-added rows already carried today's date, so no new Realtor or birthday DMs went on the list: should the run skip hand-added rows dated today and still fill Instagram and birthdays?",
-      "why": "Tomorrow's run hits the same stop unless the rule changes.",
+      "id": "lead-not-contacted-retry-calls",
+      "q": "Deal Bot's retry list has 4 recent Lead Not Contacted files that aren't in Not Yet Ready v2: who calls them?",
+      "why": "They're your files and nobody is calling them now.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "zac",
+          "label": "Zac calls them"
+        },
+        {
+          "key": "ryan",
+          "label": "I'll call them"
+        },
+        {
+          "key": "leave",
+          "label": "Leave them"
+        }
+      ],
+      "rec": {
+        "key": "zac",
+        "why": "Zac already calls this stage; one file may be a Realtor, so he checks that first"
+      },
+      "owner": "Claude",
+      "file_to": "skills/bots/deal-bot.md"
+    },
+    {
+      "id": "strategist-ai-search-line",
+      "q": "Make \"Want me to run your AI search check?\" the standard offer in value DMs for the next two weeks, and count the yes replies?",
+      "why": "It was the only DM line last week that got Realtors asking for help.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "Hand-added rows stay as they are and the daily DMs still go out"
+        "why": "Two yes replies in one week; two weeks tells us if it holds"
       },
       "owner": "Claude",
       "file_to": "skills/daily-outreach.md"
     },
     {
-      "id": "outreach-accelerator-holds",
-      "q": "Set the 25 Agent Accelerator check-ins (on hold until 12/18) to \"To send\" before tomorrow's 6 AM run?",
-      "why": "Left on hold, tomorrow's run stops again and could file them as finished.",
+      "id": "strategist-group-invite",
+      "q": "Post the community invite once in the Agent Accelerator Facebook group (936 members, quiet since 10/31)?",
+      "why": "The community post drew 142 hand-raisers; the group hasn't seen it.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "They're meant to go out 12/18, and this keeps the run from stopping"
+        "why": "One post, same invite, Scout drafts it for your okay first"
       },
-      "owner": "Claude",
-      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
+      "owner": "Scout",
+      "file_to": "skills/social-posts.md"
     },
     {
-      "id": "outreach-birthdays-1217",
-      "q": "Add today's 3 missed birthday DMs (Bill, Mark, ShaQuille) by hand to Go Getter's 9 AM batch?",
-      "why": "A birthday DM only works on the day.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "Three short DMs, same wording as every birthday DM"
-      },
-      "owner": "Go Getter",
-      "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
-      "id": "brand-panel-review-ask",
-      "q": "Ask the Dec 8 panel attendees for a Google review: who sends the ask?",
-      "why": "11 more reviews reaches 150, which frees the press release.",
+      "id": "strategist-broker-page",
+      "q": "Are posts on the Ryan Speltz - Mortgage Broker Facebook Page automatic cross-posts from Instagram, or does someone post them by hand?",
+      "why": "The Page got 0 conversations and 0 clicks three weeks running.",
       "kind": "ab",
       "options": [
         {
-          "key": "gogetter",
-          "label": "Go Getter DMs them"
+          "key": "auto",
+          "label": "Automatic cross-posts"
         },
         {
-          "key": "ryan",
-          "label": "I'll send it myself"
+          "key": "hand",
+          "label": "Someone posts by hand"
         },
         {
-          "key": "notnow",
-          "label": "Not now"
+          "key": "unsure",
+          "label": "Not sure"
         }
       ],
       "rec": {
-        "key": "gogetter",
-        "why": "Go Getter already DMs these Realtors; Claude drafts the ask for your okay first"
+        "key": "auto",
+        "why": "If automatic they cost nothing and stay; if by hand, stop and let cross-posts cover it"
       },
-      "owner": "Go Getter",
-      "file_to": "skills/bots/brand-bot.md"
-    },
-    {
-      "id": "brand-review-reply-1216",
-      "q": "Okay the drafted thank-you reply to the newest 5-star Google review?",
-      "why": "It's the only review without an owner reply.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "okay",
-          "label": "Okay it as drafted"
-        },
-        {
-          "key": "own",
-          "label": "I'll write my own"
-        }
-      ],
-      "rec": {
-        "key": "okay",
-        "why": "It thanks the reviewer without confirming she's a client or naming a loan"
-      },
-      "owner": "Ryan",
-      "file_to": "bots/outbox/2026-12-16-brand.md"
+      "owner": "Scout",
+      "file_to": "skills/social-posts.md"
     }
   ]
 }
