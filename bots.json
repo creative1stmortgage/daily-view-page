@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:47:29Z",
+  "updated": "2026-12-17T15:08:19Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -200,9 +200,9 @@
       "schedule": "",
       "sched": null,
       "last_proof": null,
-      "status": "needs_you",
+      "status": "working",
       "task": "Built 12/16: first test run counted 139 Google reviews.",
-      "needs_you": "Answer the two review questions on the Daily View.",
+      "needs_you": "",
       "next": "Runs in the Monday update from Dec 21.",
       "skills": [],
       "tools": []
@@ -486,7 +486,7 @@
       "job": "Stop Make checking the old August transcript",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-012",
@@ -570,14 +570,14 @@
       "job": "Does the daily bot check still exist? Check and answer",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-024",
       "job": "Turn off the Teams watch",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-025",
@@ -633,6 +633,48 @@
       "job": "Make reels from Natalie's Spanish voiceovers",
       "owner": "Codex",
       "due": "2026-12-16",
+      "status": "New"
+    },
+    {
+      "id": "Q-034",
+      "job": "Outreach run: hand-added rows no longer stop it",
+      "owner": "Claude",
+      "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-035",
+      "job": "Set the 25 Accelerator check-ins to To send",
+      "owner": "Claude",
+      "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-036",
+      "job": "Send today's 3 missed birthday DMs",
+      "owner": "Go Getter",
+      "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-037",
+      "job": "Fix the Daily View's collapsible section",
+      "owner": "Claude",
+      "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-038",
+      "job": "Remove the retired Instinct bot everywhere",
+      "owner": "Claude",
+      "due": "2026-12-17",
+      "status": "New"
+    },
+    {
+      "id": "Q-039",
+      "job": "Post the okayed thank-you reply on Google",
+      "owner": "Ryan",
+      "due": "2026-12-19",
       "status": "New"
     }
   ]
