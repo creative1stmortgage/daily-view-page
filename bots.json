@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:08:08Z",
+  "updated": "2026-12-17T19:33:31Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -359,35 +359,6 @@
       "next": "Tue Dec 22, 9:00 AM.",
       "skills": [],
       "tools": []
-    },
-    {
-      "id": "r-brief",
-      "name": "Morning brief and check-ins",
-      "tier": "routine",
-      "reports_to": "cos",
-      "role": "Your Claude Duet brief and the check-ins through the day.",
-      "runs_on": "Cloud routine",
-      "schedule": "Daily brief, check-ins every 3 hours",
-      "sched": {
-        "days": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "at": "08:27",
-        "grace_min": 60
-      },
-      "last_proof": "2026-12-16T01:00:42Z",
-      "status": "working",
-      "task": "Brief and check-ins ran Tuesday.",
-      "needs_you": "",
-      "next": "Wednesday brief 8:27 AM.",
-      "skills": [],
-      "tools": []
     }
   ],
   "unassigned": [],
@@ -565,7 +536,7 @@
       "job": "Take the retired morning brief off the board",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Doing"
     },
     {
       "id": "Q-026",
