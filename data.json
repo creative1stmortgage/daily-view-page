@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:09:17Z",
+  "updated": "2026-12-17T11:16:29Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -22,9 +22,9 @@
     "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
   },
   "reviews": {
-    "count": 138,
+    "count": 139,
     "target": 150,
-    "asof": "2026-12-16"
+    "asof": "2026-12-17"
   },
   "top3": [
     {
@@ -41,16 +41,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-16",
-      "time": "10 AM",
-      "title": "Buyer carousel post (Citizens carousel)"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "",
-      "title": "One hour of pre-approved buyer calls (Constraint Bot's fix)"
-    },
     {
       "date": "2026-12-18",
       "time": "",
@@ -82,6 +72,12 @@
       "date": "2026-12-23",
       "time": "",
       "title": "Natalie out through 1/2: her files need dated next steps first"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "",
+      "title": "2027 license renewals due (Zac files each as CE finishes)",
+      "key": true
     }
   ],
   "leadsAttention": [
@@ -118,7 +114,7 @@
       "due": "2026-12-11"
     },
     {
-      "text": "2 welcome calls: new Agent Accelerator members (names in GHL)",
+      "text": "4 welcome calls: new Agent Accelerator members (names in GHL)",
       "where": "GHL tasks",
       "due": "2026-12-11"
     },
@@ -131,7 +127,7 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 6 of 7 pre-approved files past 14 days since a call (Deal Bot, 12/16)."
+      "text": "Pre-approved buyer calls: 6 pre-approved files past 14 days since a call (Deal Bot, 12/17)."
     },
     {
       "level": "warn",
@@ -166,6 +162,13 @@
       ]
     },
     {
+      "title": "Review a vendor billing cleanup (details in GHL)",
+      "due": "2026-12-23",
+      "ids": [
+        "OYADmSTUSOS9BLf1pxR2"
+      ]
+    },
+    {
       "title": "Finish your 2026 CE so Zac can file your 2027 renewal",
       "due": "2026-12-18",
       "ids": [
@@ -177,6 +180,13 @@
       "due": "2026-12-18",
       "ids": [
         "yzkGulAgRMb5Z1dbpvxS"
+      ]
+    },
+    {
+      "title": "Borrower file: select a lost reason (name in GHL)",
+      "due": "2026-12-17",
+      "ids": [
+        "TUYKVzDw7lB4jc793FDL"
       ]
     },
     {
@@ -198,6 +208,15 @@
         "SuiOevvik2yZeyAKZlJN",
         "TzET06zETuJhVHnBGIJD",
         "kOPTLY730r5blT10Ohzt"
+      ]
+    },
+    {
+      "title": "2 welcome calls: new Agent Accelerator members (names in GHL)",
+      "due": "2026-12-15",
+      "n": 2,
+      "ids": [
+        "EbTQL1F5hQNjKT2g4XZd",
+        "QoYfH059PCsUbiibb0FK"
       ]
     },
     {
@@ -315,36 +334,6 @@
   ],
   "appointments": [
     {
-      "date": "2026-12-16",
-      "sort": "10:00",
-      "time": "10:00 am - 12:00 pm",
-      "title": "Green Selling Time"
-    },
-    {
-      "date": "2026-12-16",
-      "sort": "10:30",
-      "time": "10:30 am - 11:30 am",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-16",
-      "sort": "12:00",
-      "time": "12:00 pm - 12:30 pm",
-      "title": "Appointment with Howard (Realtor)"
-    },
-    {
-      "date": "2026-12-16",
-      "sort": "12:55",
-      "time": "12:55 pm - 2:35 pm",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-16",
-      "sort": "17:30",
-      "time": "5:30 pm - 6:15 pm",
-      "title": "Family"
-    },
-    {
       "date": "2026-12-17",
       "sort": "09:40",
       "time": "9:40 am - 10:10 am",
@@ -379,6 +368,36 @@
       "sort": "15:00",
       "time": "3:00 pm - 3:30 pm",
       "title": "Appointment with Tracy (Realtor)"
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "09:00",
+      "time": "9:00 am - 10:00 am",
+      "title": "Weekly Owner's Meeting"
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "10:00",
+      "time": "10:00 am - 12:00 pm",
+      "title": "Green Selling Time"
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "10:30",
+      "time": "10:30 am - 11:30 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "14:00",
+      "time": "2:00 pm - 2:30 pm",
+      "title": "30 Minute Call with Kateryna (Realtor)"
+    },
+    {
+      "date": "2026-12-18",
+      "sort": "17:00",
+      "time": "5:00 pm - 7:00 pm",
+      "title": "Family"
     }
   ],
   "callFocus": [
@@ -406,70 +425,110 @@
   ],
   "bots": [
     {
+      "bot": "Router",
+      "text": "Stuck 24h: Draft 4 starter skills for the Agent Accelerator (Claude)"
+    },
+    {
       "bot": "Deal Bot",
-      "text": "First scheduled run: 6 pre-approved files past 14 days since a call; 0 unanswered messages."
+      "text": "6 pre-approved files past 14 days since a call; 0 unanswered messages. No change from yesterday."
     },
     {
       "bot": "Outreach",
-      "text": "Today's DM run left 3 questions; they're at the top of the page."
+      "text": "No new Realtor DMs went on today's list; its 3 questions are at the top of the page."
     },
     {
       "bot": "Chief of Staff",
-      "text": "4 overnight answers filed (2 new jobs for Claude); 5 new questions at the top of the page."
+      "text": "4 overnight answers filed (Q-032 for Claude, Q-033 for Codex); 5 new questions at the top of the page."
     },
     {
-      "bot": "Constraint",
-      "text": "12/14 finding posted to The Core Four: call the pre-approved files. Replies due Fri 12/18."
-    },
-    {
-      "bot": "Nack",
-      "text": "Nothing new today. License renewals and the lender recertification are with Zac."
+      "bot": "Brand",
+      "text": "First run: 139 Google reviews; a review reply and a review ask wait for your okay (top of the page)."
     }
   ],
   "mine": [
     {
-      "id": "ae-278-softened-take",
-      "q": "The tipped-income article failed a second screening because your take reads broader than the lender rule: okay Claude's softened wording, or give your own?",
-      "why": "It is the last gate before this draft comes to you for \"Publish it\"; it is due 12/19.",
+      "id": "outreach-hand-rows-today",
+      "q": "Today's outreach run stopped because hand-added rows already carried today's date, so no new Realtor or birthday DMs went on the list: should the run skip hand-added rows dated today and still fill Instagram and birthdays?",
+      "why": "Tomorrow's run hits the same stop unless the rule changes.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "Hand-added rows stay as they are and the daily DMs still go out"
+      },
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md"
+    },
+    {
+      "id": "outreach-accelerator-holds",
+      "q": "Set the 25 Agent Accelerator check-ins (on hold until 12/18) to \"To send\" before tomorrow's 6 AM run?",
+      "why": "Left on hold, tomorrow's run stops again and could file them as finished.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "They're meant to go out 12/18, and this keeps the run from stopping"
+      },
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
+    },
+    {
+      "id": "outreach-birthdays-1217",
+      "q": "Add today's 3 missed birthday DMs (Bill, Mark, ShaQuille) by hand to Go Getter's 9 AM batch?",
+      "why": "A birthday DM only works on the day.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "Three short DMs, same wording as every birthday DM"
+      },
+      "owner": "Go Getter",
+      "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "brand-panel-review-ask",
+      "q": "Ask the Dec 8 panel attendees for a Google review: who sends the ask?",
+      "why": "11 more reviews reaches 150, which frees the press release.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "gogetter",
+          "label": "Go Getter DMs them"
+        },
+        {
+          "key": "ryan",
+          "label": "I'll send it myself"
+        },
+        {
+          "key": "notnow",
+          "label": "Not now"
+        }
+      ],
+      "rec": {
+        "key": "gogetter",
+        "why": "Go Getter already DMs these Realtors; Claude drafts the ask for your okay first"
+      },
+      "owner": "Go Getter",
+      "file_to": "skills/bots/brand-bot.md"
+    },
+    {
+      "id": "brand-review-reply-1216",
+      "q": "Okay the drafted thank-you reply to the newest 5-star Google review?",
+      "why": "It's the only review without an owner reply.",
       "kind": "ab",
       "options": [
         {
           "key": "okay",
-          "label": "Okay the softened wording"
+          "label": "Okay it as drafted"
         },
         {
           "key": "own",
-          "label": "I'll give my own"
+          "label": "I'll write my own"
         }
       ],
       "rec": {
         "key": "okay",
-        "why": "Softened: \"In my experience, if your tips are reported on your tax returns, lenders will usually look at a two-year history, and in some cases one year can work.\" It keeps your point and matches the Fannie Mae history rule"
+        "why": "It thanks the reviewer without confirming she's a client or naming a loan"
       },
-      "owner": "Claude",
-      "file_to": "Bot Job Queue Q-014"
-    },
-    {
-      "id": "ae-356-heloc-review",
-      "q": "The home equity agreement vs HELOC draft has its unsupported line cut: let Claude finish it (tagline, table header, title) and run both screenings, or read it yourself first?",
-      "why": "The draft waits on your review before anything else happens to it.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "finish",
-          "label": "Claude finishes and screens"
-        },
-        {
-          "key": "read",
-          "label": "I'll read it first"
-        }
-      ],
-      "rec": {
-        "key": "finish",
-        "why": "The fixes are mechanical, and you still give the final \"Publish it\" after both screenings pass"
-      },
-      "owner": "Claude",
-      "file_to": "Bot Job Queue Q-013"
+      "owner": "Ryan",
+      "file_to": "bots/outbox/2026-12-16-brand.md"
     }
   ]
 }
