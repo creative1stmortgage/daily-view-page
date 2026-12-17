@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:33:31Z",
+  "updated": "2026-12-17T21:08:28Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -382,7 +382,7 @@
       "job": "Draft 4 starter skills for the Agent Accelerator",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-004",
@@ -410,7 +410,7 @@
       "job": "Send Gina the approved panel recap DM",
       "owner": "Go Getter",
       "due": "2026-12-17",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-008",
@@ -473,21 +473,21 @@
       "job": "Assumable mortgage article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-017",
       "job": "Property tax bill article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-018",
       "job": "Mortgage hardship help article: add your take and open it",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-019",
@@ -536,14 +536,14 @@
       "job": "Take the retired morning brief off the board",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-026",
       "job": "Log Go Getter's report and update the outreach sheet",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-027",
@@ -572,6 +572,13 @@
       "owner": "Codex",
       "due": "2026-12-16",
       "status": "New"
+    },
+    {
+      "id": "Q-031",
+      "job": "Profitability review",
+      "owner": "Claude",
+      "due": "",
+      "status": "Done"
     },
     {
       "id": "Q-032",
@@ -603,10 +610,10 @@
     },
     {
       "id": "Q-036",
-      "job": "Send today's 3 missed birthday DMs",
+      "job": "Send 2 birthday DMs Go Getter couldn't send",
       "owner": "Go Getter",
       "due": "2026-12-17",
-      "status": "New"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-037",
@@ -645,10 +652,31 @@
     },
     {
       "id": "Q-042",
-      "job": "Draft the community invite for the Agent Accelerator group",
+      "job": "Okay the Agent Accelerator group invite post",
       "owner": "Scout",
       "due": "2026-12-21",
-      "status": "Claimed"
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-043",
+      "job": "Review the 4 picked Agent Accelerator starter skills",
+      "owner": "Claude",
+      "due": "2026-12-23",
+      "status": "New"
+    },
+    {
+      "id": "Q-044",
+      "job": "Propose tracked links so leads show which post brought them",
+      "owner": "Claude",
+      "due": "2026-12-21",
+      "status": "New"
+    },
+    {
+      "id": "Q-045",
+      "job": "Update the community post commenter list for hand sends",
+      "owner": "Go Getter",
+      "due": "2026-12-21",
+      "status": "New"
     }
   ]
 }
