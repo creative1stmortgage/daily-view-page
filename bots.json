@@ -315,25 +315,6 @@
       ]
     },
     {
-      "id": "instinct",
-      "name": "Instinct",
-      "tier": "crew",
-      "reports_to": "ryan",
-      "role": "Chat on WhatsApp.",
-      "runs_on": "WhatsApp",
-      "schedule": "When you message it",
-      "sched": null,
-      "last_proof": null,
-      "status": "idle",
-      "task": "",
-      "needs_you": "",
-      "next": "Chat only. No standing job.",
-      "skills": [],
-      "tools": [
-        "WhatsApp"
-      ]
-    },
-    {
       "id": "r-aeo",
       "name": "AEO Monday Loop",
       "tier": "routine",
@@ -665,10 +646,10 @@
     },
     {
       "id": "Q-038",
-      "job": "Remove the retired Instinct bot everywhere",
+      "job": "Remove a retired bot everywhere",
       "owner": "Claude",
       "due": "2026-12-17",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-039",
