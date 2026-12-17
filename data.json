@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:07:33Z",
+  "updated": "2026-12-17T21:08:07Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -447,38 +447,38 @@
   ],
   "mine": [
     {
-      "id": "strategist-hand-raisers",
-      "q": "73 agents who commented \"Community\" on your Dec 12 post still haven't had the invite, and Go Getter can't message them: will you send it from Messenger this week?",
-      "why": "They asked for it; 51 of 142 got a message so far.",
+      "id": "q042-group-post-okay",
+      "q": "Okay Scout's community invite post for the Agent Accelerator Facebook group, as drafted, to go up once?",
+      "why": "You said yes to the group post; Scout's draft waits on your okay of the exact words.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "It is the same free invite as the Dec 12 post, with no loan terms in it."
+      },
+      "owner": "Scout",
+      "file_to": "skills/social-posts.md"
+    },
+    {
+      "id": "birthday-dms-by-hand",
+      "q": "Go Getter couldn't send 2 of yesterday's birthday DMs (Mark, ShaQuille): will you send both by hand with the belated wording?",
+      "why": "One had no Messenger thread and one failed to send; only you can reach them now.",
       "kind": "ab",
       "options": [
         {
           "key": "me",
-          "label": "I'll send them this week"
+          "label": "I'll send both"
         },
         {
-          "key": "later",
-          "label": "Not this week"
+          "key": "skip",
+          "label": "Skip them"
         }
       ],
       "rec": {
         "key": "me",
-        "why": "They raised a hand five days ago; the invite is already written."
+        "why": "A belated birthday note still lands and takes a minute."
       },
       "owner": "Ryan",
-      "file_to": "skills/social-posts.md"
-    },
-    {
-      "id": "strategist-lead-source-field",
-      "q": "Add a \"How did you hear about us?\" question to the Lead Form so new leads show which post or article brought them?",
-      "why": "No lead since mid-November can be traced to a post, article or AI search.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "One form field; without it we can't tell which content brings leads."
-      },
-      "owner": "Claude",
-      "file_to": "skills/bots/creative-strategist.md"
+      "file_to": "Outreach Sheet (Simple Daily)"
     }
   ]
 }
