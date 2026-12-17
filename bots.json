@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:16:29Z",
+  "updated": "2026-12-17T13:47:29Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -332,34 +332,6 @@
       "tools": [
         "WhatsApp"
       ]
-    },
-    {
-      "id": "r-bot-check",
-      "name": "Daily bot check",
-      "tier": "routine",
-      "reports_to": "cos",
-      "role": "Checks every bot left its proof each morning and posts when one is missing. It can check but not repair.",
-      "runs_on": "Cloud routine",
-      "schedule": "Mon to Sat, 7:15 AM",
-      "sched": {
-        "days": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "at": "07:15",
-        "grace_min": 60
-      },
-      "last_proof": "2026-12-15T12:16:15Z",
-      "status": "working",
-      "task": "Ran Tuesday at 7:15 AM.",
-      "needs_you": "",
-      "next": "Wednesday 7:15 AM.",
-      "skills": [],
-      "tools": []
     },
     {
       "id": "r-aeo",
