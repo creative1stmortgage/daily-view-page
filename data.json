@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:08:34Z",
+  "updated": "2026-12-17T18:07:33Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -447,80 +447,38 @@
   ],
   "mine": [
     {
-      "id": "lead-not-contacted-retry-calls",
-      "q": "Deal Bot's retry list has 4 recent Lead Not Contacted files that aren't in Not Yet Ready v2: who calls them?",
-      "why": "They're your files and nobody is calling them now.",
+      "id": "strategist-hand-raisers",
+      "q": "73 agents who commented \"Community\" on your Dec 12 post still haven't had the invite, and Go Getter can't message them: will you send it from Messenger this week?",
+      "why": "They asked for it; 51 of 142 got a message so far.",
       "kind": "ab",
       "options": [
         {
-          "key": "zac",
-          "label": "Zac calls them"
+          "key": "me",
+          "label": "I'll send them this week"
         },
         {
-          "key": "ryan",
-          "label": "I'll call them"
-        },
-        {
-          "key": "leave",
-          "label": "Leave them"
+          "key": "later",
+          "label": "Not this week"
         }
       ],
       "rec": {
-        "key": "zac",
-        "why": "Zac already calls this stage; one file may be a Realtor, so he checks that first"
+        "key": "me",
+        "why": "They raised a hand five days ago; the invite is already written."
       },
-      "owner": "Claude",
-      "file_to": "skills/bots/deal-bot.md"
-    },
-    {
-      "id": "strategist-ai-search-line",
-      "q": "Make \"Want me to run your AI search check?\" the standard offer in value DMs for the next two weeks, and count the yes replies?",
-      "why": "It was the only DM line last week that got Realtors asking for help.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "Two yes replies in one week; two weeks tells us if it holds"
-      },
-      "owner": "Claude",
-      "file_to": "skills/daily-outreach.md"
-    },
-    {
-      "id": "strategist-group-invite",
-      "q": "Post the community invite once in the Agent Accelerator Facebook group (936 members, quiet since 10/31)?",
-      "why": "The community post drew 142 hand-raisers; the group hasn't seen it.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "One post, same invite, Scout drafts it for your okay first"
-      },
-      "owner": "Scout",
+      "owner": "Ryan",
       "file_to": "skills/social-posts.md"
     },
     {
-      "id": "strategist-broker-page",
-      "q": "Are posts on the Ryan Speltz - Mortgage Broker Facebook Page automatic cross-posts from Instagram, or does someone post them by hand?",
-      "why": "The Page got 0 conversations and 0 clicks three weeks running.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "auto",
-          "label": "Automatic cross-posts"
-        },
-        {
-          "key": "hand",
-          "label": "Someone posts by hand"
-        },
-        {
-          "key": "unsure",
-          "label": "Not sure"
-        }
-      ],
+      "id": "strategist-lead-source-field",
+      "q": "Add a \"How did you hear about us?\" question to the Lead Form so new leads show which post or article brought them?",
+      "why": "No lead since mid-November can be traced to a post, article or AI search.",
+      "kind": "yesno",
       "rec": {
-        "key": "auto",
-        "why": "If automatic they cost nothing and stay; if by hand, stop and let cross-posts cover it"
+        "key": "yes",
+        "why": "One form field; without it we can't tell which content brings leads."
       },
-      "owner": "Scout",
-      "file_to": "skills/social-posts.md"
+      "owner": "Claude",
+      "file_to": "skills/bots/creative-strategist.md"
     }
   ]
 }
