@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:05:56Z",
+  "updated": "2026-12-18T20:09:41Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -245,10 +245,10 @@
       "schedule": "Overnight and on request",
       "sched": null,
       "last_proof": "2026-12-17T19:55:56Z",
-      "status": "needs_you",
-      "task": "Group invite post for the Agent Accelerator (Q-042) is okayed and drafted; Q-002 playbook waits on Zac's SOPs (due Dec 19).",
-      "needs_you": "Sign in to Facebook in Scout's browser so it can post the okayed group invite (Q-042).",
-      "next": "Post the group invite once signed in; start Q-002 when the SOPs land.",
+      "status": "working",
+      "task": "Q-002 playbook waits on Zac's SOPs (due Dec 19). The Agent Accelerator group invite (Q-042) is now Ryan's to post.",
+      "needs_you": "",
+      "next": "Start Q-002 when the SOPs land.",
       "skills": [
         "social-posts"
       ],
@@ -494,7 +494,7 @@
       "job": "Outreach run: hand-added rows no longer stop it",
       "owner": "Claude",
       "due": "2026-12-17",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-035",
@@ -547,17 +547,17 @@
     },
     {
       "id": "Q-042",
-      "job": "Post the okayed Agent Accelerator group invite",
-      "owner": "Scout",
+      "job": "Post the okayed Agent Accelerator group invite yourself",
+      "owner": "Ryan",
       "due": "2026-12-21",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-043",
       "job": "Get the 4 picked Agent Accelerator starter skills ready",
       "owner": "Claude",
       "due": "2026-12-23",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-044",
@@ -571,7 +571,7 @@
       "job": "Update the community post commenter list for hand sends",
       "owner": "Go Getter",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-046",
@@ -585,11 +585,18 @@
       "job": "Outreach Sheet cleanup from today's answers",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-048",
       "job": "Put the picked Accelerator value DM into the rotation",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "Done"
+    },
+    {
+      "id": "Q-058",
+      "job": "Tracked links: add the rule to posts and newsletter, test one lead",
       "owner": "Claude",
       "due": "2026-12-22",
       "status": "New"
