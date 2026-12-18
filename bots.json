@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:18:59Z",
+  "updated": "2026-12-18T15:08:56Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -578,6 +578,20 @@
       "job": "Schedule the next batch of Shorts",
       "owner": "Claude",
       "due": "2026-12-21",
+      "status": "New"
+    },
+    {
+      "id": "Q-047",
+      "job": "Outreach Sheet cleanup from today's answers",
+      "owner": "Claude",
+      "due": "2026-12-21",
+      "status": "New"
+    },
+    {
+      "id": "Q-048",
+      "job": "Put the picked Accelerator value DM into the rotation",
+      "owner": "Claude",
+      "due": "2026-12-22",
       "status": "New"
     }
   ]
