@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:08:10Z",
+  "updated": "2026-12-18T20:10:46Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -400,38 +400,94 @@
   ],
   "mine": [
     {
-      "id": "q042-facebook-signin",
-      "q": "Scout can't post the okayed Agent Accelerator group invite until Facebook is signed in on its browser: will you sign it in, or post the invite yourself?",
-      "why": "The post is approved (Q-042), but Scout can't confirm the group, check for a duplicate or post without a Facebook sign-in.",
+      "id": "fb-dm-limit-1218",
+      "q": "Facebook stopped Go Getter's DMs at 10 AM today on a Meta limit, leaving 11 unsent: should tomorrow's run send fewer Facebook DMs?",
+      "why": "The 11 rows roll to tomorrow, so the same full batch could hit the limit again.",
       "kind": "ab",
       "options": [
         {
-          "key": "signin",
-          "label": "I'll sign Scout in"
+          "key": "fewer",
+          "label": "Send fewer tomorrow"
         },
         {
-          "key": "self",
-          "label": "I'll post it myself"
+          "key": "same",
+          "label": "Keep the same count"
         }
       ],
       "rec": {
-        "key": "signin",
-        "why": "Scout then checks for a duplicate and the join link before it posts, and can handle later group posts too."
+        "key": "fewer",
+        "why": "Hitting the limit two days in a row risks a longer Facebook block on your account."
       },
-      "owner": "Scout",
-      "file_to": "skills/social-posts.md"
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md"
     },
     {
-      "id": "strategist-tracked-links-okay",
-      "q": "Okay Claude's tracked-link plan so new leads show which post or article brought them: the link format, adding the rule to Scout's posts and the newsletter, and one test lead in GHL?",
-      "why": "You asked for tracking instead of a form question; the plan is written up and nothing changes in GHL until you okay it.",
+      "id": "dm-hand-sends-1218",
+      "q": "Go Getter couldn't reach Kim or Mark on Messenger, and Bob and Anna were cut off by the limit: will you send those 4 by hand from today's report?",
+      "why": "Their messages are written and waiting in today's Go Getter report.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "self",
+          "label": "I'll send all 4"
+        },
+        {
+          "key": "retry",
+          "label": "Retry Bob and Anna tomorrow"
+        }
+      ],
+      "rec": {
+        "key": "self",
+        "why": "Kim and Mark can't be reached by Go Getter at all, so only a hand send gets them."
+      },
+      "owner": "Ryan",
+      "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "mike-checkin-row",
+      "q": "Mike's check-in was held again because you handle Mike yourself: close his row on the outreach list?",
+      "why": "It keeps coming back as a held DM every run.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "It only tags links we share elsewhere, and one test lead proves the lead source fills before anything else relies on it."
+        "why": "You already talk to him directly, so the automated row only adds noise."
       },
       "owner": "Claude",
-      "file_to": "skills/bots/creative-strategist.md"
+      "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "blog-welcome-signatures",
+      "q": "Have you added Equal Housing Opportunity to your email signature and checked Jason's, so Claude can publish the blog welcome emails?",
+      "why": "The 4 welcome emails are built and tested; those two checks are all that hold them.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "done",
+          "label": "Both done"
+        },
+        {
+          "key": "notyet",
+          "label": "Not yet"
+        }
+      ],
+      "rec": {
+        "key": "done",
+        "why": "Once both are done, Claude publishes and puts the signup form on the blog and homepage."
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-12-10-blog-email-signup.md"
+    },
+    {
+      "id": "sentinel-partial-week",
+      "q": "Fix the Sentinel page's build so a partial week of AI answers adds to that week instead of replacing it?",
+      "why": "Today's refresh was skipped because rebuilding would have cut a week from 36 answers per engine to 6.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "It is a small fix and keeps the AI visibility history whole."
+      },
+      "owner": "Claude",
+      "file_to": "projects.md"
     }
   ]
 }
