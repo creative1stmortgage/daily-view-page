@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T21:08:07Z",
+  "updated": "2026-12-18T11:18:59Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL. 3 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/18. 3 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
   },
   "panel": {
     "date": "2026-12-08",
@@ -24,7 +24,7 @@
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-17"
+    "asof": "2026-12-18"
   },
   "top3": [
     {
@@ -50,7 +50,7 @@
     {
       "date": "2026-12-18",
       "time": "",
-      "title": "OneDrive cleanup and CE tasks due; thank-you texts last day; scheduled Shorts end"
+      "title": "OneDrive cleanup due; scheduled Shorts end"
     },
     {
       "date": "2026-12-18",
@@ -109,12 +109,7 @@
       "due": "2026-11-17"
     },
     {
-      "text": "Send thank-you texts to your top 9 agents (last day 12/18)",
-      "where": "GHL task",
-      "due": "2026-12-11"
-    },
-    {
-      "text": "4 welcome calls: new Agent Accelerator members (names in GHL)",
+      "text": "7 welcome calls: new Agent Accelerator members (names in GHL)",
       "where": "GHL tasks",
       "due": "2026-12-11"
     },
@@ -127,7 +122,7 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 6 pre-approved files past 14 days since a call (Deal Bot, 12/17)."
+      "text": "Pre-approved buyer calls: 6 pre-approved files past 14 days since a call (Deal Bot, 12/18)."
     },
     {
       "level": "warn",
@@ -162,17 +157,10 @@
       ]
     },
     {
-      "title": "Review a vendor billing cleanup (details in GHL)",
-      "due": "2026-12-23",
+      "title": "Collect a vendor reimbursement (details in GHL)",
+      "due": "2026-12-31",
       "ids": [
-        "OYADmSTUSOS9BLf1pxR2"
-      ]
-    },
-    {
-      "title": "Finish your 2026 CE so Zac can file your 2027 renewal",
-      "due": "2026-12-18",
-      "ids": [
-        "sswYFkaY0p4pej57MePv"
+        "QUwZCqFSC8EMMekJ9z4m"
       ]
     },
     {
@@ -183,10 +171,13 @@
       ]
     },
     {
-      "title": "Borrower file: select a lost reason (name in GHL)",
-      "due": "2026-12-17",
+      "title": "3 welcome calls: new Agent Accelerator members (names in GHL)",
+      "due": "2026-12-16",
+      "n": 3,
       "ids": [
-        "TUYKVzDw7lB4jc793FDL"
+        "CBKpqKiPwah0GmEl7FJF",
+        "S9l1t5vSDrfokYcWZ7gb",
+        "bwcmnr7PAGDnrBXt2rFZ"
       ]
     },
     {
@@ -234,13 +225,6 @@
       ]
     },
     {
-      "title": "Record the buy-before-you-sell voice memo",
-      "due": "2026-12-14",
-      "ids": [
-        "tv6JqssJmBQ3PSiQTq1f"
-      ]
-    },
-    {
       "title": "Past clients not in GHL: salvage the ones you can (47)",
       "due": "2026-12-14",
       "ids": [
@@ -252,13 +236,6 @@
       "due": "2026-12-11",
       "ids": [
         "k0WXMsSqK5iJ4A1DB6uR"
-      ]
-    },
-    {
-      "title": "Send thank-you texts to your top 9 agents (GO! Value Bomb)",
-      "due": "2026-12-11",
-      "ids": [
-        "5baymCeGaOClhXs3Euo0"
       ]
     },
     {
@@ -334,42 +311,6 @@
   ],
   "appointments": [
     {
-      "date": "2026-12-17",
-      "sort": "09:40",
-      "time": "9:40 am - 10:10 am",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-17",
-      "sort": "10:00",
-      "time": "10:00 am - 12:00 pm",
-      "title": "Green Selling Time"
-    },
-    {
-      "date": "2026-12-17",
-      "sort": "12:00",
-      "time": "12:00 pm - 1:00 pm",
-      "title": "Appointment (details in Outlook)"
-    },
-    {
-      "date": "2026-12-17",
-      "sort": "12:15",
-      "time": "12:15 pm - 1:00 pm",
-      "title": "Personal"
-    },
-    {
-      "date": "2026-12-17",
-      "sort": "12:55",
-      "time": "12:55 pm - 2:30 pm",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-17",
-      "sort": "15:00",
-      "time": "3:00 pm - 3:30 pm",
-      "title": "Appointment with Tracy (Realtor)"
-    },
-    {
       "date": "2026-12-18",
       "sort": "09:00",
       "time": "9:00 am - 10:00 am",
@@ -397,6 +338,18 @@
       "date": "2026-12-18",
       "sort": "17:00",
       "time": "5:00 pm - 7:00 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-19",
+      "sort": "10:30",
+      "time": "10:30 am - 11:30 am",
+      "title": "Family, marked free"
+    },
+    {
+      "date": "2026-12-19",
+      "sort": "18:00",
+      "time": "6:00 pm - 7:00 pm",
       "title": "Family"
     }
   ],
@@ -426,59 +379,119 @@
   "bots": [
     {
       "bot": "Router",
-      "text": "Stuck 24h: Draft 4 starter skills for the Agent Accelerator (Claude)"
+      "text": "Stuck 24h: Make reels from Jason's and Zac's voiceovers (Codex)"
+    },
+    {
+      "bot": "Outreach",
+      "text": "9 Instagram DMs on today's list (Facebook was already full); its 3 questions are at the top of the page."
     },
     {
       "bot": "Deal Bot",
       "text": "6 pre-approved files past 14 days since a call; 0 unanswered messages. No change from yesterday."
     },
     {
-      "bot": "Outreach",
-      "text": "No new Realtor DMs went on today's list; its 3 questions are at the top of the page."
+      "bot": "Claude",
+      "text": "Three Agent Accelerator DM drafts are ready: your pick and an NMLS-line call are at the top of the page."
     },
     {
       "bot": "Chief of Staff",
-      "text": "4 overnight answers filed (Q-032 for Claude, Q-033 for Codex); 5 new questions at the top of the page."
-    },
-    {
-      "bot": "Brand",
-      "text": "First run: 139 Google reviews; a review reply and a review ask wait for your okay (top of the page)."
+      "text": "2 overnight answers filed and 9 earlier answers closed as done; 5 new questions at the top of the page."
     }
   ],
   "mine": [
     {
-      "id": "q042-group-post-okay",
-      "q": "Okay Scout's community invite post for the Agent Accelerator Facebook group, as drafted, to go up once?",
-      "why": "You said yes to the group post; Scout's draft waits on your okay of the exact words.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "It is the same free invite as the Dec 12 post, with no loan terms in it."
-      },
-      "owner": "Scout",
-      "file_to": "skills/social-posts.md"
-    },
-    {
-      "id": "birthday-dms-by-hand",
-      "q": "Go Getter couldn't send 2 of yesterday's birthday DMs (Mark, ShaQuille): will you send both by hand with the belated wording?",
-      "why": "One had no Messenger thread and one failed to send; only you can reach them now.",
+      "id": "outreach-fb-friend-requests-1218",
+      "q": "Have you sent the 10 Facebook friend requests waiting since 12/16, or should those 10 first touches be closed as Skipped so Facebook can refill?",
+      "why": "Facebook is full at 36 open rows, so no new Realtor Facebook DMs went on today's list.",
       "kind": "ab",
       "options": [
         {
-          "key": "me",
-          "label": "I'll send both"
+          "key": "sent",
+          "label": "I sent them"
         },
         {
           "key": "skip",
-          "label": "Skip them"
+          "label": "Close them as Skipped"
         }
       ],
       "rec": {
-        "key": "me",
-        "why": "A belated birthday note still lands and takes a minute."
+        "key": "skip",
+        "why": "Facebook stays stuck until those 10 move; they can come back later as a friend-request re-check."
       },
-      "owner": "Ryan",
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
+    },
+    {
+      "id": "outreach-roy-audit-date",
+      "q": "What date did you send Roy his AI Audit?",
+      "why": "His next Instagram DM is the audit check-in, and the Outreach Sheet has no send date to time it from.",
+      "kind": "text",
+      "rec": {
+        "key": "",
+        "why": "Type the date (for example 12/16). If you don't remember, say 'skip the check-in' and he gets the next DM in line."
+      },
+      "owner": "Claude",
       "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "outreach-empty-rows-1218",
+      "q": "Okay to delete the 16 empty rows (a 12/17 date and nothing else) in Simple Daily?",
+      "why": "They hold no Realtor or message and clutter the daily list.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "They carry nothing but a date, so deleting them loses nothing."
+      },
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
+    },
+    {
+      "id": "accelerator-value-dm",
+      "q": "Which Agent Accelerator value DM goes into the Realtor rotation?",
+      "why": "You said no to the AI search check line; three drafts passed review and nothing goes out until you pick.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "A",
+          "label": "A: Tip first"
+        },
+        {
+          "key": "B",
+          "label": "B: Ask what eats their week"
+        },
+        {
+          "key": "C",
+          "label": "C: Straight invite"
+        }
+      ],
+      "rec": {
+        "key": "A",
+        "why": "It gives the agent something useful before the ask, and C repeats Follow-up 2's invite."
+      },
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md"
+    },
+    {
+      "id": "dm-nmls-line",
+      "q": "Keep a plain NMLS line on every Realtor DM, or skip it on DMs with no loan content, as your panel and recap DMs did?",
+      "why": "The company manual wants the NMLS numbers in bold on every ad, DMs can't show bold, and Codex needs your written call either way.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "plain",
+          "label": "Plain NMLS line on every DM"
+        },
+        {
+          "key": "skip",
+          "label": "Skip it when no loan content"
+        }
+      ],
+      "rec": {
+        "key": "plain",
+        "why": "It is the safest reading of the manual and costs one short line."
+      },
+      "owner": "Claude",
+      "file_to": "skills/compliance-review.md"
     }
   ]
 }

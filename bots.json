@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:08:28Z",
+  "updated": "2026-12-18T11:18:59Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,11 +60,11 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-17T11:16:29Z",
+      "last_proof": "2026-12-18T11:18:59Z",
       "status": "working",
-      "task": "Thursday's brief ran at 6 AM: 4 overnight answers filed, 5 new questions on the Daily View.",
+      "task": "Friday's brief ran at 6 AM: 2 overnight answers filed, 9 earlier answers closed, 5 new questions on the Daily View.",
       "needs_you": "",
-      "next": "Pickups at 10 AM, 1 PM and 4 PM; Friday 6:00 AM brief.",
+      "next": "Pickups at 10 AM, 1 PM and 4 PM; Saturday 6:00 AM brief.",
       "skills": [
         "chief-of-staff",
         "Daily View refresh"
@@ -98,10 +98,10 @@
       },
       "last_proof": "2026-12-16T11:21:43Z",
       "status": "waiting",
-      "task": "Nothing new Thursday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
+      "task": "Nothing new Friday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
       "needs_you": "",
       "waiting_on": "Zac files each renewal once that person's CE is done.",
-      "next": "Tomorrow's ops check.",
+      "next": "Saturday's ops check.",
       "skills": [
         "nack",
         "admin-worker",
@@ -129,7 +129,7 @@
       },
       "last_proof": "2026-12-14T20:49:25Z",
       "status": "waiting",
-      "task": "Monday's review posted to The Core Four: call the pre-approved files. Replies due Fri Dec 18.",
+      "task": "Monday's review posted to The Core Four: call the pre-approved files. Replies are due today.",
       "needs_you": "",
       "next": "Next Monday, 5:35 AM.",
       "skills": [
@@ -139,7 +139,7 @@
         "GHL",
         "Teams"
       ],
-      "waiting_on": "The team's replies, due Fri Dec 18."
+      "waiting_on": "The team's replies, due today (Fri Dec 18)."
     },
     {
       "id": "strategist",
@@ -178,11 +178,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-17T11:11:00Z",
+      "last_proof": "2026-12-18T11:14:44Z",
       "status": "working",
-      "task": "Thursday's run: 6 pre-approved files past 14 days since a call; 0 unanswered messages.",
+      "task": "Friday's run: 6 pre-approved files past 14 days since a call; 0 unanswered messages.",
       "needs_you": "",
-      "next": "Friday's run with the 6 AM brief.",
+      "next": "Saturday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -216,11 +216,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-16T03:29:58Z",
+      "last_proof": "2026-12-16T10:43:51Z",
       "status": "working",
-      "task": "Open queue jobs: tipped-income article (Q-014), finish the HELOC article (Q-032), three article takes (Q-016 to Q-018), board cleanups (Q-023 to Q-026).",
+      "task": "Open queue jobs: 7-day article recheck (Q-015), outreach run check (Q-034), Accelerator starter skills (Q-043), next Shorts batch (Q-046).",
       "needs_you": "",
-      "next": "Close the Dec 18 jobs with proof; Q-003 starter skills is stuck 24h.",
+      "next": "Close Q-034 from today's outreach report; your DM pick and NMLS call are on the Daily View.",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -244,11 +244,11 @@
       "runs_on": "ChatGPT",
       "schedule": "Overnight and on request",
       "sched": null,
-      "last_proof": "2026-12-17T01:44:44Z",
-      "status": "working",
-      "task": "Wednesday: AI audits sent, buyer artwork proofs and a buyer social compliance check.",
-      "needs_you": "",
-      "next": "Queue job Q-002 (task file in raw) once Zac sends his SOPs (due Dec 19).",
+      "last_proof": "2026-12-17T19:55:56Z",
+      "status": "needs_you",
+      "task": "Group invite post for the Agent Accelerator (Q-042) is okayed and drafted; Q-002 playbook waits on Zac's SOPs (due Dec 19).",
+      "needs_you": "Sign in to Facebook in Scout's browser so it can post the okayed group invite (Q-042).",
+      "next": "Post the group invite once signed in; start Q-002 when the SOPs land.",
       "skills": [
         "social-posts"
       ],
@@ -280,9 +280,9 @@
       },
       "last_proof": "2026-12-17T16:42:30Z",
       "status": "working",
-      "task": "Sent Wednesday's DMs and filed its report.",
+      "task": "Thursday's DMs sent and reported. Today's list has 9 Instagram DMs.",
       "needs_you": "",
-      "next": "Thursday 9:00 AM, plus Gina's recap DM (Q-007).",
+      "next": "Friday 9:00 AM, plus the commenter list update (Q-045).",
       "skills": [
         "Realtor outreach"
       ],
@@ -303,7 +303,7 @@
       "sched": null,
       "last_proof": "2026-12-14T17:58:17Z",
       "status": "working",
-      "task": "Two reel jobs queued: Jason's and Zac's voiceovers (Q-030) and Natalie's Spanish voiceovers (Q-033).",
+      "task": "Two reel jobs queued: Jason's and Zac's voiceovers (Q-030, stuck 24h) and Natalie's Spanish voiceovers (Q-033).",
       "needs_you": "",
       "next": "Both are past due; start with Q-030.",
       "skills": [
@@ -364,25 +364,11 @@
   "unassigned": [],
   "queue": [
     {
-      "id": "Q-001",
-      "job": "3 article drafts: confirm live and close",
-      "owner": "Claude",
-      "due": "2026-12-15",
-      "status": "Done"
-    },
-    {
       "id": "Q-002",
       "job": "Turn Zac's checklists into one team playbook",
       "owner": "Scout",
       "due": "2026-12-23",
       "status": "Claimed"
-    },
-    {
-      "id": "Q-003",
-      "job": "Draft 4 starter skills for the Agent Accelerator",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
     },
     {
       "id": "Q-004",
@@ -399,39 +385,11 @@
       "status": "Parked"
     },
     {
-      "id": "Q-006",
-      "job": "Realtor loan-update fixes",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
-      "id": "Q-007",
-      "job": "Send Gina the approved panel recap DM",
-      "owner": "Go Getter",
-      "due": "2026-12-17",
-      "status": "Done"
-    },
-    {
-      "id": "Q-008",
-      "job": "Publish the St. Pete affordability post",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
-    },
-    {
       "id": "Q-009",
       "job": "VA renovation draft: waiting on Zac's take, then rewrite",
       "owner": "Claude",
       "due": "2026-12-18",
       "status": "Parked"
-    },
-    {
-      "id": "Q-010",
-      "job": "Live-work article: published and checked live",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
     },
     {
       "id": "Q-011",
@@ -441,25 +399,11 @@
       "status": "Done"
     },
     {
-      "id": "Q-012",
-      "job": "Get future article topics from the Autocomplete project",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
-    },
-    {
-      "id": "Q-013",
-      "job": "Home equity vs HELOC article: line cut",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
       "id": "Q-014",
-      "job": "Tipped-income article: add the okayed take, screen, then ask you",
+      "job": "Tipped-income article: published and checked live",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-015",
@@ -490,32 +434,11 @@
       "status": "Done"
     },
     {
-      "id": "Q-019",
-      "job": "Reverse mortgage rewrite: live",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
       "id": "Q-020",
       "job": "Bring two Realtors back for a friend-request re-check after 2 weeks",
       "owner": "Claude",
       "due": "2026-12-30",
       "status": "New"
-    },
-    {
-      "id": "Q-021",
-      "job": "Lead Not Contacted: call list of recent files worth another try",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
-    },
-    {
-      "id": "Q-022",
-      "job": "Fix how the board reads Go Getter's runs",
-      "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Done"
     },
     {
       "id": "Q-023",
@@ -546,27 +469,6 @@
       "status": "Done"
     },
     {
-      "id": "Q-027",
-      "job": "Build the remaining two bots",
-      "owner": "Claude",
-      "due": "2026-12-16",
-      "status": "Done"
-    },
-    {
-      "id": "Q-028",
-      "job": "Build the Creative Strategist bot",
-      "owner": "Claude",
-      "due": "2026-12-16",
-      "status": "Done"
-    },
-    {
-      "id": "Q-029",
-      "job": "Build the Brand Bot",
-      "owner": "Claude",
-      "due": "2026-12-16",
-      "status": "Done"
-    },
-    {
       "id": "Q-030",
       "job": "Make reels from Jason's and Zac's voiceovers",
       "owner": "Codex",
@@ -574,18 +476,11 @@
       "status": "New"
     },
     {
-      "id": "Q-031",
-      "job": "Profitability review",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
       "id": "Q-032",
-      "job": "Finish the home equity vs HELOC article and screen it",
+      "job": "Home equity vs HELOC article: published and checked live",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-033",
@@ -603,17 +498,17 @@
     },
     {
       "id": "Q-035",
-      "job": "Set the 25 Accelerator check-ins to To send",
+      "job": "Set the Accelerator check-ins to To send",
       "owner": "Claude",
       "due": "2026-12-17",
       "status": "Done"
     },
     {
       "id": "Q-036",
-      "job": "Send 2 birthday DMs Go Getter couldn't send",
+      "job": "Birthday DMs from 12/17",
       "owner": "Go Getter",
       "due": "2026-12-17",
-      "status": "Needs Ryan"
+      "status": "Done"
     },
     {
       "id": "Q-037",
@@ -634,47 +529,54 @@
       "job": "Post the okayed thank-you reply on Google",
       "owner": "Ryan",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-040",
-      "job": "Get the 4 Lead Not Contacted retry files to Zac for calls",
+      "job": "Get the Lead Not Contacted retry files to Zac for calls",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-041",
       "job": "Draft a new Agent Accelerator value DM for your okay",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-042",
-      "job": "Okay the Agent Accelerator group invite post",
+      "job": "Post the okayed Agent Accelerator group invite",
       "owner": "Scout",
       "due": "2026-12-21",
       "status": "Needs Ryan"
     },
     {
       "id": "Q-043",
-      "job": "Review the 4 picked Agent Accelerator starter skills",
+      "job": "Get the 4 picked Agent Accelerator starter skills ready",
       "owner": "Claude",
       "due": "2026-12-23",
-      "status": "New"
+      "status": "Doing"
     },
     {
       "id": "Q-044",
       "job": "Propose tracked links so leads show which post brought them",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-045",
       "job": "Update the community post commenter list for hand sends",
       "owner": "Go Getter",
+      "due": "2026-12-21",
+      "status": "New"
+    },
+    {
+      "id": "Q-046",
+      "job": "Schedule the next batch of Shorts",
+      "owner": "Claude",
       "due": "2026-12-21",
       "status": "New"
     }
