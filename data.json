@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:18:59Z",
+  "updated": "2026-12-18T15:08:10Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -400,98 +400,38 @@
   ],
   "mine": [
     {
-      "id": "outreach-fb-friend-requests-1218",
-      "q": "Have you sent the 10 Facebook friend requests waiting since 12/16, or should those 10 first touches be closed as Skipped so Facebook can refill?",
-      "why": "Facebook is full at 36 open rows, so no new Realtor Facebook DMs went on today's list.",
+      "id": "q042-facebook-signin",
+      "q": "Scout can't post the okayed Agent Accelerator group invite until Facebook is signed in on its browser: will you sign it in, or post the invite yourself?",
+      "why": "The post is approved (Q-042), but Scout can't confirm the group, check for a duplicate or post without a Facebook sign-in.",
       "kind": "ab",
       "options": [
         {
-          "key": "sent",
-          "label": "I sent them"
+          "key": "signin",
+          "label": "I'll sign Scout in"
         },
         {
-          "key": "skip",
-          "label": "Close them as Skipped"
+          "key": "self",
+          "label": "I'll post it myself"
         }
       ],
       "rec": {
-        "key": "skip",
-        "why": "Facebook stays stuck until those 10 move; they can come back later as a friend-request re-check."
+        "key": "signin",
+        "why": "Scout then checks for a duplicate and the join link before it posts, and can handle later group posts too."
       },
-      "owner": "Claude",
-      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
+      "owner": "Scout",
+      "file_to": "skills/social-posts.md"
     },
     {
-      "id": "outreach-roy-audit-date",
-      "q": "What date did you send Roy his AI Audit?",
-      "why": "His next Instagram DM is the audit check-in, and the Outreach Sheet has no send date to time it from.",
-      "kind": "text",
-      "rec": {
-        "key": "",
-        "why": "Type the date (for example 12/16). If you don't remember, say 'skip the check-in' and he gets the next DM in line."
-      },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
-      "id": "outreach-empty-rows-1218",
-      "q": "Okay to delete the 16 empty rows (a 12/17 date and nothing else) in Simple Daily?",
-      "why": "They hold no Realtor or message and clutter the daily list.",
+      "id": "strategist-tracked-links-okay",
+      "q": "Okay Claude's tracked-link plan so new leads show which post or article brought them: the link format, adding the rule to Scout's posts and the newsletter, and one test lead in GHL?",
+      "why": "You asked for tracking instead of a form question; the plan is written up and nothing changes in GHL until you okay it.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "They carry nothing but a date, so deleting them loses nothing."
+        "why": "It only tags links we share elsewhere, and one test lead proves the lead source fills before anything else relies on it."
       },
       "owner": "Claude",
-      "file_to": "skills/daily-outreach.md (Outreach Sheet)"
-    },
-    {
-      "id": "accelerator-value-dm",
-      "q": "Which Agent Accelerator value DM goes into the Realtor rotation?",
-      "why": "You said no to the AI search check line; three drafts passed review and nothing goes out until you pick.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "A",
-          "label": "A: Tip first"
-        },
-        {
-          "key": "B",
-          "label": "B: Ask what eats their week"
-        },
-        {
-          "key": "C",
-          "label": "C: Straight invite"
-        }
-      ],
-      "rec": {
-        "key": "A",
-        "why": "It gives the agent something useful before the ask, and C repeats Follow-up 2's invite."
-      },
-      "owner": "Claude",
-      "file_to": "skills/daily-outreach.md"
-    },
-    {
-      "id": "dm-nmls-line",
-      "q": "Keep a plain NMLS line on every Realtor DM, or skip it on DMs with no loan content, as your panel and recap DMs did?",
-      "why": "The company manual wants the NMLS numbers in bold on every ad, DMs can't show bold, and Codex needs your written call either way.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "plain",
-          "label": "Plain NMLS line on every DM"
-        },
-        {
-          "key": "skip",
-          "label": "Skip it when no loan content"
-        }
-      ],
-      "rec": {
-        "key": "plain",
-        "why": "It is the safest reading of the manual and costs one short line."
-      },
-      "owner": "Claude",
-      "file_to": "skills/compliance-review.md"
+      "file_to": "skills/bots/creative-strategist.md"
     }
   ]
 }
