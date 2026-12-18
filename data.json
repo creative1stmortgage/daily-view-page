@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:10:46Z",
+  "updated": "2026-12-18T22:01:31Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -400,94 +400,60 @@
   ],
   "mine": [
     {
-      "id": "fb-dm-limit-1218",
-      "q": "Facebook stopped Go Getter's DMs at 10 AM today on a Meta limit, leaving 11 unsent: should tomorrow's run send fewer Facebook DMs?",
-      "why": "The 11 rows roll to tomorrow, so the same full batch could hit the limit again.",
+      "id": "q058-test-lead",
+      "q": "The tracked-link rule is in Scout's posts and the newsletter; how should the one test lead through a tagged link get made?",
+      "why": "Submitting the live Lead Form can set off team alerts, so the unattended run held it for you.",
       "kind": "ab",
       "options": [
         {
-          "key": "fewer",
-          "label": "Send fewer tomorrow"
+          "key": "chat",
+          "label": "Claude runs it in a chat"
         },
-        {
-          "key": "same",
-          "label": "Keep the same count"
-        }
-      ],
-      "rec": {
-        "key": "fewer",
-        "why": "Hitting the limit two days in a row risks a longer Facebook block on your account."
-      },
-      "owner": "Claude",
-      "file_to": "skills/daily-outreach.md"
-    },
-    {
-      "id": "dm-hand-sends-1218",
-      "q": "Go Getter couldn't reach Kim or Mark on Messenger, and Bob and Anna were cut off by the limit: will you send those 4 by hand from today's report?",
-      "why": "Their messages are written and waiting in today's Go Getter report.",
-      "kind": "ab",
-      "options": [
         {
           "key": "self",
-          "label": "I'll send all 4"
-        },
-        {
-          "key": "retry",
-          "label": "Retry Bob and Anna tomorrow"
+          "label": "I'll submit it myself"
         }
       ],
       "rec": {
-        "key": "self",
-        "why": "Kim and Mark can't be reached by Go Getter at all, so only a hand send gets them."
+        "key": "chat",
+        "why": "In a live chat Claude can watch what GHL records and mark the contact plainly as a test."
       },
-      "owner": "Ryan",
-      "file_to": "Outreach Sheet (Simple Daily)"
+      "owner": "Claude",
+      "file_to": "skills/bots/creative-strategist.md"
     },
     {
-      "id": "mike-checkin-row",
-      "q": "Mike's check-in was held again because you handle Mike yourself: close his row on the outreach list?",
-      "why": "It keeps coming back as a held DM every run.",
+      "id": "homepage-quick-fixes",
+      "q": "Okay the three homepage quick fixes from the 12/10 audit: logo and badge alt text, a meta description naming the six states, and an NMLS Consumer Access link in the footer?",
+      "why": "They have waited since 12/10, and the audit's other 4 suggestions stay off because they break our rules.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "You already talk to him directly, so the automated row only adds noise."
+        "why": "Small, rule-safe edits that help AI readers find and trust the site."
       },
       "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
+      "file_to": "handoffs/2026-11-07-website-health-fixes.md"
     },
     {
-      "id": "blog-welcome-signatures",
-      "q": "Have you added Equal Housing Opportunity to your email signature and checked Jason's, so Claude can publish the blog welcome emails?",
-      "why": "The 4 welcome emails are built and tested; those two checks are all that hold them.",
+      "id": "dec2-webinar-make",
+      "q": "The Dec 2 webinar recording never reached the YouTube playlist Make watches: will you add it, or drop this month's run?",
+      "why": "The GHL task has been overdue since 12/4 and the weekly-video path has nothing to work from.",
       "kind": "ab",
       "options": [
         {
-          "key": "done",
-          "label": "Both done"
+          "key": "add",
+          "label": "I'll add the recording"
         },
         {
-          "key": "notyet",
-          "label": "Not yet"
+          "key": "drop",
+          "label": "Drop this month's run"
         }
       ],
       "rec": {
-        "key": "done",
-        "why": "Once both are done, Claude publishes and puts the signup form on the blog and homepage."
+        "key": "add",
+        "why": "One upload gives the team a month of Realtor clips from a webinar already held."
       },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-12-10-blog-email-signup.md"
-    },
-    {
-      "id": "sentinel-partial-week",
-      "q": "Fix the Sentinel page's build so a partial week of AI answers adds to that week instead of replacing it?",
-      "why": "Today's refresh was skipped because rebuilding would have cut a week from 36 answers per engine to 6.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "It is a small fix and keeps the AI visibility history whole."
-      },
-      "owner": "Claude",
-      "file_to": "projects.md"
+      "owner": "Ryan",
+      "file_to": "handoffs/2026-11-01-webinar-make-workflows.md"
     }
   ]
 }
