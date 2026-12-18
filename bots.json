@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:09:41Z",
+  "updated": "2026-12-18T21:07:11Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -597,6 +597,34 @@
     {
       "id": "Q-058",
       "job": "Tracked links: add the rule to posts and newsletter, test one lead",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-060",
+      "job": "Send fewer Facebook DMs on the next run, under Meta's limit",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "New"
+    },
+    {
+      "id": "Q-061",
+      "job": "Take 4 DMs off Go Getter's list; Ryan sends them by hand",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "New"
+    },
+    {
+      "id": "Q-062",
+      "job": "Close one check-in row Ryan handles himself",
+      "owner": "Claude",
+      "due": "2026-12-19",
+      "status": "New"
+    },
+    {
+      "id": "Q-063",
+      "job": "Fix the Sentinel build for partial weeks; find why only 6 terms refresh",
       "owner": "Claude",
       "due": "2026-12-22",
       "status": "New"
