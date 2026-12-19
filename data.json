@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:01:31Z",
+  "updated": "2026-12-19T02:42:44Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -400,60 +400,38 @@
   ],
   "mine": [
     {
-      "id": "q058-test-lead",
-      "q": "The tracked-link rule is in Scout's posts and the newsletter; how should the one test lead through a tagged link get made?",
-      "why": "Submitting the live Lead Form can set off team alerts, so the unattended run held it for you.",
+      "id": "sentinel-weekly-30",
+      "q": "Re-save the 24 older Sentinel questions in Keyword.com so all 30 run weekly, or keep them on their monthly clock?",
+      "why": "Only 6 of 30 refresh weekly; making all 30 weekly costs about 22.5 credits a week, 90 to 112 a month on a 100-credit plan.",
       "kind": "ab",
       "options": [
         {
-          "key": "chat",
-          "label": "Claude runs it in a chat"
+          "key": "keep",
+          "label": "Keep them monthly"
         },
         {
-          "key": "self",
-          "label": "I'll submit it myself"
+          "key": "weekly",
+          "label": "Make all 30 weekly"
         }
       ],
       "rec": {
-        "key": "chat",
-        "why": "In a live chat Claude can watch what GHL records and mark the contact plainly as a test."
+        "key": "keep",
+        "why": "Weekly for all 30 would run past the 100-credit plan most months; the 6 weekly ones already show the trend."
       },
       "owner": "Claude",
-      "file_to": "skills/bots/creative-strategist.md"
+      "file_to": "projects.md"
     },
     {
-      "id": "homepage-quick-fixes",
-      "q": "Okay the three homepage quick fixes from the 12/10 audit: logo and badge alt text, a meta description naming the six states, and an NMLS Consumer Access link in the footer?",
-      "why": "They have waited since 12/10, and the audit's other 4 suggestions stay off because they break our rules.",
+      "id": "homepage-audit-prompts",
+      "q": "Add the homepage audit's 4 prompts (broker vs bank, self-employed, which states, broker process) to Keyword.com tracking?",
+      "why": "The 12/10 audit suggested them, and they only go in if you want to spend Keyword.com credits.",
       "kind": "yesno",
       "rec": {
-        "key": "yes",
-        "why": "Small, rule-safe edits that help AI readers find and trust the site."
+        "key": "no",
+        "why": "Credits are already near the plan limit; add them later if Sentinel goes weekly or the plan grows."
       },
       "owner": "Claude",
       "file_to": "handoffs/2026-11-07-website-health-fixes.md"
-    },
-    {
-      "id": "dec2-webinar-make",
-      "q": "The Dec 2 webinar recording never reached the YouTube playlist Make watches: will you add it, or drop this month's run?",
-      "why": "The GHL task has been overdue since 12/4 and the weekly-video path has nothing to work from.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "add",
-          "label": "I'll add the recording"
-        },
-        {
-          "key": "drop",
-          "label": "Drop this month's run"
-        }
-      ],
-      "rec": {
-        "key": "add",
-        "why": "One upload gives the team a month of Realtor clips from a webinar already held."
-      },
-      "owner": "Ryan",
-      "file_to": "handoffs/2026-11-01-webinar-make-workflows.md"
     }
   ]
 }
