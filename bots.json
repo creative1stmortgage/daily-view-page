@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:06:47Z",
+  "updated": "2026-12-19T21:07:31Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -278,7 +278,7 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-19T16:35:15Z",
+      "last_proof": "2026-12-19T18:19:05Z",
       "status": "working",
       "task": "Today's list has 9 Instagram follow-up DMs; Facebook is full with hand-added rows.",
       "needs_you": "",
@@ -386,10 +386,10 @@
     },
     {
       "id": "Q-009",
-      "job": "VA renovation draft: read Zac's reply, then rewrite",
+      "job": "VA renovation article: final screening, then your 'Publish it'",
       "owner": "Claude",
-      "due": "2026-12-18",
-      "status": "Needs Ryan"
+      "due": "2026-12-22",
+      "status": "New"
     },
     {
       "id": "Q-015",
@@ -768,6 +768,34 @@
       "owner": "Codex",
       "due": "",
       "status": "Done"
+    },
+    {
+      "id": "Q-096",
+      "job": "Buyer group 30-day test: file it and screen the package",
+      "owner": "Claude",
+      "due": "2026-12-20",
+      "status": "New"
+    },
+    {
+      "id": "Q-097",
+      "job": "Close 8 Facebook check-ins already sent by hand",
+      "owner": "Claude",
+      "due": "2026-12-21",
+      "status": "New"
+    },
+    {
+      "id": "Q-098",
+      "job": "Close Jonathan's Instagram row",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "New"
+    },
+    {
+      "id": "Q-099",
+      "job": "Make all 30 Sentinel questions run weekly",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "New"
     }
   ]
 }
