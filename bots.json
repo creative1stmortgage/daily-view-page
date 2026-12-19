@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:07:11Z",
+  "updated": "2026-12-19T02:43:40Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -278,7 +278,7 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-18T15:16:31Z",
+      "last_proof": "2026-12-19T00:56:00Z",
       "status": "working",
       "task": "Thursday's DMs sent and reported. Today's list has 9 Instagram DMs.",
       "needs_you": "",
@@ -372,10 +372,10 @@
     },
     {
       "id": "Q-004",
-      "job": "Past clients not in GHL: go through the list 5 at a time in a chat",
+      "job": "Past clients not in GHL: done in a chat",
       "owner": "Ryan",
       "due": "2026-12-14",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-005",
@@ -386,10 +386,10 @@
     },
     {
       "id": "Q-009",
-      "job": "VA renovation draft: waiting on Zac's take, then rewrite",
+      "job": "VA renovation draft: read Zac's reply, then rewrite",
       "owner": "Claude",
       "due": "2026-12-18",
-      "status": "Parked"
+      "status": "New"
     },
     {
       "id": "Q-011",
@@ -599,32 +599,60 @@
       "job": "Tracked links: add the rule to posts and newsletter, test one lead",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "Needs Ryan"
+      "status": "New"
     },
     {
       "id": "Q-060",
       "job": "Send fewer Facebook DMs on the next run, under Meta's limit",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-061",
       "job": "Take 4 DMs off Go Getter's list; Ryan sends them by hand",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-062",
       "job": "Close one check-in row Ryan handles himself",
       "owner": "Claude",
       "due": "2026-12-19",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-063",
       "job": "Fix the Sentinel build for partial weeks; find why only 6 terms refresh",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "Done"
+    },
+    {
+      "id": "Q-065",
+      "job": "Never DM one non-Realtor commenter again",
+      "owner": "Go Getter",
+      "due": "2026-12-19",
+      "status": "New"
+    },
+    {
+      "id": "Q-074",
+      "job": "Homepage quick fixes: alt text, meta description, NMLS link",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "New"
+    },
+    {
+      "id": "Q-075",
+      "job": "Advisory Board session: think bigger with our AI tools",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "New"
+    },
+    {
+      "id": "Q-076",
+      "job": "Find why the reel jobs aren't running and fix it",
       "owner": "Claude",
       "due": "2026-12-22",
       "status": "New"
