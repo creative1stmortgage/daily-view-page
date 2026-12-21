@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:20:19Z",
+  "updated": "2026-12-21T15:08:48Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -98,9 +98,9 @@
         "grace_min": 120
       },
       "last_proof": "2026-12-21T11:14:33Z",
-      "status": "waiting",
+      "status": "working",
       "task": "Monday's ops check: 2027 license renewals due Dec 31; lender renewals run through the lender audit.",
-      "needs_you": "Answer question 4 on the Daily View.",
+      "needs_you": "",
       "waiting_on": "Zac files each renewal once that person's CE is done.",
       "next": "Tuesday's ops check.",
       "skills": [
@@ -218,9 +218,9 @@
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
       "last_proof": "2026-12-21T09:49:08Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "Open queue jobs: homepage fixes (Q-074), next Shorts batch (Q-046), close Amanda's row (Q-101), 7-day recheck build (Q-015).",
-      "needs_you": "Answer questions 2 and 3 on the Daily View.",
+      "needs_you": "",
       "next": "Publish the VA renovation article on your yes.",
       "skills": [
         "Authority Engine",
@@ -572,6 +572,13 @@
       "id": "Q-101",
       "job": "Close Amanda's Instagram row on the outreach list",
       "owner": "Claude",
+      "due": "2026-12-23",
+      "status": "New"
+    },
+    {
+      "id": "Q-103",
+      "job": "Ask Zac on Teams which lenders do non-warrantable FL condos",
+      "owner": "Nack",
       "due": "2026-12-23",
       "status": "New"
     }

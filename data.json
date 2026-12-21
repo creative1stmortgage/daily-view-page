@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:20:03Z",
+  "updated": "2026-12-21T15:08:20Z",
   "leads": {
     "month": "2026-12",
     "count": 4,
@@ -472,98 +472,104 @@
   ],
   "mine": [
     {
-      "id": "stale-email-subject-1221",
-      "q": "Email 1 to the 12 listing agents goes out at 9 AM: change its subject to \"Question about your condo listing at {address}\" in GHL first, or send it as written?",
-      "why": "The subject change is the one open item on the first batch, and only you can edit it in the GHL screen.",
+      "id": "reels-company-ig-account",
+      "q": "Which Instagram account should the company versions of the 11 team reels post to?",
+      "why": "The comment-keyword DM workflows (Q-102, due 12/22) can only be built on the account the reels post to.",
       "kind": "ab",
       "options": [
         {
-          "key": "change",
-          "label": "I'll change it first"
+          "key": "kbmg",
+          "label": "KickButtMortgageGuy"
         },
         {
-          "key": "asis",
-          "label": "Send it as written"
+          "key": "other",
+          "label": "Another account (type it)"
         }
       ],
       "rec": {
-        "key": "change",
-        "why": "It's the wording the plan settled on and a two-minute edit before 9 AM."
-      },
-      "owner": "Ryan",
-      "file_to": "handoffs/2026-12-18-stale-listing-email-engine.md"
-    },
-    {
-      "id": "q076-reel-render",
-      "q": "How should the 11 team voiceover reels get made: you start them in Codex, Codex runs them unattended, or Claude makes them with its own reel skill?",
-      "why": "Codex stopped at the first reel because an unattended run can't approve its render tools.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "a",
-          "label": "I'll start them in Codex"
-        },
-        {
-          "key": "b",
-          "label": "Codex runs them unattended"
-        },
-        {
-          "key": "c",
-          "label": "Claude makes them"
-        }
-      ],
-      "rec": {
-        "key": "c",
-        "why": "Same render engine, no time from you; only the Astra styling is lost."
+        "key": "kbmg",
+        "why": "It's the only account with keyword DM workflows in GHL today."
       },
       "owner": "Claude",
-      "file_to": "Bot Job Queue Q-076"
+      "file_to": "Bot Job Queue Q-102"
     },
     {
-      "id": "q009-va-reno-publish",
-      "q": "Publish the VA renovation loans article now that both final screenings passed with your okayed take?",
-      "why": "It's finished and screened; only your 'Publish it' is left.",
+      "id": "reels-cta-keyword",
+      "q": "Keep BUYER as the comment keyword on all 11 team reels, or have each speaker re-record the last line with its own keyword?",
+      "why": "Every speaker says \"Comment buyer\" out loud, so a different keyword on the end card would contradict the audio.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "buyer",
+          "label": "Keep BUYER"
+        },
+        {
+          "key": "rerecord",
+          "label": "Re-record with new keywords"
+        }
+      ],
+      "rec": {
+        "key": "buyer",
+        "why": "No re-recording, and one BUYER workflow covers every reel."
+      },
+      "owner": "Claude",
+      "file_to": "Bot Job Queue Q-030"
+    },
+    {
+      "id": "reels-jason-states",
+      "q": "Jason is licensed in Alabama only: where can his 4 reels run?",
+      "why": "The compliance screening flagged it, and his reels can't post until it's settled.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "own",
+          "label": "His own page only"
+        },
+        {
+          "key": "hold",
+          "label": "Hold them for now"
+        }
+      ],
+      "rec": {
+        "key": "hold",
+        "why": "Hold until the compliance review says where an Alabama-only license can advertise."
+      },
+      "owner": "Claude",
+      "file_to": "ads/2026/2026-12-21-reel-none-multi-team-reels-jason-zac-v1/review.md"
+    },
+    {
+      "id": "homepage-audit-prompts",
+      "q": "Add the homepage audit's 4 search prompts to Keyword.com tracking?",
+      "why": "It costs Keyword.com credits, which are already running close to the limit.",
       "kind": "yesno",
       "rec": {
-        "key": "yes",
-        "why": "Both screenings came back ready, and the take is the softened wording you okayed 12/19."
+        "key": "no",
+        "why": "All 30 Sentinel questions now run weekly, and credits may run out by early January."
       },
       "owner": "Claude",
-      "file_to": "Bot Job Queue Q-009"
+      "file_to": "bots/outbox/2026-12-21-website-health.md"
     },
     {
-      "id": "q075-lender-check",
-      "q": "The condo lender check (which of our lenders do non-warrantable Florida condos today) gates the condo emails and calls: should Nack ask our lender reps, or will you ask Zac on a call?",
-      "why": "The board's one next move; the stale-listing emails can only promise what a lender will actually do.",
+      "id": "jason-subaccount-access",
+      "q": "Give Scout view access to Jason's GHL sub-account so the workflow mapping can finish, or leave it paused?",
+      "why": "The mapping has waited on that access since 12/2.",
       "kind": "ab",
       "options": [
         {
-          "key": "nack",
-          "label": "Nack asks the reps"
+          "key": "give",
+          "label": "I'll give Scout access"
         },
         {
-          "key": "zac",
-          "label": "I'll ask Zac"
+          "key": "pause",
+          "label": "Leave it paused"
         }
       ],
       "rec": {
-        "key": "nack",
-        "why": "Keeps it off your phone block, and the answers get filed to lenders.md."
+        "key": "pause",
+        "why": "Jason's side is paused anyway, and it keeps your holiday-week phone block clear."
       },
-      "owner": "Nack",
-      "file_to": "lenders.md"
-    },
-    {
-      "id": "january-webinar-date",
-      "q": "What's the date and time of the January Getting Found in AI Search webinar?",
-      "why": "Value DMs and the webinar card can't promote it until a date is written down.",
-      "kind": "text",
-      "rec": {
-        "key": "",
-        "why": "Give the date and time; Claude adds it to projects.md and the outreach rotation."
-      },
-      "owner": "Claude",
-      "file_to": "projects.md"
+      "owner": "Scout",
+      "file_to": "handoffs/2026-12-02-maxam-workflows-match.md"
     }
   ]
 }
