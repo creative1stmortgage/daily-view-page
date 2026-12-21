@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:07:31Z",
+  "updated": "2026-12-21T11:20:19Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,11 +60,11 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-19T11:18:37Z",
+      "last_proof": "2026-12-21T11:20:03Z",
       "status": "working",
-      "task": "Saturday's brief ran at 6 AM: your Q-042 answer filed, 3 earlier answers closed, 5 questions on the Daily View.",
+      "task": "Monday's brief ran at 6 AM: 4 answers closed, Amanda's row queued for Claude (Q-101), 5 questions on the Daily View.",
       "needs_you": "",
-      "next": "Pickups at 10 AM, 1 PM and 4 PM; Monday 6:00 AM brief.",
+      "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
         "chief-of-staff",
         "Daily View refresh"
@@ -74,7 +74,8 @@
         "Outlook",
         "Google Drive",
         "GitHub"
-      ]
+      ],
+      "waiting_on": null
     },
     {
       "id": "nack",
@@ -96,12 +97,12 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-16T11:21:43Z",
+      "last_proof": "2026-12-21T11:14:33Z",
       "status": "waiting",
-      "task": "Nothing new Saturday. Still tracking 2027 license renewals (due Dec 31) and one lender recertification.",
-      "needs_you": "",
+      "task": "Monday's ops check: 2027 license renewals due Dec 31; lender renewals run through the lender audit.",
+      "needs_you": "Answer question 4 on the Daily View.",
       "waiting_on": "Zac files each renewal once that person's CE is done.",
-      "next": "Monday's ops check.",
+      "next": "Tuesday's ops check.",
       "skills": [
         "nack",
         "admin-worker",
@@ -129,9 +130,9 @@
       },
       "last_proof": "2026-12-14T20:49:25Z",
       "status": "waiting",
-      "task": "Monday's review posted to The Core Four: call the pre-approved files. Replies are due today.",
+      "task": "Monday's review isn't in yet as of the 6 AM run.",
       "needs_you": "",
-      "next": "Next Monday, 5:35 AM.",
+      "next": "Today, then next Monday.",
       "skills": [
         "constraint-bot"
       ],
@@ -139,7 +140,7 @@
         "GHL",
         "Teams"
       ],
-      "waiting_on": "The team's replies to Monday's post (were due Fri Dec 18)."
+      "waiting_on": "This morning's run (due 5:35 AM)."
     },
     {
       "id": "strategist",
@@ -178,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-19T11:14:49Z",
+      "last_proof": "2026-12-21T11:15:57Z",
       "status": "working",
-      "task": "Saturday's run: 6 pre-approved files past 14 days since a call; 0 unanswered messages.",
+      "task": "Monday's run: 6 pre-approved files past 14 days since a call; 1 new lead waiting on a first call.",
       "needs_you": "",
-      "next": "Monday's run with the 6 AM brief.",
+      "next": "Tuesday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -216,11 +217,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-17T23:38:31Z",
-      "status": "working",
-      "task": "Open queue jobs: homepage quick fixes (Q-074), Advisory Board session (Q-075), why the reel jobs stalled (Q-076), next Shorts batch (Q-046).",
-      "needs_you": "",
-      "next": "VA renovation article waits on your okay: answer question 4 on the Daily View.",
+      "last_proof": "2026-12-21T09:49:08Z",
+      "status": "needs_you",
+      "task": "Open queue jobs: homepage fixes (Q-074), next Shorts batch (Q-046), close Amanda's row (Q-101), 7-day recheck build (Q-015).",
+      "needs_you": "Answer questions 2 and 3 on the Daily View.",
+      "next": "Publish the VA renovation article on your yes.",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -246,9 +247,9 @@
       "sched": null,
       "last_proof": "2026-12-17T19:55:56Z",
       "status": "working",
-      "task": "Q-002 playbook waits on Zac's SOPs (due today). The group invite (Q-042) is posted.",
+      "task": "Q-100: finish and schedule the three Dec 14 buyer posts (task file written today). Q-002 playbook waits on Zac's SOPs.",
       "needs_you": "",
-      "next": "Start Q-002 when the SOPs land.",
+      "next": "Schedule Q-100 by Dec 22.",
       "skills": [
         "social-posts"
       ],
@@ -280,9 +281,9 @@
       },
       "last_proof": "2026-12-19T18:19:05Z",
       "status": "working",
-      "task": "Today's list has 9 Instagram follow-up DMs; Facebook is full with hand-added rows.",
+      "task": "Today's list comes from the 6 AM outreach pick.",
       "needs_you": "",
-      "next": "Saturday 9:00 AM.",
+      "next": "Monday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -302,17 +303,18 @@
       "schedule": "On request",
       "sched": null,
       "last_proof": "2026-12-14T17:58:17Z",
-      "status": "working",
-      "task": "Two reel jobs not started since 12/16 (Q-030, Q-033); Claude is finding why (Q-076).",
+      "status": "waiting",
+      "task": "Reel jobs Q-030 and Q-033: cause found (Q-076); they wait on how to render them.",
       "needs_you": "",
-      "next": "Start with Q-030 once Q-076 clears the way.",
+      "next": "Render the reels once you pick.",
       "skills": [
         "Call summaries",
         "Reels voiceover"
       ],
       "tools": [
         "Google Drive"
-      ]
+      ],
+      "waiting_on": "Your pick on question 2 on the Daily View."
     },
     {
       "id": "r-aeo",
@@ -329,9 +331,9 @@
         "at": "04:46",
         "grace_min": 60
       },
-      "last_proof": "2026-12-14T09:49:45Z",
+      "last_proof": "2026-12-21T09:49:08Z",
       "status": "working",
-      "task": "Named in 33% of AI answers last week. Your DSCR take is in for the next post.",
+      "task": "Named in 34% of AI answers this week (33% last week). Next post: closing-cost help, which needs 3 facts from you (GHL task).",
       "needs_you": "",
       "next": "Next Monday.",
       "skills": [],
@@ -371,13 +373,6 @@
       "status": "Claimed"
     },
     {
-      "id": "Q-004",
-      "job": "Past clients not in GHL: done in a chat",
-      "owner": "Ryan",
-      "due": "2026-12-14",
-      "status": "Done"
-    },
-    {
       "id": "Q-005",
       "job": "Copy the GHL fixes to Jason's account",
       "owner": "Claude",
@@ -386,10 +381,10 @@
     },
     {
       "id": "Q-009",
-      "job": "VA renovation article: final screening, then your 'Publish it'",
+      "job": "VA renovation article: screened, waits on your 'Publish it'",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-015",
@@ -420,34 +415,6 @@
       "status": "New"
     },
     {
-      "id": "Q-034",
-      "job": "Outreach run: hand-added rows no longer stop it",
-      "owner": "Claude",
-      "due": "2026-12-17",
-      "status": "Done"
-    },
-    {
-      "id": "Q-035",
-      "job": "Set the Accelerator check-ins to To send",
-      "owner": "Claude",
-      "due": "2026-12-17",
-      "status": "Done"
-    },
-    {
-      "id": "Q-042",
-      "job": "Post the okayed Agent Accelerator group invite",
-      "owner": "Ryan",
-      "due": "2026-12-21",
-      "status": "New"
-    },
-    {
-      "id": "Q-043",
-      "job": "Get the 4 picked Agent Accelerator starter skills ready",
-      "owner": "Claude",
-      "due": "2026-12-23",
-      "status": "Done"
-    },
-    {
       "id": "Q-046",
       "job": "Schedule the next batch of Shorts",
       "owner": "Claude",
@@ -455,193 +422,11 @@
       "status": "New"
     },
     {
-      "id": "Q-047",
-      "job": "Outreach Sheet cleanup from today's answers",
-      "owner": "Claude",
-      "due": "2026-12-21",
-      "status": "Done"
-    },
-    {
-      "id": "Q-048",
-      "job": "Put the picked Accelerator value DM into the rotation",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-049",
-      "job": "One-time website audit (Phase 1)",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-050",
-      "job": "Second opinion on the website priorities",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-051",
-      "job": "Restore the refinance calculator and fix two page links",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-052",
-      "job": "Point old calculator addresses to the working calculator",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-053",
-      "job": "Rerun the website audit after repairs",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-054",
-      "job": "Website: five Phase 1 links",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-055",
-      "job": "Website internal links, round 2",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-056",
-      "job": "Website internal links, round 3",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-057",
-      "job": "Website internal links, round 4",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
       "id": "Q-058",
       "job": "Tracked links: add the rule to posts and newsletter, test one lead",
       "owner": "Claude",
       "due": "2026-12-22",
       "status": "New"
-    },
-    {
-      "id": "Q-059",
-      "job": "Website internal links, round 5",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-060",
-      "job": "Send fewer Facebook DMs on the next run, under Meta's limit",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
-      "id": "Q-061",
-      "job": "Take 4 DMs off Go Getter's list; Ryan sends them by hand",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
-      "id": "Q-062",
-      "job": "Close one check-in row Ryan handles himself",
-      "owner": "Claude",
-      "due": "2026-12-19",
-      "status": "Done"
-    },
-    {
-      "id": "Q-063",
-      "job": "Fix the Sentinel build for partial weeks; find why only 6 terms refresh",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-064",
-      "job": "Website internal links, round 6",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-065",
-      "job": "Never DM one non-Realtor commenter again",
-      "owner": "Go Getter",
-      "due": "2026-12-19",
-      "status": "New"
-    },
-    {
-      "id": "Q-066",
-      "job": "Website internal links, round 7",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-067",
-      "job": "Website internal links, round 8",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-068",
-      "job": "Website internal links, round 9",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-069",
-      "job": "Website internal links, round 10",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-070",
-      "job": "Website internal links, round 11",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-071",
-      "job": "Website internal links, round 12",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-072",
-      "job": "Website internal links, round 13",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-073",
-      "job": "Website internal links, round 14",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
     },
     {
       "id": "Q-074",
@@ -655,63 +440,14 @@
       "job": "Advisory Board session: think bigger with our AI tools",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-076",
       "job": "Find why the reel jobs aren't running and fix it",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "New"
-    },
-    {
-      "id": "Q-077",
-      "job": "Website internal links, round 15",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-078",
-      "job": "Website internal links, round 16",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-079",
-      "job": "Website internal links, round 16 follow-up",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-080",
-      "job": "Website internal links, round 17",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-081",
-      "job": "Website internal links, round 18",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-082",
-      "job": "Website internal links, round 19",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-083",
-      "job": "Website internal links, round 20",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-084",
@@ -770,31 +506,73 @@
       "status": "Done"
     },
     {
+      "id": "Q-092",
+      "job": "Website round 29: outgoing links and St. Pete disclosure",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-093",
+      "job": "Website round 30: internal linking closeout",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-094",
+      "job": "Website: conversion tracking and check",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-095",
+      "job": "Start the 30-day website test",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
       "id": "Q-096",
       "job": "Buyer group 30-day test: file it and screen the package",
       "owner": "Claude",
       "due": "2026-12-20",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-097",
       "job": "Close 8 Facebook check-ins already sent by hand",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-098",
       "job": "Close Jonathan's Instagram row",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-099",
       "job": "Make all 30 Sentinel questions run weekly",
       "owner": "Claude",
       "due": "2026-12-22",
+      "status": "Done"
+    },
+    {
+      "id": "Q-100",
+      "job": "Finish and schedule the three Dec 14 buyer posts",
+      "owner": "Scout",
+      "due": "2026-12-22",
+      "status": "Claimed"
+    },
+    {
+      "id": "Q-101",
+      "job": "Close Amanda's Instagram row on the outreach list",
+      "owner": "Claude",
+      "due": "2026-12-23",
       "status": "New"
     }
   ]

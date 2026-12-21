@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T11:18:37Z",
+  "updated": "2026-12-21T11:20:03Z",
   "leads": {
     "month": "2026-12",
     "count": 4,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/19. 4 for Ryan so far (2 other December leads went to other loan officers; no test contacts in this month's list)."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/21. 4 for Ryan so far (1 test contact left out; 2 other December leads went to other loan officers)."
   },
   "panel": {
     "date": "2026-12-08",
@@ -24,7 +24,7 @@
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-19"
+    "asof": "2026-12-21"
   },
   "top3": [
     {
@@ -42,15 +42,10 @@
   ],
   "events": [
     {
-      "date": "2026-12-19",
-      "time": "",
-      "title": "GO! Coaching renewal (Jason's) bills",
+      "date": "2026-12-21",
+      "time": "9:00 AM",
+      "title": "Stale-listing emails: first 12 go out to listing agents",
       "key": true
-    },
-    {
-      "date": "2026-12-19",
-      "time": "",
-      "title": "Zac's checklists and SOPs due (for the team playbook)"
     },
     {
       "date": "2026-12-21",
@@ -62,11 +57,6 @@
       "date": "2026-12-23",
       "time": "",
       "title": "Natalie out through 1/2: her files need dated next steps first"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "",
-      "title": "Keyword.com monthly run for the 24 older Sentinel questions"
     },
     {
       "date": "2026-12-31",
@@ -94,7 +84,7 @@
   ],
   "realtor": [
     {
-      "text": "8 welcome calls: new Agent Accelerator members (names in GHL)",
+      "text": "10 welcome calls: new Agent Accelerator members (names in GHL)",
       "where": "GHL tasks",
       "due": "2026-12-11"
     },
@@ -117,7 +107,7 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 6 pre-approved files past 14 days since a call; all 7 pre-approved call tasks open since 12/16 (Deal Bot, 12/19)."
+      "text": "Pre-approved buyer calls: 6 pre-approved files past 14 days since a call; all 7 pre-approved call tasks open since 12/16 (Deal Bot, 12/21)."
     },
     {
       "level": "warn",
@@ -125,11 +115,11 @@
     },
     {
       "level": "warn",
-      "text": "Reel jobs for Codex (Q-030, Q-033) haven't started since 12/16; Claude is finding why (Q-076)."
+      "text": "Reel jobs for Codex (Q-030, Q-033): cause found (Q-076); they wait on your pick of how to render them."
     },
     {
       "level": "ok",
-      "text": "Realtor loan-update emails: Zac's six workflows fixed 12/14."
+      "text": "Stale-listing emails: sending-domain test passed 12/20; first batch of 12 goes out today from 9 AM."
     },
     {
       "level": "ok",
@@ -250,6 +240,13 @@
       ]
     },
     {
+      "title": "AEO: send 3 facts for the closing-cost help post",
+      "due": "2026-12-21",
+      "ids": [
+        "psvRfvLMWJGTqgSUs0SF"
+      ]
+    },
+    {
       "title": "Tracker: save the weekly closings reports",
       "due": "2026-12-20",
       "ids": [
@@ -257,10 +254,10 @@
       ]
     },
     {
-      "title": "Tracker: set the Monday tracker task to Auto and run it once",
+      "title": "Welcome call: new Agent Accelerator member (name in GHL)",
       "due": "2026-12-19",
       "ids": [
-        "kiLRDxYBssN8wdlQ69WP"
+        "hPVzklGChFectx0r5Klj"
       ]
     },
     {
@@ -268,6 +265,13 @@
       "due": "2026-12-18",
       "ids": [
         "yzkGulAgRMb5Z1dbpvxS"
+      ]
+    },
+    {
+      "title": "Welcome call: new Agent Accelerator member (name in GHL)",
+      "due": "2026-12-18",
+      "ids": [
+        "9GZRyQzHGtfV0vjfSqe3"
       ]
     },
     {
@@ -397,22 +401,28 @@
   ],
   "appointments": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
+      "sort": "09:00",
+      "time": "9:00 am - 12:00 pm",
+      "title": "Phone block: calls only (no building)"
+    },
+    {
+      "date": "2026-12-21",
       "sort": "10:30",
-      "time": "10:30 am - 11:30 am",
-      "title": "Family, marked free"
-    },
-    {
-      "date": "2026-12-19",
-      "sort": "18:00",
-      "time": "6:00 pm - 7:00 pm",
+      "time": "10:30 am - 11:15 am",
       "title": "Family"
     },
     {
-      "date": "2026-12-20",
-      "sort": "17:00",
-      "time": "5:00 pm - 9:00 pm",
+      "date": "2026-12-21",
+      "sort": "16:30",
+      "time": "4:30 pm - 5:30 pm",
       "title": "Family"
+    },
+    {
+      "date": "2026-12-22",
+      "sort": "09:00",
+      "time": "9:00 am - 12:00 pm",
+      "title": "Phone block: calls only (no building)"
     }
   ],
   "callFocus": [
@@ -440,113 +450,117 @@
   ],
   "bots": [
     {
-      "bot": "Router",
-      "text": "Stuck 24h: Make reels from Jason's and Zac's voiceovers (Codex)"
-    },
-    {
-      "bot": "Router",
-      "text": "Stuck 24h: Make reels from Natalie's Spanish voiceovers (Codex)"
-    },
-    {
-      "bot": "Outreach",
-      "text": "9 Instagram follow-up DMs on today's list (Facebook was already full with hand-added rows); its 3 questions are at the top of the page."
+      "bot": "Chief of Staff",
+      "text": "4 answers closed and Amanda's row queued for Claude (Q-101); 5 questions at the top of the page."
     },
     {
       "bot": "Deal Bot",
-      "text": "6 pre-approved files past 14 days since a call; 0 unanswered messages; 2 in-process files, both touched this week."
+      "text": "6 pre-approved files past 14 days since a call; pre-approved call tasks open since 12/16; 1 new lead from Saturday needs a first call today."
     },
     {
-      "bot": "Chief of Staff",
-      "text": "Your Q-042 answer filed (group invite done) and 3 earlier answers closed; 5 questions at the top of the page."
+      "bot": "Nack",
+      "text": "2027 license renewals due 12/31: Zac files each as CE finishes; lender renewals run through the lender audit."
+    },
+    {
+      "bot": "Outreach",
+      "text": "Value DMs rotate only two messages until the January webinar has a date (question 5 at the top)."
+    },
+    {
+      "bot": "Constraint",
+      "text": "Monday's review isn't in yet as of the 6 AM run."
     }
   ],
   "mine": [
     {
-      "id": "outreach-fb-dup-checkins-1219",
-      "q": "Close the 8 Facebook check-in rows you already sent by hand on 12/18, so Go Getter doesn't send a second check-in?",
-      "why": "They're still marked To send, and Go Getter runs at 9 AM.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "The Outreach Log shows all 8 sent; a second check-in a day later reads as spam."
-      },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
-      "id": "outreach-jonathan-ig-1219",
-      "q": "Jonathan's Instagram row has failed three days running because the saved profile is a different agent: send his right link, or close the row?",
-      "why": "The row keeps failing and takes a slot in each run.",
+      "id": "stale-email-subject-1221",
+      "q": "Email 1 to the 12 listing agents goes out at 9 AM: change its subject to \"Question about your condo listing at {address}\" in GHL first, or send it as written?",
+      "why": "The subject change is the one open item on the first batch, and only you can edit it in the GHL screen.",
       "kind": "ab",
       "options": [
         {
-          "key": "link",
-          "label": "I'll send his link"
+          "key": "change",
+          "label": "I'll change it first"
         },
         {
-          "key": "close",
-          "label": "Close the row"
+          "key": "asis",
+          "label": "Send it as written"
         }
       ],
       "rec": {
-        "key": "close",
-        "why": "Three failed days; he can come back as a hand-added row when you have the link."
+        "key": "change",
+        "why": "It's the wording the plan settled on and a two-minute edit before 9 AM."
       },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
+      "owner": "Ryan",
+      "file_to": "handoffs/2026-12-18-stale-listing-email-engine.md"
     },
     {
-      "id": "outreach-amanda-ig-1219",
-      "q": "Amanda (Instagram) passed on the panel and you said no more AI pitches: close her out, or give a non-AI message?",
-      "why": "She's held out of the DMs until you decide.",
+      "id": "q076-reel-render",
+      "q": "How should the 11 team voiceover reels get made: you start them in Codex, Codex runs them unattended, or Claude makes them with its own reel skill?",
+      "why": "Codex stopped at the first reel because an unattended run can't approve its render tools.",
       "kind": "ab",
       "options": [
         {
-          "key": "close",
-          "label": "Close her out"
+          "key": "a",
+          "label": "I'll start them in Codex"
         },
         {
-          "key": "message",
-          "label": "I'll give a message"
+          "key": "b",
+          "label": "Codex runs them unattended"
+        },
+        {
+          "key": "c",
+          "label": "Claude makes them"
         }
       ],
       "rec": {
-        "key": "close",
-        "why": "She said no politely; closing keeps the door open without another pitch."
+        "key": "c",
+        "why": "Same render engine, no time from you; only the Astra styling is lost."
       },
       "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
+      "file_to": "Bot Job Queue Q-076"
     },
     {
-      "id": "q009-va-reno-softened-take",
-      "q": "Okay Claude's softened VA renovation take so the article can get its final screening?",
-      "why": "The rewrite from Zac's lender guides passed two screenings; only your okay is left before 'Publish it'.",
+      "id": "q009-va-reno-publish",
+      "q": "Publish the VA renovation loans article now that both final screenings passed with your okayed take?",
+      "why": "It's finished and screened; only your 'Publish it' is left.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "It keeps your point and only adds that VA and lender requirements must be met."
+        "why": "Both screenings came back ready, and the take is the softened wording you okayed 12/19."
       },
       "owner": "Claude",
       "file_to": "Bot Job Queue Q-009"
     },
     {
-      "id": "sentinel-weekly-30",
-      "q": "Re-save the 24 older Sentinel questions in Keyword.com so all 30 run weekly, or keep them on their monthly clock?",
-      "why": "Only 6 of 30 refresh weekly; making all 30 weekly costs about 22.5 credits a week, 90 to 112 a month on a 100-credit plan.",
+      "id": "q075-lender-check",
+      "q": "The condo lender check (which of our lenders do non-warrantable Florida condos today) gates the condo emails and calls: should Nack ask our lender reps, or will you ask Zac on a call?",
+      "why": "The board's one next move; the stale-listing emails can only promise what a lender will actually do.",
       "kind": "ab",
       "options": [
         {
-          "key": "keep",
-          "label": "Keep them monthly"
+          "key": "nack",
+          "label": "Nack asks the reps"
         },
         {
-          "key": "weekly",
-          "label": "Make all 30 weekly"
+          "key": "zac",
+          "label": "I'll ask Zac"
         }
       ],
       "rec": {
-        "key": "keep",
-        "why": "Weekly for all 30 would run past the 100-credit plan most months; the 6 weekly ones already show the trend."
+        "key": "nack",
+        "why": "Keeps it off your phone block, and the answers get filed to lenders.md."
+      },
+      "owner": "Nack",
+      "file_to": "lenders.md"
+    },
+    {
+      "id": "january-webinar-date",
+      "q": "What's the date and time of the January Getting Found in AI Search webinar?",
+      "why": "Value DMs and the webinar card can't promote it until a date is written down.",
+      "kind": "text",
+      "rec": {
+        "key": "",
+        "why": "Give the date and time; Claude adds it to projects.md and the outreach rotation."
       },
       "owner": "Claude",
       "file_to": "projects.md"
