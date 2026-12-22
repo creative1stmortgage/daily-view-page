@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:16:16Z",
+  "updated": "2026-12-22T15:08:46Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -218,9 +218,9 @@
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
       "last_proof": "2026-12-22T08:36:50Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "Open queue jobs: Natalie's reels (Q-033), agent posts (Q-104), next Shorts batch (Q-046), homepage fixes (Q-074).",
-      "needs_you": "Answer question 2 on the Daily View.",
+      "needs_you": "",
       "next": "Schedule the agent posts once their images are in GHL.",
       "skills": [
         "Authority Engine",
@@ -303,9 +303,9 @@
       "schedule": "On request",
       "sched": null,
       "last_proof": "2026-12-19T21:20:46Z",
-      "status": "needs_you",
+      "status": "working",
       "task": "Two compliance screenings are waiting: Q-113 and Q-115.",
-      "needs_you": "Answer question 1 on the Daily View.",
+      "needs_you": "",
       "next": "Run the Q-113 screening.",
       "skills": [
         "Call summaries",
@@ -412,7 +412,7 @@
       "job": "Make reels from Natalie's Spanish voiceovers",
       "owner": "Claude",
       "due": "2026-12-16",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-046",
@@ -433,7 +433,7 @@
       "job": "Homepage quick fixes: meta description and NMLS link",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-100",
@@ -465,7 +465,7 @@
     },
     {
       "id": "Q-104",
-      "job": "Schedule the approved Dec 21 agent posts",
+      "job": "Schedule the approved Dec 21 agent posts: six scheduled, six held",
       "owner": "Claude",
       "due": "2026-12-22",
       "status": "Needs Ryan"
@@ -528,7 +528,7 @@
     },
     {
       "id": "Q-113",
-      "job": "Second screening for the STUCK posts",
+      "job": "Second screening for the rest of the STUCK posts",
       "owner": "Codex",
       "due": "2026-12-30",
       "status": "New"
@@ -545,6 +545,27 @@
       "job": "Second screening for the for-sale-by-owner pages",
       "owner": "Codex",
       "due": "",
+      "status": "New"
+    },
+    {
+      "id": "Q-116",
+      "job": "Put up the first STUCK post for agents",
+      "owner": "Ryan",
+      "due": "2026-12-22",
+      "status": "New"
+    },
+    {
+      "id": "Q-117",
+      "job": "Update two website guides before their January dates",
+      "owner": "Claude",
+      "due": "2026-12-30",
+      "status": "New"
+    },
+    {
+      "id": "Q-118",
+      "job": "Skip two Realtor follow-up DMs for a week",
+      "owner": "Claude",
+      "due": "2026-12-22",
       "status": "New"
     }
   ]
