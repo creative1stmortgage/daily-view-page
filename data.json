@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:16:16Z",
+  "updated": "2026-12-22T15:08:46Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -530,104 +530,108 @@
   ],
   "mine": [
     {
-      "id": "stuck-post-launch-1222",
-      "q": "The STUCK post for agents is planned for this morning, but its second compliance screening isn't done: post it today, or wait for the screening?",
-      "why": "The launch plan leaves this call to you.",
+      "id": "q104-profile-updates",
+      "q": "Are the two profile updates listed on Q-104 done, so Claude can schedule the six held agent posts?",
+      "why": "Six posts are scheduled; the other six wait on those two updates.",
       "kind": "ab",
       "options": [
         {
-          "key": "wait",
-          "label": "Wait for the screening"
+          "key": "done",
+          "label": "Both are done"
         },
         {
-          "key": "post",
-          "label": "Post it today"
+          "key": "notyet",
+          "label": "Not yet"
         }
       ],
       "rec": {
-        "key": "wait",
-        "why": "Every ad and post gets two screenings, and Christmas week is a slow time to launch anyway."
-      },
-      "owner": "Codex",
-      "file_to": "Bot Job Queue Q-113"
-    },
-    {
-      "id": "q104-media-upload",
-      "q": "Your six approved agent posts need their image folder in GHL before they can be scheduled: will you drag it in, or load it with Claude in a chat after the phone block?",
-      "why": "The first two posts were planned for today, and an unattended run can't upload the files.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "chat",
-          "label": "Load it in a chat"
-        },
-        {
-          "key": "self",
-          "label": "I'll drag it in"
-        }
-      ],
-      "rec": {
-        "key": "chat",
-        "why": "Say \"load Q-104\" in a chat after noon and Claude can upload and schedule them together."
+        "key": "done",
+        "why": "It's a quick edit on each profile, and Claude checks both before scheduling anything."
       },
       "owner": "Claude",
-      "file_to": "Bot Job Queue Q-104"
+      "file_to": "handoffs/2026-12-21-q104-static-batch-load.md"
     },
     {
-      "id": "date-bound-article-fixes",
-      "q": "Can Claude update two website guides before their January dates (the 2027 homestead amounts and the new condo reserve rule), after a source check and compliance review?",
-      "why": "One changes January 1 and the other January 4.",
+      "id": "outreach-tiffany-alex-1222",
+      "q": "Tiffany's and Alex's next follow-up DMs are due, but the notes say you're already talking with them: handle both yourself, or put them back in the normal rotation?",
+      "why": "Neither was added to today's list.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "self",
+          "label": "I'll handle both"
+        },
+        {
+          "key": "rotation",
+          "label": "Back in the rotation"
+        }
+      ],
+      "rec": {
+        "key": "self",
+        "why": "A scripted message in the middle of a real conversation can read as automated."
+      },
+      "owner": "Claude",
+      "file_to": "Outreach Sheet"
+    },
+    {
+      "id": "outreach-amber-status-1222",
+      "q": "Okay to change Amber's outreach status to \"Audit requested,\" so her next DM waits until 12/29?",
+      "why": "She said yes to the AI Audit on 12/15 and it was sent, but the log still says \"Sent.\"",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "Both are dated facts, and each gets checked against its source first."
+        "why": "It matches what happened and gives her time to read the audit."
       },
       "owner": "Claude",
-      "file_to": "handoffs/2026-11-07-website-health-fixes.md"
+      "file_to": "Outreach Sheet"
     },
     {
-      "id": "outreach-fit-1221",
-      "q": "Go Getter held Susan's and Kevin's follow-up DMs yesterday without saying why: skip them for a week, or send them as written?",
-      "why": "Both rows are still open and take 2 of Facebook's 12 spots.",
+      "id": "stpete-price-page-numbers",
+      "q": "The St. Pete home-price page is drafted and waits on one real day's pricing from you: send it this week, or hold the page until January?",
+      "why": "The page can't go to its second screening without your numbers.",
       "kind": "ab",
       "options": [
-        {
-          "key": "skip",
-          "label": "Skip them a week"
-        },
         {
           "key": "send",
-          "label": "Send as written"
-        }
-      ],
-      "rec": {
-        "key": "skip",
-        "why": "Something in those threads made Go Getter stop, so look before another message goes out."
-      },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
-      "id": "reels-jason-states",
-      "q": "Jason is licensed in Alabama only: where can his 4 reels run?",
-      "why": "The compliance screening flagged it, and his reels can't post until it's settled.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "own",
-          "label": "His own page only"
+          "label": "I'll send it this week"
         },
         {
           "key": "hold",
-          "label": "Hold them for now"
+          "label": "Hold until January"
         }
       ],
       "rec": {
         "key": "hold",
-        "why": "Hold until the compliance review says where an Alabama-only license can advertise."
+        "why": "Your two goals this week are pipeline calls and Realtor appointments, and the example should be current when it goes live."
       },
       "owner": "Claude",
-      "file_to": "ads/2026/2026-12-21-reel-none-multi-team-reels-jason-zac-v1/review.md"
+      "file_to": "ads/2026/2026-12-18-web-conv-fl-income-300k-house-st-pete-v1/review.md"
+    },
+    {
+      "id": "scout-article-updates",
+      "q": "Scout has 9 more updates for website articles: how should Claude handle them?",
+      "why": "They need your okay before any live page changes.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "all",
+          "label": "All 9, after checks"
+        },
+        {
+          "key": "one",
+          "label": "One at a time here"
+        },
+        {
+          "key": "later",
+          "label": "After January"
+        }
+      ],
+      "rec": {
+        "key": "all",
+        "why": "Each one still gets a source check and a compliance review before it goes live."
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-11-07-website-health-fixes.md"
     }
   ]
 }
