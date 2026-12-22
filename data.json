@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:08:46Z",
+  "updated": "2026-12-22T21:08:36Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -530,105 +530,81 @@
   ],
   "mine": [
     {
-      "id": "q104-profile-updates",
-      "q": "Are the two profile updates listed on Q-104 done, so Claude can schedule the six held agent posts?",
-      "why": "Six posts are scheduled; the other six wait on those two updates.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "done",
-          "label": "Both are done"
-        },
-        {
-          "key": "notyet",
-          "label": "Not yet"
-        }
-      ],
-      "rec": {
-        "key": "done",
-        "why": "It's a quick edit on each profile, and Claude checks both before scheduling anything."
-      },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-12-21-q104-static-batch-load.md"
-    },
-    {
-      "id": "outreach-tiffany-alex-1222",
-      "q": "Tiffany's and Alex's next follow-up DMs are due, but the notes say you're already talking with them: handle both yourself, or put them back in the normal rotation?",
-      "why": "Neither was added to today's list.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "self",
-          "label": "I'll handle both"
-        },
-        {
-          "key": "rotation",
-          "label": "Back in the rotation"
-        }
-      ],
-      "rec": {
-        "key": "self",
-        "why": "A scripted message in the middle of a real conversation can read as automated."
-      },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet"
-    },
-    {
-      "id": "outreach-amber-status-1222",
-      "q": "Okay to change Amber's outreach status to \"Audit requested,\" so her next DM waits until 12/29?",
-      "why": "She said yes to the AI Audit on 12/15 and it was sent, but the log still says \"Sent.\"",
+      "id": "sentinel-stpete-not-lender",
+      "q": "Okay to take \"City of St. Petersburg\" off the lender list on the Sentinel page?",
+      "why": "It's a city, not a lender, and AI answers mentioned it 22 times.",
       "kind": "yesno",
       "rec": {
         "key": "yes",
-        "why": "It matches what happened and gives her time to read the audit."
+        "why": "The list should only compare mortgage companies."
       },
       "owner": "Claude",
-      "file_to": "Outreach Sheet"
+      "file_to": "bots/outbox/2026-12-22-sentinel-dashboard-refresh.md"
     },
     {
-      "id": "stpete-price-page-numbers",
-      "q": "The St. Pete home-price page is drafted and waits on one real day's pricing from you: send it this week, or hold the page until January?",
-      "why": "The page can't go to its second screening without your numbers.",
+      "id": "callback-thankyou-match",
+      "q": "Okay to change the callback form's thank-you message so it matches the text message that goes out after it?",
+      "why": "The two describe the next step differently.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "A buyer should read the same next step in both places."
+      },
+      "owner": "Claude",
+      "file_to": "SEO-2026-12-18/Audit.md"
+    },
+    {
+      "id": "jason-subaccount-access",
+      "q": "Should the project that matches Jason's workflows to yours restart now, or wait until January?",
+      "why": "It has been paused since 12/2 and needs a setup step from you.",
       "kind": "ab",
       "options": [
         {
-          "key": "send",
-          "label": "I'll send it this week"
+          "key": "now",
+          "label": "Restart it now"
         },
         {
-          "key": "hold",
-          "label": "Hold until January"
+          "key": "january",
+          "label": "Wait until January"
         }
       ],
       "rec": {
-        "key": "hold",
-        "why": "Your two goals this week are pipeline calls and Realtor appointments, and the example should be current when it goes live."
+        "key": "january",
+        "why": "Your two goals this week are pipeline calls and Realtor appointments."
       },
       "owner": "Claude",
-      "file_to": "ads/2026/2026-12-18-web-conv-fl-income-300k-house-st-pete-v1/review.md"
+      "file_to": "handoffs/2026-12-02-maxam-workflows-match.md"
     },
     {
-      "id": "scout-article-updates",
-      "q": "Scout has 9 more updates for website articles: how should Claude handle them?",
-      "why": "They need your okay before any live page changes.",
+      "id": "zac-site-footer",
+      "q": "Should Zac's website home page move to the shared footer, or keep the one it has?",
+      "why": "The old footer can't be retired until this is settled.",
       "kind": "ab",
       "options": [
         {
-          "key": "all",
-          "label": "All 9, after checks"
+          "key": "move",
+          "label": "Move to the shared footer"
         },
         {
-          "key": "one",
-          "label": "One at a time here"
-        },
-        {
-          "key": "later",
-          "label": "After January"
+          "key": "keep",
+          "label": "Keep his current footer"
         }
       ],
       "rec": {
-        "key": "all",
-        "why": "Each one still gets a source check and a compliance review before it goes live."
+        "key": "move",
+        "why": "One footer means future changes get made once."
+      },
+      "owner": "Claude",
+      "file_to": "handoffs/2026-11-14-one-header-one-footer.md"
+    },
+    {
+      "id": "homepage-audit-prompts",
+      "q": "Add the homepage audit's 4 search questions to the weekly AI tracking?",
+      "why": "Each added question uses tracking credits.",
+      "kind": "yesno",
+      "rec": {
+        "key": "no",
+        "why": "The 30 questions tracked now already show the trend."
       },
       "owner": "Claude",
       "file_to": "handoffs/2026-11-07-website-health-fixes.md"
