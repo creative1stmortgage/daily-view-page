@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:09:02Z",
+  "updated": "2026-12-22T23:44:49Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -346,19 +346,19 @@
       "reports_to": "claude",
       "role": "Updates the Sentinel page. Laptop runs it, the cloud backs it up.",
       "runs_on": "Laptop. The cloud backup can only warn.",
-      "schedule": "Tuesdays, 9:00 AM",
+      "schedule": "Tuesdays, 6 AM",
       "sched": {
         "days": [
           2
         ],
-        "at": "09:00",
-        "grace_min": 60
+        "at": "06:00",
+        "grace_min": 300
       },
-      "last_proof": "2026-12-21T04:37:51Z",
+      "last_proof": "2026-12-22T11:14:26Z",
       "status": "working",
-      "task": "Refreshed by hand Tuesday night with your yes: week of Dec 14 and the Monday loop report are on the page.",
+      "task": "Tuesday's run is on the page: all 30 questions, 90 answers.",
       "needs_you": "",
-      "next": "Today, 9:00 AM.",
+      "next": "Next Tuesday, 6 AM.",
       "skills": [],
       "tools": []
     }
