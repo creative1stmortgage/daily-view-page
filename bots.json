@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:06:54Z",
+  "updated": "2026-12-22T21:09:02Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -465,10 +465,10 @@
     },
     {
       "id": "Q-104",
-      "job": "Schedule the approved Dec 21 agent posts: six scheduled, six held",
+      "job": "Schedule the approved Dec 21 social posts",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "Needs Ryan"
+      "status": "Done"
     },
     {
       "id": "Q-105",
@@ -522,7 +522,7 @@
     {
       "id": "Q-112",
       "job": "For-sale-by-owner packet: revise it and pick the first 10 homes",
-      "owner": "Go Getter",
+      "owner": "",
       "due": "",
       "status": "New"
     },
@@ -545,27 +545,55 @@
       "job": "Second screening for the for-sale-by-owner pages",
       "owner": "Codex",
       "due": "",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-116",
       "job": "Put up the first STUCK post for agents",
       "owner": "Ryan",
       "due": "2026-12-22",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-117",
       "job": "Update two website guides before their January dates",
       "owner": "Claude",
       "due": "2026-12-30",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-118",
       "job": "Skip two Realtor follow-up DMs for a week",
       "owner": "Claude",
       "due": "2026-12-22",
+      "status": "Done"
+    },
+    {
+      "id": "Q-124",
+      "job": "For-sale-by-owner pages: finish the full test",
+      "owner": "Claude",
+      "due": "2026-12-22",
+      "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-125",
+      "job": "Update Amber's status on the outreach list",
+      "owner": "Claude",
+      "due": "2026-12-23",
+      "status": "New"
+    },
+    {
+      "id": "Q-126",
+      "job": "Make Scout's 9 website article updates, each after its checks",
+      "owner": "Claude",
+      "due": "2026-12-24",
+      "status": "New"
+    },
+    {
+      "id": "Q-127",
+      "job": "Find why the Sentinel refresh shows as missed, and fix it",
+      "owner": "Claude",
+      "due": "2026-12-24",
       "status": "New"
     }
   ]
