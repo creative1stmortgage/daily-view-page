@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T21:08:36Z",
+  "updated": "2026-12-23T11:16:42Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/22. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers). Down from 4 because a business pitch that came in as a lead was removed 12/21."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/23. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
   },
   "panel": {
     "date": "2026-12-08",
@@ -16,15 +16,15 @@
     "time": "2 PM ET"
   },
   "sentinel": {
-    "named": 31,
+    "named": 32,
     "answers": 90,
-    "asof": "2026-12-14",
+    "asof": "2026-12-21",
     "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
   },
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-22"
+    "asof": "2026-12-23"
   },
   "top3": [
     {
@@ -49,6 +49,16 @@
       "title": "Natalie out through 1/2: her files need dated next steps first"
     },
     {
+      "date": "2026-12-23",
+      "time": "8:00 AM",
+      "title": "Giveaway for agents goes out: Seven Posts to Finish the Year"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "1:30 PM",
+      "title": "Natalie's first Spanish buyer reel posts"
+    },
+    {
       "date": "2026-12-24",
       "time": "",
       "title": "Office closed Thursday and Friday (12/24 and 12/25), no phone block",
@@ -60,9 +70,24 @@
       "title": "Website 30-day test: day 7 check"
     },
     {
+      "date": "2026-12-28",
+      "time": "1:30 PM",
+      "title": "Natalie's second Spanish buyer reel posts"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "1:30 PM",
+      "title": "Natalie's third Spanish buyer reel posts"
+    },
+    {
       "date": "2026-12-30",
       "time": "",
       "title": "Two Realtors come back for a friend-request re-check"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "1:30 PM",
+      "title": "Natalie's fourth Spanish buyer reel posts"
     },
     {
       "date": "2027-01-02",
@@ -78,14 +103,14 @@
   ],
   "leadsAttention": [
     {
-      "text": "5 Wednesday pre-approval check-in calls",
-      "where": "GHL tasks",
-      "due": "2026-12-16"
+      "text": "5 pre-approved files with no call logged in 14+ days",
+      "where": "GHL smart list",
+      "due": "2026-12-23"
     },
     {
-      "text": "2 pre-approvals past day 60: archive or keep",
-      "where": "GHL tasks",
-      "due": "2026-12-16"
+      "text": "6 pre-approved files need a dated next step",
+      "where": "GHL",
+      "due": "2026-12-23"
     },
     {
       "text": "158 people on the lead revival call list",
@@ -110,19 +135,19 @@
       "due": "2026-12-22"
     },
     {
-      "text": "Check in with a buyer's Realtor (name in GHL)",
+      "text": "Brenda: reach out, as promised for after the first of the year",
       "where": "GHL task",
-      "due": "2026-12-22"
+      "due": "2027-01-05"
     }
   ],
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 5 pre-approved files past 14 days since a call; all 7 pre-approved call tasks open since 12/16 (Deal Bot, 12/22)."
+      "text": "Pre-approved buyer calls: 5 files past 14 days since a logged call, same as Tuesday (Deal Bot, 12/23)."
     },
     {
       "level": "warn",
-      "text": "Constraint Bot: no file from Monday's 12/21 run; its newest review is 12/14."
+      "text": "January 5 webinar: the sign-up link isn't built yet, so its DMs are on hold."
     },
     {
       "level": "warn",
@@ -134,7 +159,7 @@
     },
     {
       "level": "ok",
-      "text": "Daily outreach: 19 DMs went out Monday with no early stop; today's list has 22."
+      "text": "Daily outreach: 16 DMs went out Tuesday; today's list has 22, 4 of them on hold."
     }
   ],
   "tasks": [
@@ -258,13 +283,6 @@
       ]
     },
     {
-      "title": "Check in with a buyer's Realtor (name in GHL)",
-      "due": "2026-12-22",
-      "ids": [
-        "WgcRTWl6bf7ghaPEICks"
-      ]
-    },
-    {
       "title": "Tracker: ask the pay software's support about data access",
       "due": "2026-12-21",
       "ids": [
@@ -283,13 +301,6 @@
       "due": "2026-12-21",
       "ids": [
         "psvRfvLMWJGTqgSUs0SF"
-      ]
-    },
-    {
-      "title": "Tracker: save the weekly closings reports",
-      "due": "2026-12-20",
-      "ids": [
-        "8V7OJiJFjtFYV4so4PJf"
       ]
     },
     {
@@ -338,27 +349,6 @@
       ]
     },
     {
-      "title": "2 pre-approvals past day 60: archive or keep (names in GHL)",
-      "due": "2026-12-16",
-      "n": 2,
-      "ids": [
-        "HiUJg7Uit2NOvrfyAqig",
-        "f73oOs9VMr3J4aO1uAiX"
-      ]
-    },
-    {
-      "title": "5 Wednesday pre-approval check-in calls (names in GHL)",
-      "due": "2026-12-16",
-      "n": 5,
-      "ids": [
-        "4iHUUV7kFun98CKxmgKL",
-        "GphRJuMLBWNT6Usxj7Ob",
-        "SuiOevvik2yZeyAKZlJN",
-        "TzET06zETuJhVHnBGIJD",
-        "kOPTLY730r5blT10Ohzt"
-      ]
-    },
-    {
       "title": "2 welcome calls: new Agent Accelerator members (names in GHL)",
       "due": "2026-12-15",
       "n": 2,
@@ -386,13 +376,6 @@
       "due": "2026-12-11",
       "ids": [
         "k0WXMsSqK5iJ4A1DB6uR"
-      ]
-    },
-    {
-      "title": "Email signature update (details in GHL)",
-      "due": "2026-12-11",
-      "ids": [
-        "hdSX9eljjSqNaNfza9wf"
       ]
     },
     {
@@ -436,39 +419,20 @@
       "ids": [
         "GaGbThWSyH6n44LGeeb4"
       ]
-    },
-    {
-      "title": "Blog settings: confirm them, then open a GHL ticket",
-      "due": "2026-11-14",
-      "ids": [
-        "e4vFHVtbDK88E2QNOtjh"
-      ]
     }
   ],
   "appointments": [
-    {
-      "date": "2026-12-22",
-      "sort": "09:00",
-      "time": "9:00 am - 12:00 pm",
-      "title": "Phone block: calls only (no building)"
-    },
-    {
-      "date": "2026-12-22",
-      "sort": "13:00",
-      "time": "1:00 pm - 2:00 pm",
-      "title": "2026 AI-Signal Workshop for Loan Officers"
-    },
-    {
-      "date": "2026-12-22",
-      "sort": "16:30",
-      "time": "4:30 pm - 5:30 pm",
-      "title": "Family"
-    },
     {
       "date": "2026-12-23",
       "sort": "09:00",
       "time": "9:00 am - 12:00 pm",
       "title": "Phone block: calls only (no building)"
+    },
+    {
+      "date": "2026-12-23",
+      "sort": "12:00",
+      "time": "12:00 pm - 12:30 pm",
+      "title": "Contract Consultation (name in GHL)"
     },
     {
       "date": "2026-12-23",
@@ -478,6 +442,30 @@
     },
     {
       "date": "2026-12-23",
+      "sort": "20:00",
+      "time": "8:00 pm - 9:00 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-24",
+      "sort": "09:30",
+      "time": "9:30 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-24",
+      "sort": "10:00",
+      "time": "10:00 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-24",
+      "sort": "16:30",
+      "time": "4:30 pm - 5:30 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-24",
       "sort": "20:00",
       "time": "8:00 pm - 9:00 pm",
       "title": "Family"
@@ -509,15 +497,15 @@
   "bots": [
     {
       "bot": "Router",
-      "text": "Stuck 24h: Make reels from Natalie's Spanish voiceovers (Claude, started 12/21)"
-    },
-    {
-      "bot": "Router",
       "text": "Stuck 24h: Schedule the next batch of Shorts (Claude)"
     },
     {
       "bot": "Router",
-      "text": "Stuck 24h: Homepage quick fixes (Claude, needs a live chat)"
+      "text": "Stuck 24h: Finish and schedule three buyer posts (Scout)"
+    },
+    {
+      "bot": "Router",
+      "text": "Stuck 24h: Ask Zac which lenders do Florida condos (Nack, needs a live chat to send)"
     },
     {
       "bot": "Router",
@@ -530,84 +518,82 @@
   ],
   "mine": [
     {
-      "id": "sentinel-stpete-not-lender",
-      "q": "Okay to take \"City of St. Petersburg\" off the lender list on the Sentinel page?",
-      "why": "It's a city, not a lender, and AI answers mentioned it 22 times.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "The list should only compare mortgage companies."
-      },
-      "owner": "Claude",
-      "file_to": "bots/outbox/2026-12-22-sentinel-dashboard-refresh.md"
-    },
-    {
-      "id": "callback-thankyou-match",
-      "q": "Okay to change the callback form's thank-you message so it matches the text message that goes out after it?",
-      "why": "The two describe the next step differently.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "A buyer should read the same next step in both places."
-      },
-      "owner": "Claude",
-      "file_to": "SEO-2026-12-18/Audit.md"
-    },
-    {
-      "id": "jason-subaccount-access",
-      "q": "Should the project that matches Jason's workflows to yours restart now, or wait until January?",
-      "why": "It has been paused since 12/2 and needs a setup step from you.",
+      "id": "preapproved-calls-1223",
+      "q": "Will you call the 5 pre-approved files with no recent call this morning, or on Monday 12/28?",
+      "why": "No call is logged on them in 14+ days, and the office is closed Thursday and Friday.",
       "kind": "ab",
       "options": [
         {
-          "key": "now",
-          "label": "Restart it now"
+          "key": "today",
+          "label": "This morning"
         },
         {
-          "key": "january",
-          "label": "Wait until January"
+          "key": "monday",
+          "label": "Monday 12/28"
         }
       ],
       "rec": {
-        "key": "january",
-        "why": "Your two goals this week are pipeline calls and Realtor appointments."
+        "key": "today",
+        "why": "It's this week's first goal, and it's due today."
       },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-12-02-maxam-workflows-match.md"
+      "owner": "Ryan",
+      "file_to": "now.md"
     },
     {
-      "id": "zac-site-footer",
-      "q": "Should Zac's website home page move to the shared footer, or keep the one it has?",
-      "why": "The old footer can't be retired until this is settled.",
+      "id": "jan5-webinar-signup",
+      "q": "Should Claude build the January 5 webinar sign-up now, set up like December's?",
+      "why": "It's 13 days out, and the webinar DMs are on hold until the link exists.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "Three DMs are already waiting on it, and people need time to register."
+      },
+      "owner": "Claude",
+      "file_to": "projects.md"
+    },
+    {
+      "id": "outreach-donna-1222",
+      "q": "Go Getter held Donna's follow-up DM without saying why: skip her for a week, or send it as written?",
+      "why": "Her row stays open until you pick.",
       "kind": "ab",
       "options": [
         {
-          "key": "move",
-          "label": "Move to the shared footer"
+          "key": "skip",
+          "label": "Skip her a week"
         },
         {
-          "key": "keep",
-          "label": "Keep his current footer"
+          "key": "send",
+          "label": "Send as written"
         }
       ],
       "rec": {
-        "key": "move",
-        "why": "One footer means future changes get made once."
+        "key": "skip",
+        "why": "It matches what you chose for Susan and Kevin."
       },
       "owner": "Claude",
-      "file_to": "handoffs/2026-11-14-one-header-one-footer.md"
+      "file_to": "Outreach Sheet (Simple Daily)"
     },
     {
-      "id": "homepage-audit-prompts",
-      "q": "Add the homepage audit's 4 search questions to the weekly AI tracking?",
-      "why": "Each added question uses tracking credits.",
-      "kind": "yesno",
+      "id": "fsbo-first-10-homes",
+      "q": "Who should pick the first 10 for-sale-by-owner homes for the packet drop?",
+      "why": "The packet is ready to print, and no one owns the list yet.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "scout",
+          "label": "Scout builds the list"
+        },
+        {
+          "key": "ryan",
+          "label": "I'll pick them"
+        }
+      ],
       "rec": {
-        "key": "no",
-        "why": "The 30 questions tracked now already show the trend."
+        "key": "scout",
+        "why": "It's research, and you keep the final okay on the homes."
       },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-11-07-website-health-fixes.md"
+      "owner": "Scout",
+      "file_to": "Bot Job Queue Q-112"
     }
   ]
 }

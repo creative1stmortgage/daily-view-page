@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:44:49Z",
+  "updated": "2026-12-23T11:16:42Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,9 +60,9 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-22T11:16:16Z",
+      "last_proof": "2026-12-23T11:16:42Z",
       "status": "working",
-      "task": "Tuesday's brief ran at 6 AM: no new answers to file, 5 questions on the Daily View.",
+      "task": "Wednesday's brief ran at 6 AM: 6 answers filed, 4 questions on the Daily View.",
       "needs_you": "",
       "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
@@ -97,12 +97,12 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-22T11:16:16Z",
+      "last_proof": "2026-12-23T11:16:42Z",
       "status": "working",
-      "task": "Tuesday's ops check: nothing new needs Ryan. 2027 license renewals are all filed.",
+      "task": "Wednesday's ops check: 2 items, both waiting on Zac.",
       "needs_you": "",
-      "waiting_on": "Zac: the lender audit blanks.",
-      "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, due 12/23).",
+      "waiting_on": "Zac: his checklists and the lender audit blanks.",
+      "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, due today; needs a live chat to send).",
       "skills": [
         "nack",
         "admin-worker",
@@ -130,9 +130,9 @@
       },
       "last_proof": "2026-12-14T20:49:25Z",
       "status": "missed",
-      "task": "No file from Monday's 12/21 run.",
+      "task": "Monday's 12/21 run skipped at Ryan's word.",
       "needs_you": "",
-      "next": "Next Monday, or run it by hand.",
+      "next": "Next Monday, 12/28.",
       "skills": [
         "constraint-bot"
       ],
@@ -179,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-22T11:16:16Z",
+      "last_proof": "2026-12-23T11:16:42Z",
       "status": "working",
-      "task": "Tuesday's run: 5 pre-approved files past 14 days since a call; no unanswered messages.",
+      "task": "Wednesday's run: 5 pre-approved files past 14 days since a call; no unanswered messages.",
       "needs_you": "",
-      "next": "Wednesday's run with the 6 AM brief.",
+      "next": "Thursday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -217,11 +217,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-22T08:36:50Z",
+      "last_proof": "2026-12-22T19:38:00Z",
       "status": "working",
-      "task": "Open queue jobs: Natalie's reels (Q-033), agent posts (Q-104), next Shorts batch (Q-046), homepage fixes (Q-074).",
+      "task": "Open queue jobs: next Shorts batch (Q-046), the Sentinel lender list (Q-130), the callback thank-you message (Q-131).",
       "needs_you": "",
-      "next": "Schedule the agent posts once their images are in GHL.",
+      "next": "Restart the workflow match for Jason's side (Q-132, needs a live chat).",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -245,11 +245,11 @@
       "runs_on": "ChatGPT",
       "schedule": "Overnight and on request",
       "sched": null,
-      "last_proof": "2026-12-22T02:22:10Z",
+      "last_proof": "2026-12-22T15:24:00Z",
       "status": "working",
       "task": "Q-100: finish and schedule the three Dec 14 buyer posts. Q-002 playbook waits on Zac's SOPs.",
       "needs_you": "",
-      "next": "Schedule Q-100, due today.",
+      "next": "Schedule Q-100, which was due 12/22.",
       "skills": [
         "social-posts"
       ],
@@ -281,9 +281,9 @@
       },
       "last_proof": "2026-12-22T15:22:01Z",
       "status": "working",
-      "task": "Sent 19 DMs Monday. Today's list has 22.",
+      "task": "Sent 16 DMs Tuesday. Today's list has 22, 4 of them on hold.",
       "needs_you": "",
-      "next": "Tuesday 9:00 AM.",
+      "next": "Wednesday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -302,9 +302,9 @@
       "runs_on": "Codex",
       "schedule": "On request",
       "sched": null,
-      "last_proof": "2026-12-19T21:20:46Z",
+      "last_proof": "2026-12-22T22:41:00Z",
       "status": "working",
-      "task": "Two compliance screenings are waiting: Q-113 and Q-115.",
+      "task": "One compliance screening is waiting: Q-113.",
       "needs_you": "",
       "next": "Run the Q-113 screening.",
       "skills": [
@@ -378,13 +378,6 @@
       "owner": "Claude",
       "due": "",
       "status": "Parked"
-    },
-    {
-      "id": "Q-009",
-      "job": "VA renovation article",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
     },
     {
       "id": "Q-015",
@@ -517,7 +510,7 @@
       "job": "For-sale-by-owner pages: build the GHL side",
       "owner": "Claude",
       "due": "",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-112",
@@ -569,31 +562,101 @@
       "status": "Done"
     },
     {
+      "id": "Q-119",
+      "job": "Review the for-sale-by-owner packet",
+      "owner": "Claude",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-120",
+      "job": "Second screening for the printed seller guide",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-121",
+      "job": "Rescreen the for-sale-by-owner fixes",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-122",
+      "job": "For-sale-by-owner messages: final fixes",
+      "owner": "Claude",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-123",
+      "job": "For-sale-by-owner pages: final screening",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
       "id": "Q-124",
       "job": "For-sale-by-owner pages: finish the full test",
       "owner": "Claude",
       "due": "2026-12-22",
-      "status": "Needs Ryan"
+      "status": "Done"
     },
     {
       "id": "Q-125",
       "job": "Update Amber's status on the outreach list",
       "owner": "Claude",
       "due": "2026-12-23",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-126",
       "job": "Make Scout's 9 website article updates, each after its checks",
       "owner": "Claude",
       "due": "2026-12-24",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-127",
       "job": "Find why the Sentinel refresh shows as missed, and fix it",
       "owner": "Claude",
       "due": "2026-12-24",
+      "status": "Done"
+    },
+    {
+      "id": "Q-128",
+      "job": "Screen the last for-sale-by-owner wording",
+      "owner": "Codex",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-130",
+      "job": "Take a city name off the Sentinel lender list",
+      "owner": "Claude",
+      "due": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "Q-131",
+      "job": "Match the callback form's thank-you message to its text message",
+      "owner": "Claude",
+      "due": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "Q-132",
+      "job": "Restart matching Jason's workflows to Ryan's",
+      "owner": "Claude",
+      "due": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "Q-133",
+      "job": "Match Zac's website to his Google page",
+      "owner": "Claude",
+      "due": "2026-12-28",
       "status": "New"
     }
   ]
