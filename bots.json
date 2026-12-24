@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:07:03Z",
+  "updated": "2026-12-24T18:06:13Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -279,7 +279,7 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-23T14:57:18Z",
+      "last_proof": "2026-12-24T17:53:56Z",
       "status": "working",
       "task": "Sent 18 DMs Wednesday. Today's list has 22, 4 of them on hold.",
       "needs_you": "",
