@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:06:15Z",
+  "updated": "2026-12-24T11:15:39Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,9 +60,9 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-23T11:16:42Z",
+      "last_proof": "2026-12-24T11:15:39Z",
       "status": "working",
-      "task": "Wednesday's brief ran at 6 AM: 6 answers filed, 4 questions on the Daily View.",
+      "task": "Thursday's brief ran at 6 AM: no new answers to file, 5 questions on the Daily View.",
       "needs_you": "",
       "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
@@ -97,12 +97,12 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-23T11:16:42Z",
+      "last_proof": "2026-12-24T11:15:39Z",
       "status": "working",
-      "task": "Wednesday's ops check: 2 items, both waiting on Zac.",
+      "task": "Thursday's ops check: nothing new. Two items from Wednesday still wait on Zac.",
       "needs_you": "",
       "waiting_on": "Zac: his checklists and the lender audit blanks.",
-      "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, due today; needs a live chat to send).",
+      "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, was due 12/23; needs a live chat to send).",
       "skills": [
         "nack",
         "admin-worker",
@@ -179,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-23T11:16:42Z",
+      "last_proof": "2026-12-24T11:15:39Z",
       "status": "working",
-      "task": "Wednesday's run: 5 pre-approved files past 14 days since a call; no unanswered messages.",
+      "task": "Thursday's run: 4 pre-approved files past 14 days since a call, down from 5; no unanswered messages.",
       "needs_you": "",
-      "next": "Thursday's run with the 6 AM brief.",
+      "next": "Friday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -217,9 +217,9 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-22T19:38:00Z",
+      "last_proof": "2026-12-23T14:39:00Z",
       "status": "working",
-      "task": "Open queue jobs: next Shorts batch (Q-046), the Sentinel lender list (Q-130), the callback thank-you message (Q-131).",
+      "task": "Open queue jobs: next Shorts batch (Q-046) and the recheck for held articles (Q-015, needs a live chat).",
       "needs_you": "",
       "next": "Restart the workflow match for Jason's side (Q-132, needs a live chat).",
       "skills": [
@@ -281,9 +281,9 @@
       },
       "last_proof": "2026-12-23T14:57:18Z",
       "status": "working",
-      "task": "Sent 16 DMs Tuesday. Today's list has 22, 4 of them on hold.",
+      "task": "Sent 18 DMs Wednesday. Today's list has 22, 4 of them on hold.",
       "needs_you": "",
-      "next": "Wednesday 9:00 AM.",
+      "next": "Thursday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -394,20 +394,6 @@
       "status": "New"
     },
     {
-      "id": "Q-030",
-      "job": "Make reels from Jason's and Zac's voiceovers",
-      "owner": "Claude",
-      "due": "2026-12-16",
-      "status": "Done"
-    },
-    {
-      "id": "Q-033",
-      "job": "Make reels from Natalie's Spanish voiceovers",
-      "owner": "Claude",
-      "due": "2026-12-16",
-      "status": "Done"
-    },
-    {
       "id": "Q-046",
       "job": "Schedule the next batch of Shorts",
       "owner": "Claude",
@@ -422,25 +408,11 @@
       "status": "New"
     },
     {
-      "id": "Q-074",
-      "job": "Homepage quick fixes: meta description and NMLS link",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
       "id": "Q-100",
       "job": "Finish and schedule the three Dec 14 buyer posts",
       "owner": "Scout",
       "due": "2026-12-22",
       "status": "Claimed"
-    },
-    {
-      "id": "Q-101",
-      "job": "Close Amanda's row on the outreach list",
-      "owner": "Claude",
-      "due": "2026-12-23",
-      "status": "Done"
     },
     {
       "id": "Q-102",
@@ -455,62 +427,6 @@
       "owner": "Nack",
       "due": "2026-12-23",
       "status": "New"
-    },
-    {
-      "id": "Q-104",
-      "job": "Schedule the approved Dec 21 social posts",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-105",
-      "job": "Business idea challenge: ChatGPT's entry",
-      "owner": "Scout",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-106",
-      "job": "Business idea challenge: Claude's entry",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-107",
-      "job": "Business idea challenge: Muse's entry",
-      "owner": "Go Getter",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-108",
-      "job": "Business idea challenge: ChatGPT's vote",
-      "owner": "Scout",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-109",
-      "job": "Business idea challenge: Muse's vote",
-      "owner": "Go Getter",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-110",
-      "job": "Business idea challenge: Claude's vote",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-111",
-      "job": "For-sale-by-owner pages: build the GHL side",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
     },
     {
       "id": "Q-112",
@@ -534,116 +450,18 @@
       "status": "Doing"
     },
     {
-      "id": "Q-115",
-      "job": "Second screening for the for-sale-by-owner pages",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-116",
-      "job": "Put up the first STUCK post for agents",
-      "owner": "Ryan",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-117",
-      "job": "Update two website guides before their January dates",
-      "owner": "Claude",
-      "due": "2026-12-30",
-      "status": "Done"
-    },
-    {
-      "id": "Q-118",
-      "job": "Skip two Realtor follow-up DMs for a week",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-119",
-      "job": "Review the for-sale-by-owner packet",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-120",
-      "job": "Second screening for the printed seller guide",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-121",
-      "job": "Rescreen the for-sale-by-owner fixes",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-122",
-      "job": "For-sale-by-owner messages: final fixes",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-123",
-      "job": "For-sale-by-owner pages: final screening",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
-      "id": "Q-124",
-      "job": "For-sale-by-owner pages: finish the full test",
-      "owner": "Claude",
-      "due": "2026-12-22",
-      "status": "Done"
-    },
-    {
-      "id": "Q-125",
-      "job": "Update Amber's status on the outreach list",
-      "owner": "Claude",
-      "due": "2026-12-23",
-      "status": "Done"
-    },
-    {
-      "id": "Q-126",
-      "job": "Make Scout's 9 website article updates, each after its checks",
-      "owner": "Claude",
-      "due": "2026-12-24",
-      "status": "Done"
-    },
-    {
-      "id": "Q-127",
-      "job": "Find why the Sentinel refresh shows as missed, and fix it",
-      "owner": "Claude",
-      "due": "2026-12-24",
-      "status": "Done"
-    },
-    {
-      "id": "Q-128",
-      "job": "Screen the last for-sale-by-owner wording",
-      "owner": "Codex",
-      "due": "",
-      "status": "Done"
-    },
-    {
       "id": "Q-130",
-      "job": "Take a city name off the Sentinel lender list",
+      "job": "Take the city off the Sentinel lender list",
       "owner": "Claude",
       "due": "2026-12-28",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-131",
-      "job": "Match the callback form's thank-you message to its text message",
+      "job": "Match the callback form's thank-you message to its text",
       "owner": "Claude",
       "due": "2026-12-28",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-132",
@@ -657,7 +475,7 @@
       "job": "Match Zac's website to his Google page",
       "owner": "Claude",
       "due": "2026-12-28",
-      "status": "New"
+      "status": "Needs Ryan"
     }
   ]
 }
