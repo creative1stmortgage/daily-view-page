@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:15:39Z",
+  "updated": "2026-12-24T15:07:03Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -430,10 +430,10 @@
     },
     {
       "id": "Q-112",
-      "job": "For-sale-by-owner packet: revise it and pick the first 10 homes",
-      "owner": "",
-      "due": "",
-      "status": "New"
+      "job": "Build the list of the first 10 for-sale-by-owner homes",
+      "owner": "Scout",
+      "due": "2026-12-29",
+      "status": "Claimed"
     },
     {
       "id": "Q-113",
@@ -476,6 +476,13 @@
       "owner": "Claude",
       "due": "2026-12-28",
       "status": "Needs Ryan"
+    },
+    {
+      "id": "Q-134",
+      "job": "Build the January 5 webinar sign-up",
+      "owner": "Claude",
+      "due": "2026-12-29",
+      "status": "New"
     }
   ]
 }
