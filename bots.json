@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:06:13Z",
+  "updated": "2026-12-25T11:14:23Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,9 +60,9 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-24T11:15:39Z",
+      "last_proof": "2026-12-25T11:14:23Z",
       "status": "working",
-      "task": "Thursday's brief ran at 6 AM: no new answers to file, 5 questions on the Daily View.",
+      "task": "Friday's brief ran at 6 AM: 1 new answer filed, 2 questions on the Daily View.",
       "needs_you": "",
       "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
@@ -97,9 +97,9 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-24T11:15:39Z",
+      "last_proof": "2026-12-25T11:14:23Z",
       "status": "working",
-      "task": "Thursday's ops check: nothing new. Two items from Wednesday still wait on Zac.",
+      "task": "Friday's ops check: nothing new. Two items from Wednesday still wait on Zac.",
       "needs_you": "",
       "waiting_on": "Zac: his checklists and the lender audit blanks.",
       "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, was due 12/23; needs a live chat to send).",
@@ -179,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-24T11:15:39Z",
+      "last_proof": "2026-12-25T11:14:23Z",
       "status": "working",
-      "task": "Thursday's run: 4 pre-approved files past 14 days since a call, down from 5; no unanswered messages.",
+      "task": "Friday's run: 5 pre-approved files past 14 days since a call, up from 4; no unanswered messages.",
       "needs_you": "",
-      "next": "Friday's run with the 6 AM brief.",
+      "next": "Saturday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -217,11 +217,11 @@
       "runs_on": "Claude Duet, cloud and laptop",
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
-      "last_proof": "2026-12-23T14:39:00Z",
-      "status": "working",
+      "last_proof": "2026-12-24T15:34:00Z",
+      "status": "needs_you",
       "task": "Open queue jobs: next Shorts batch (Q-046) and the recheck for held articles (Q-015, needs a live chat).",
-      "needs_you": "",
-      "next": "Restart the workflow match for Jason's side (Q-132, needs a live chat).",
+      "needs_you": "Open a Claude chat with the browser pane showing and GHL signed in, and say \"finish Q-133\" (Zac's website update).",
+      "next": "Build the January 5 webinar sign-up (Q-134) once the streaming platform is picked on the Daily View.",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -281,9 +281,9 @@
       },
       "last_proof": "2026-12-24T17:53:56Z",
       "status": "working",
-      "task": "Sent 18 DMs Wednesday. Today's list has 22, 4 of them on hold.",
+      "task": "13 DMs confirmed sent Thursday, 4 to double-check. Today's list has 22, 3 of them on hold.",
       "needs_you": "",
-      "next": "Thursday 9:00 AM.",
+      "next": "Friday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -450,20 +450,6 @@
       "status": "Doing"
     },
     {
-      "id": "Q-130",
-      "job": "Take the city off the Sentinel lender list",
-      "owner": "Claude",
-      "due": "2026-12-28",
-      "status": "Done"
-    },
-    {
-      "id": "Q-131",
-      "job": "Match the callback form's thank-you message to its text",
-      "owner": "Claude",
-      "due": "2026-12-28",
-      "status": "Done"
-    },
-    {
       "id": "Q-132",
       "job": "Restart matching Jason's workflows to Ryan's",
       "owner": "Claude",
@@ -482,7 +468,7 @@
       "job": "Build the January 5 webinar sign-up",
       "owner": "Claude",
       "due": "2026-12-29",
-      "status": "New"
+      "status": "Needs Ryan"
     }
   ]
 }

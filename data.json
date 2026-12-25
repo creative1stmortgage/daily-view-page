@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T11:15:39Z",
+  "updated": "2026-12-25T11:14:23Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/24. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/25. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
   },
   "panel": {
     "date": "2026-12-08",
@@ -24,7 +24,7 @@
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-24"
+    "asof": "2026-12-25"
   },
   "top3": [
     {
@@ -38,9 +38,9 @@
   ],
   "events": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "",
-      "title": "Office closed Thursday and Friday (12/24 and 12/25), no phone block",
+      "title": "Office closed today, no phone block",
       "key": true
     },
     {
@@ -92,7 +92,7 @@
       "due": "2026-12-24"
     },
     {
-      "text": "4 pre-approved files with no call logged in 14+ days",
+      "text": "5 pre-approved files with no call logged in 14+ days",
       "where": "GHL smart list",
       "due": ""
     },
@@ -127,11 +127,11 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 4 files past 14 days since a logged call, down from 5 (Deal Bot, 12/24)."
+      "text": "Pre-approved buyer calls: 5 files past 14 days since a logged call, up from 4 (Deal Bot, 12/25)."
     },
     {
       "level": "warn",
-      "text": "January 5 webinar: the sign-up link isn't built yet, so its DMs are on hold."
+      "text": "January 5 webinar: the page and emails are drafted; the build needs a streaming platform, so its DMs are on hold."
     },
     {
       "level": "warn",
@@ -143,7 +143,7 @@
     },
     {
       "level": "ok",
-      "text": "Daily outreach: 18 DMs went out Wednesday; today's list has 22, 4 of them on hold."
+      "text": "Daily outreach: 13 DMs confirmed sent Thursday; today's list has 22, 3 of them on hold."
     }
   ],
   "tasks": [
@@ -426,32 +426,7 @@
       ]
     }
   ],
-  "appointments": [
-    {
-      "date": "2026-12-24",
-      "sort": "09:30",
-      "time": "9:30 am",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-24",
-      "sort": "10:00",
-      "time": "10:00 am",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-24",
-      "sort": "16:30",
-      "time": "4:30 pm - 5:30 pm",
-      "title": "Family"
-    },
-    {
-      "date": "2026-12-24",
-      "sort": "20:00",
-      "time": "8:00 pm - 9:00 pm",
-      "title": "Family"
-    }
-  ],
+  "appointments": [],
   "callFocus": [
     {
       "day": "Mon",
@@ -499,84 +474,24 @@
   ],
   "mine": [
     {
-      "id": "jan5-webinar-signup",
-      "q": "Should Claude build the January 5 webinar sign-up now, set up like December's?",
-      "why": "It's 12 days out, and the webinar DMs are on hold until the link exists.",
-      "kind": "yesno",
+      "id": "jan5-webinar-platform",
+      "q": "Where will the January 5 webinar stream, now that StreamYard is retired?",
+      "why": "The sign-up page and emails are drafted, but they need the watch link before Claude can build them.",
+      "kind": "text",
       "rec": {
-        "key": "yes",
-        "why": "Three DMs are already waiting on it, and people need time to register."
+        "key": "Zoom",
+        "why": "You already use it for calls. Add the watch link if you have one."
       },
       "owner": "Claude",
-      "file_to": "projects.md"
+      "file_to": "projects.md; Bot Job Queue Q-134"
     },
     {
-      "id": "outreach-donna-1224",
-      "q": "Will you handle Donna yourself, or should the generic last follow-up DM go out?",
-      "why": "You two traded messages on 12/17 about working together, so a generic note would read cold.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "self",
-          "label": "I'll handle Donna"
-        },
-        {
-          "key": "send",
-          "label": "Send as written"
-        }
-      ],
-      "rec": {
-        "key": "self",
-        "why": "It's a real conversation, and you chose the same for Tiffany and Alex."
-      },
+      "id": "outreach-unconfirmed-1224",
+      "q": "Four of Thursday's DMs timed out: which ones show as sent when you open the chat (Beismery, Lori, Taimaris on Facebook; Kimberly on Instagram)?",
+      "why": "Go Getter couldn't confirm them, and sending again could double-message someone. Name the ones that sent, or say \"none\".",
+      "kind": "text",
       "owner": "Claude",
       "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
-      "id": "fsbo-first-10-homes",
-      "q": "Who should pick the first 10 for-sale-by-owner homes for the packet drop?",
-      "why": "The packet is ready to print, and no one owns the list yet.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "scout",
-          "label": "Scout builds the list"
-        },
-        {
-          "key": "ryan",
-          "label": "I'll pick them"
-        }
-      ],
-      "rec": {
-        "key": "scout",
-        "why": "It's research, and you keep the final okay on the homes."
-      },
-      "owner": "Scout",
-      "file_to": "Bot Job Queue Q-112"
-    },
-    {
-      "id": "playbook-postclose-thursday",
-      "q": "Okay to change the playbook to say the post-closing call is on the Thursday of the week after funding, never the same week?",
-      "why": "The playbook says \"the Thursday after funding,\" which can be read as the same week.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "It's what you said when the funded videos came up; the playbook only changes with your okay."
-      },
-      "owner": "Claude",
-      "file_to": "loan-operations-playbook.md"
-    },
-    {
-      "id": "brain-leftover-files",
-      "q": "Okay to delete the leftover files on the 12/24 cleanup list (empty folders, duplicate notes and old test files)?",
-      "why": "Nothing uses them, and the duplicates make some links open the wrong file.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "Each one is empty, a copy, or left over from testing. Claude shows you the exact list first."
-      },
-      "owner": "Claude",
-      "file_to": "handoffs/2026-12-24-orphan-report.md"
     }
   ]
 }
