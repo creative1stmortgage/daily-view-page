@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:12:32Z",
+  "updated": "2026-12-26T21:07:07Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -279,7 +279,7 @@
         "at": "09:00",
         "grace_min": 240
       },
-      "last_proof": "2026-12-24T17:53:56Z",
+      "last_proof": "2026-12-24T18:22:13Z",
       "status": "working",
       "task": "Today's list has 23 DMs, 3 of them on hold. Also has one book review to write (Q-139).",
       "needs_you": "",
@@ -510,7 +510,7 @@
       "job": "Rerun the screening on the January webinar sign-up",
       "owner": "Claude",
       "due": "2026-12-26",
-      "status": "New"
+      "status": "Done"
     }
   ]
 }
