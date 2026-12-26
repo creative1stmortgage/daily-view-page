@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T11:14:23Z",
+  "updated": "2026-12-26T11:12:32Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/25. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/26. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
   },
   "panel": {
     "date": "2026-12-08",
@@ -24,7 +24,7 @@
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-25"
+    "asof": "2026-12-26"
   },
   "top3": [
     {
@@ -38,15 +38,20 @@
   ],
   "events": [
     {
-      "date": "2026-12-25",
-      "time": "",
-      "title": "Office closed today, no phone block",
-      "key": true
-    },
-    {
       "date": "2026-12-26",
       "time": "",
       "title": "Website 30-day test: day 7 check"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "1:30 PM",
+      "title": "Buyer story reel planned to post"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "",
+      "title": "Office reopens; phone block 9 AM to noon",
+      "key": true
     },
     {
       "date": "2026-12-28",
@@ -72,6 +77,11 @@
       "date": "2027-01-02",
       "time": "",
       "title": "Website 30-day test: day 14 check"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "1:30 PM",
+      "title": "Realtor reel for the webinar (planned, waits on the sign-up page)"
     },
     {
       "date": "2027-01-05",
@@ -127,11 +137,11 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 5 files past 14 days since a logged call, up from 4 (Deal Bot, 12/25)."
+      "text": "Pre-approved buyer calls: 5 files past 14 days since a logged call, same as Friday (Deal Bot, 12/26)."
     },
     {
       "level": "warn",
-      "text": "January 5 webinar: the page and emails are drafted; the build needs a streaming platform, so its DMs are on hold."
+      "text": "January 5 webinar: it will stream inside the Agent Accelerator. The sign-up text gets its second screening today; its DMs stay on hold until the page is live."
     },
     {
       "level": "warn",
@@ -143,7 +153,7 @@
     },
     {
       "level": "ok",
-      "text": "Daily outreach: 13 DMs confirmed sent Thursday; today's list has 22, 3 of them on hold."
+      "text": "Daily outreach: Friday's list rolled over the holiday. Today's list has 23, 3 of them on hold."
     }
   ],
   "tasks": [
@@ -222,6 +232,13 @@
       "due": "2026-12-27",
       "ids": [
         "O9Zs5AgC7szvtbaq0pPv"
+      ]
+    },
+    {
+      "title": "Welcome call: test sign-up from the webinar build (not a real member)",
+      "due": "2026-12-25",
+      "ids": [
+        "cqBsmHnto6m5Zu9Mu18W"
       ]
     },
     {
@@ -426,7 +443,14 @@
       ]
     }
   ],
-  "appointments": [],
+  "appointments": [
+    {
+      "date": "2026-12-27",
+      "sort": "16:00",
+      "time": "4:00 pm - 5:00 pm",
+      "title": "Family"
+    }
+  ],
   "callFocus": [
     {
       "day": "Mon",
@@ -474,24 +498,46 @@
   ],
   "mine": [
     {
-      "id": "jan5-webinar-platform",
-      "q": "Where will the January 5 webinar stream, now that StreamYard is retired?",
-      "why": "The sign-up page and emails are drafted, but they need the watch link before Claude can build them.",
-      "kind": "text",
-      "rec": {
-        "key": "Zoom",
-        "why": "You already use it for calls. Add the watch link if you have one."
-      },
-      "owner": "Claude",
-      "file_to": "projects.md; Bot Job Queue Q-134"
-    },
-    {
       "id": "outreach-unconfirmed-1224",
       "q": "Four of Thursday's DMs timed out: which ones show as sent when you open the chat (Beismery, Lori, Taimaris on Facebook; Kimberly on Instagram)?",
       "why": "Go Getter couldn't confirm them, and sending again could double-message someone. Name the ones that sent, or say \"none\".",
       "kind": "text",
       "owner": "Claude",
       "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "buyer-reels-fix-1226",
+      "q": "How should the four flagged buyer reels (insurance, condos, bank vs. broker, DSCR) be fixed?",
+      "why": "The second screening asked for wording changes to lines you speak, so none of the four can be scheduled yet.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "A",
+          "label": "Claude drafts new lines"
+        },
+        {
+          "key": "B",
+          "label": "Trim the lines out"
+        }
+      ],
+      "rec": {
+        "key": "A",
+        "why": "New lines keep each reel complete, and you can record all four in one sitting."
+      },
+      "owner": "Claude",
+      "file_to": "ads/2026/2026-12-25-reel-dm-none-multi-ryan-buyer-reels-v1/review.md"
+    },
+    {
+      "id": "shorts-next-batch-1226",
+      "q": "Should Claude schedule the next batch of Shorts?",
+      "why": "The last scheduled batch ended 12/18, and the job has no go-ahead from you.",
+      "kind": "yesno",
+      "rec": {
+        "key": "yes",
+        "why": "It keeps the channel posting, and new Shorts still go through your usual approvals."
+      },
+      "owner": "Claude",
+      "file_to": "Bot Job Queue Q-046"
     }
   ]
 }
