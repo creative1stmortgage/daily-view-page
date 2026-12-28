@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:14:33Z",
+  "updated": "2026-12-28T14:35:12Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
@@ -538,53 +538,9 @@
   ],
   "mine": [
     {
-      "id": "jan5-webinar-promo-1228",
-      "q": "Okay the two remaining webinar emails (Sat 1/2 and Mon 1/4) and the three webinar posts as drafted?",
-      "why": "The first post is planned for Tuesday 12/29 at 11 AM, and only the first email is approved.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "They reuse the December set, and you still see the updated Instagram graphic before it goes out."
-      },
-      "owner": "Claude",
-      "file_to": "ads/2026/2026-12-27-email-social-webinar-none-fl-ai-search-jan5-promo-v1/review.md"
-    },
-    {
-      "id": "constraint-post-1228",
-      "q": "Okay to post this week's Constraint Bot finding to The Core Four?",
-      "why": "The draft is ready and asks for replies by Friday.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "It matches the calls you already planned for this week."
-      },
-      "owner": "Constraint Bot",
-      "file_to": "bots/outbox/2026-12-28-constraint.md"
-    },
-    {
-      "id": "webinar-dms-release-1228",
-      "q": "Release the three held webinar DMs (Troy, Chandler, Kerryn) and use the webinar message again through January 5?",
-      "why": "They were waiting on the sign-up page, which has been live since 12/26.",
-      "kind": "yesno",
-      "rec": {
-        "key": "yes",
-        "why": "The page is tested, and the webinar is eight days away."
-      },
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily) and skills/daily-outreach.md"
-    },
-    {
-      "id": "outreach-unconfirmed-1224",
-      "q": "Four DMs from Thursday 12/24 timed out: which ones show as sent when you open the chat (Beismery, Lori, Taimaris on Facebook; Kimberly on Instagram)?",
-      "why": "Go Getter couldn't confirm them, and sending again could double-message someone. Name the ones that sent, or say \"none\".",
-      "kind": "text",
-      "owner": "Claude",
-      "file_to": "Outreach Sheet (Simple Daily)"
-    },
-    {
       "id": "fha-condo-approval-1228",
-      "q": "Do we do FHA single-unit condo approvals, and what is your take on them?",
-      "why": "This week's website update answers whether an FHA loan works for a St. Petersburg condo, and it needs your answer first. Say yes or no, then two or three sentences on when it is worth trying.",
+      "q": "What's your take on FHA single-unit condo approvals: what usually stops one in St. Petersburg, and when is it worth trying?",
+      "why": "You said yes, we do them. Two or three sentences in your words finish this week's website update.",
       "kind": "text",
       "owner": "Claude",
       "file_to": "handoffs/2026-11-08-authority-engine-repair.md"
