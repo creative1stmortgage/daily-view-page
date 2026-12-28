@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:14:33Z",
+  "updated": "2026-12-28T15:02:04Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -129,9 +129,9 @@
         "grace_min": 120
       },
       "last_proof": "2026-12-28T13:13:21Z",
-      "status": "needs_you",
+      "status": "waiting",
       "task": "This week's finding is drafted.",
-      "needs_you": "Answer question 2 on the Daily View.",
+      "needs_you": "",
       "next": "Next Monday, 1/4.",
       "skills": [
         "constraint-bot"
@@ -140,7 +140,7 @@
         "GHL",
         "Teams"
       ],
-      "waiting_on": null
+      "waiting_on": "The team: replies to this week's post, due Friday 1/1."
     },
     {
       "id": "strategist",
