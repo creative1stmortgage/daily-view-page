@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T14:35:12Z",
+  "updated": "2026-12-29T11:15:41Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/28. 3 for Ryan so far (2 test contacts left out; 2 other December leads went to other loan officers)."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/29. 3 for Ryan; 2 other December leads went to other loan officers."
   },
   "panel": {
     "date": "2026-12-08",
@@ -18,41 +18,45 @@
   "sentinel": {
     "named": 32,
     "answers": 90,
-    "asof": "2026-12-21",
+    "asof": "2026-12-28",
     "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
   },
   "reviews": {
     "count": 139,
     "target": 150,
-    "asof": "2026-12-28"
+    "asof": "2026-12-29"
   },
   "top3": [
     {
-      "title": "Close the loans already in the pipeline",
-      "next": "Your new-year check-in calls to every pre-approved buyer this week; the 7 weekly call tasks have been due since Wed 12/23."
+      "title": "Start new loan conversations",
+      "next": "Finish the pre-approved buyer calls, then the revival list, then past clients. Goal: 3 new leads by Mon 1/4."
     },
     {
       "title": "Turn Realtor contact into appointments",
-      "next": "Follow up with Kate and Tracy, and rebook Howard. Goal: 2 Realtor appointments set."
+      "next": "Start with Kate, Tracy and Howard, then agents who replied to DMs. Goal: 2 Realtor 1-on-1s on the calendar by Mon 1/4."
     }
   ],
   "events": [
     {
-      "date": "2026-12-28",
-      "time": "",
-      "title": "Office reopens; phone block 9 AM to noon",
-      "key": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "1:30 PM",
-      "title": "Natalie's second Spanish buyer reel posts"
+      "date": "2026-12-29",
+      "time": "9:00 AM",
+      "title": "Stale-listing email 3 starts going out to the first 12 agents"
     },
     {
       "date": "2026-12-29",
       "time": "10:00 AM",
       "title": "January 5 webinar invite email goes to agents",
       "key": true
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:00 AM",
+      "title": "Webinar post 1 goes up"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:00 PM",
+      "title": "YouTube Short posts"
     },
     {
       "date": "2026-12-29",
@@ -66,8 +70,24 @@
     },
     {
       "date": "2026-12-30",
+      "time": "12:00 PM",
+      "title": "YouTube Short posts"
+    },
+    {
+      "date": "2026-12-30",
       "time": "1:30 PM",
       "title": "Natalie's fourth Spanish buyer reel posts"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "",
+      "title": "Team target: all 10 open files called",
+      "key": true
+    },
+    {
+      "date": "2027-01-01",
+      "time": "",
+      "title": "Team replies to the Constraint Bot post are due"
     },
     {
       "date": "2027-01-01",
@@ -81,8 +101,33 @@
     },
     {
       "date": "2027-01-02",
+      "time": "10:00 AM",
+      "title": "Webinar email 2 goes to agents"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:00 AM",
+      "title": "Webinar post 2 goes up"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:00 PM",
+      "title": "YouTube Short posts"
+    },
+    {
+      "date": "2027-01-02",
       "time": "1:30 PM",
       "title": "Realtor reel for the webinar posts"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "11:00 AM",
+      "title": "Webinar post 3 goes up"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "1:00 PM",
+      "title": "Webinar last-call email goes to agents who have not signed up"
     },
     {
       "date": "2027-01-04",
@@ -106,17 +151,17 @@
       "title": "Your bank vs. broker reel posts"
     },
     {
+      "date": "2027-01-08",
+      "time": "1:30 PM",
+      "title": "You correct the scripts for the Jan 15 recording day"
+    },
+    {
       "date": "2027-01-11",
       "time": "1:30 PM",
       "title": "Your DSCR reel posts"
     }
   ],
   "leadsAttention": [
-    {
-      "text": "7 weekly pre-approval check-in calls",
-      "where": "GHL tasks",
-      "due": "2026-12-23"
-    },
     {
       "text": "1 pre-approval 90-day check-in",
       "where": "GHL task",
@@ -125,6 +170,11 @@
     {
       "text": "5 pre-approved files with no call logged in 14+ days",
       "where": "GHL smart list",
+      "due": ""
+    },
+    {
+      "text": "9 open files need their next task set",
+      "where": "GHL",
       "due": ""
     },
     {
@@ -158,23 +208,23 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: 5 files past 14 days since a logged call, same as Saturday (Deal Bot, 12/28). Your calls are planned for this week."
+      "text": "Pre-approved buyer calls: the 7 weekly call tasks were marked complete, but 5 files still show no call logged in 14+ days (Deal Bot, 12/29)."
     },
     {
       "level": "warn",
-      "text": "Daily outreach: 25 DMs are ready, 3 of them on hold. No Go Getter DM report came in for Friday or Saturday."
+      "text": "This week's nine social posts wait on artwork approval; the buyer posts also need their compliance check."
     },
     {
       "level": "warn",
-      "text": "Buyer group 30-day test: on hold until its page is ready."
+      "text": "Buyer group 30-day test: on hold."
     },
     {
       "level": "ok",
-      "text": "January 5 webinar: the sign-up is live and tested, and the first invite email is scheduled for Tuesday."
+      "text": "Daily outreach: Monday's run sent 22 DMs, and today's list is ready with 20 new ones."
     },
     {
       "level": "ok",
-      "text": "Stale-listing emails: the 3-email workflow is live."
+      "text": "January 5 webinar: sign-up is live, and all emails and posts are scheduled."
     }
   ],
   "tasks": [
@@ -263,31 +313,10 @@
       ]
     },
     {
-      "title": "Welcome call: test sign-up from the webinar build (not a real member)",
-      "due": "2026-12-25",
-      "ids": [
-        "cqBsmHnto6m5Zu9Mu18W"
-      ]
-    },
-    {
       "title": "Pre-approval 90-day check-in (name in GHL)",
       "due": "2026-12-24",
       "ids": [
         "3cAHLQ8t0t4KmILl5eMI"
-      ]
-    },
-    {
-      "title": "7 Wednesday calls: weekly pre-approval check-ins (names in GHL)",
-      "due": "2026-12-23",
-      "n": 7,
-      "ids": [
-        "jHSc97Y9s71gwlcJXKab",
-        "zBcyNOHVQMAgOjOMxwWz",
-        "FrMneTWDIw8tsWx483UB",
-        "J8Rz10yoffRjVejLGTyu",
-        "ML5zjuqS2rQ330rtOJvM",
-        "zyt3hIox9T0Tf249BdIQ",
-        "bhgCil1MlyGHM5nnw0Pj"
       ]
     },
     {
@@ -415,13 +444,6 @@
       ]
     },
     {
-      "title": "Record 4 buyer reels (Reel 3, A, B, C)",
-      "due": "2026-12-14",
-      "ids": [
-        "SkoC1o83FRuQeCM7nKvq"
-      ]
-    },
-    {
       "title": "Welcome call: new Agent Accelerator member (name in GHL)",
       "due": "2026-12-11",
       "ids": [
@@ -443,41 +465,14 @@
       ]
     },
     {
-      "title": "Review 17 GHL workflows from the 11/20 audit",
-      "due": "2026-12-11",
-      "ids": [
-        "t6XyAcImKQpSycTLrZwM"
-      ]
-    },
-    {
-      "title": "Playbook markup with Jason, Natalie and Zac",
-      "due": "2026-12-11",
-      "ids": [
-        "zF49C23MeuPMKh52SwQP"
-      ]
-    },
-    {
       "title": "AEO: answer the 8 interview questions (down payment page)",
       "due": "2026-12-04",
       "ids": [
         "Jra08WwZKnzEy6QcAJv8"
       ]
-    },
-    {
-      "title": "Update the Maxam Mortgage sub-account (for Claude)",
-      "due": "2026-11-23",
-      "ids": [
-        "GaGbThWSyH6n44LGeeb4"
-      ]
     }
   ],
   "appointments": [
-    {
-      "date": "2026-12-28",
-      "sort": "09:00",
-      "time": "9:00 am - 12:00 pm",
-      "title": "Phone block: calls only (no building)"
-    },
     {
       "date": "2026-12-29",
       "sort": "09:00",
@@ -488,6 +483,18 @@
       "date": "2026-12-29",
       "sort": "09:15",
       "time": "9:15 am - 10:15 am",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-30",
+      "sort": "09:00",
+      "time": "9:00 am - 12:00 pm",
+      "title": "Phone block: calls only (no building)"
+    },
+    {
+      "date": "2026-12-30",
+      "sort": "17:30",
+      "time": "5:30 pm - 6:15 pm",
       "title": "Family"
     }
   ],
@@ -517,11 +524,7 @@
   "bots": [
     {
       "bot": "Router",
-      "text": "Stuck 24h: Ask Zac which lenders do Florida condos (Nack, needs a live chat to send)"
-    },
-    {
-      "bot": "Router",
-      "text": "Stuck 24h: Finish and schedule three buyer posts (Scout)"
+      "text": "Stuck 24h: Build the 7-day recheck for held articles (Claude, needs a live chat)"
     },
     {
       "bot": "Router",
@@ -529,14 +532,70 @@
     },
     {
       "bot": "Router",
-      "text": "Stuck 24h: Build the 7-day recheck for held articles (Claude, needs a live chat)"
+      "text": "Stuck 24h: Finish and schedule three buyer posts (Scout)"
     },
     {
-      "bot": "Constraint",
-      "text": "This week's finding is ready for your okay (question 2 above)."
+      "bot": "Router",
+      "text": "Stuck 24h: Second screening for the rest of the STUCK posts (Codex)"
+    },
+    {
+      "bot": "Router",
+      "text": "Stuck 24h: Review the for-sale-by-owner pieces (Claude, Scout's review still open)"
     }
   ],
   "mine": [
+    {
+      "id": "birthday-notes-1229",
+      "q": "Will you send Alex's and Adam's birthday notes by hand today?",
+      "why": "Alex's birthday is today and you're handling Alex yourself; Adam's was yesterday and Go Getter couldn't get through on Facebook.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "send",
+          "label": "I'll send both"
+        },
+        {
+          "key": "skip",
+          "label": "Skip both"
+        }
+      ],
+      "rec": {
+        "key": "send",
+        "why": "Two quick personal notes, and both are agents you already know."
+      },
+      "owner": "Claude",
+      "file_to": "Outreach Sheet (Simple Daily)"
+    },
+    {
+      "id": "social-artwork-1229",
+      "q": "Is the artwork approved for this week's nine social posts?",
+      "why": "Scout put the proofs in your ChatGPT chat Monday evening, and nothing gets scheduled until you okay them.",
+      "kind": "yesno",
+      "owner": "Scout",
+      "file_to": "Bot Job Queue Q-145"
+    },
+    {
+      "id": "craig-dm-1229",
+      "q": "Are you handling Craig yourself, or should Craig go back in the regular DMs?",
+      "why": "You already sent the AI Audit and planned a call, so the next generic message would read as if you had never talked.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "mine",
+          "label": "I'll handle Craig"
+        },
+        {
+          "key": "dms",
+          "label": "Back in regular DMs"
+        }
+      ],
+      "rec": {
+        "key": "mine",
+        "why": "A personal follow-up on the audit is the better route to an appointment."
+      },
+      "owner": "Claude",
+      "file_to": "skills/daily-outreach.md"
+    },
     {
       "id": "fha-condo-approval-1228",
       "q": "What's your take on FHA single-unit condo approvals: what usually stops one in St. Petersburg, and when is it worth trying?",

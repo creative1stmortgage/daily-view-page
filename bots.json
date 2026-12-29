@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:06:10Z",
+  "updated": "2026-12-29T11:15:41Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,9 +60,9 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-28T13:14:33Z",
+      "last_proof": "2026-12-29T11:15:41Z",
       "status": "working",
-      "task": "Monday's brief ran late, just after 8 AM: no new answers to file, 5 questions on the Daily View.",
+      "task": "Tuesday's brief: no new answers to file, 4 questions on the Daily View.",
       "needs_you": "",
       "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
@@ -97,12 +97,12 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-28T13:14:33Z",
-      "status": "working",
-      "task": "Monday's ops check: 3 items, two of them waiting on Zac.",
+      "last_proof": "2026-12-29T11:15:41Z",
+      "status": "waiting",
+      "task": "Tuesday's ops check: nothing new. The open items still wait on Zac.",
       "needs_you": "",
       "waiting_on": "Zac: his checklists, the lender audit blanks and one lender renewal.",
-      "next": "Ask Zac on Teams which lenders do Florida condos (Q-103, was due 12/23; needs a live chat to send).",
+      "next": "Wednesday's check with the 6 AM run.",
       "skills": [
         "nack",
         "admin-worker",
@@ -130,9 +130,9 @@
       },
       "last_proof": "2026-12-28T13:13:21Z",
       "status": "waiting",
-      "task": "This week's finding is drafted.",
+      "task": "This week's finding is posted to the team.",
       "needs_you": "",
-      "next": "Next Monday, 1/4.",
+      "next": "Next Monday, 1/4: posts on its own for the first time.",
       "skills": [
         "constraint-bot"
       ],
@@ -179,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-28T13:14:33Z",
+      "last_proof": "2026-12-29T11:15:41Z",
       "status": "working",
-      "task": "Monday's run: 5 pre-approved files past 14 days since a call, same as Saturday; no unanswered messages.",
+      "task": "Tuesday's run: 5 pre-approved files past 14 days since a logged call, same as Monday; no unanswered messages.",
       "needs_you": "",
-      "next": "Tuesday's run with the 6 AM brief.",
+      "next": "Wednesday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -219,9 +219,9 @@
       "sched": null,
       "last_proof": "2026-12-28T09:53:15Z",
       "status": "needs_you",
-      "task": "January webinar sign-up is live (Q-134). Now finishing the approved Shorts batch (Q-046).",
+      "task": "Shorts batch scheduled through 1/2 (Q-046). Next jobs: scripts for the January 15 recording day and the posting task notes.",
       "needs_you": "Open a Claude chat with the browser pane showing and GHL signed in, and say \"finish Q-133\" (Zac's website update).",
-      "next": "Schedule the three Shorts once the two recuts are rendered and screened.",
+      "next": "Finish Q-133 in a live chat, then the recording-day scripts (Q-147, due 1/7).",
       "skills": [
         "Authority Engine",
         "AEO Monday Loop",
@@ -245,11 +245,11 @@
       "runs_on": "ChatGPT",
       "schedule": "Overnight and on request",
       "sched": null,
-      "last_proof": "2026-12-28T12:01:03Z",
-      "status": "working",
-      "task": "Q-100: finish and schedule the three Dec 14 buyer posts. Q-002 playbook waits on Zac's SOPs.",
-      "needs_you": "",
-      "next": "Finish the three buyer posts (Q-100). The for-sale-by-owner list is parked (Q-112).",
+      "last_proof": "2026-12-28T23:12:03Z",
+      "status": "needs_you",
+      "task": "Artwork proofs for this week's nine posts are ready (Q-145). Q-002 playbook waits on Zac's SOPs.",
+      "needs_you": "Answer question 2 on the Daily View.",
+      "next": "Draft the January 4 batch: 5 posts (Q-146, due 1/4).",
       "skills": [
         "social-posts"
       ],
@@ -281,9 +281,9 @@
       },
       "last_proof": "2026-12-28T18:22:41Z",
       "status": "working",
-      "task": "Today's list has 25 DMs, 3 of them on hold. Its three book reviews are done.",
+      "task": "Monday's run sent 22 DMs. Today's list has 20 new ones plus 3 carried over.",
       "needs_you": "",
-      "next": "Monday 9:00 AM.",
+      "next": "Tuesday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -334,7 +334,7 @@
       "last_proof": "2026-12-28T09:53:15Z",
       "status": "needs_you",
       "task": "Named in 34% of AI answers this week, same as last week. Next page: FHA loans for St. Petersburg condos.",
-      "needs_you": "Answer question 5 on the Daily View.",
+      "needs_you": "Answer question 4 on the Daily View.",
       "next": "Next Monday.",
       "skills": [],
       "tools": []
@@ -354,11 +354,11 @@
         "at": "06:00",
         "grace_min": 300
       },
-      "last_proof": "2026-12-22T11:14:26Z",
+      "last_proof": "2026-12-29T11:13:32Z",
       "status": "working",
-      "task": "Tuesday's run is on the page: all 30 questions, 90 answers.",
+      "task": "Tuesday's run finished: named in 32 of 90 answers.",
       "needs_you": "",
-      "next": "Tuesday 12/29, 6 AM.",
+      "next": "Tuesday 1/5, 6 AM.",
       "skills": [],
       "tools": []
     }
@@ -398,7 +398,7 @@
       "job": "Finish and schedule the approved Shorts batch",
       "owner": "Claude",
       "due": "2026-12-21",
-      "status": "Doing"
+      "status": "Done"
     },
     {
       "id": "Q-058",
@@ -426,7 +426,7 @@
       "job": "Ask Zac on Teams which lenders do non-warrantable FL condos",
       "owner": "Nack",
       "due": "2026-12-23",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-112",
@@ -454,7 +454,7 @@
       "job": "Restart matching Jason's workflows to Ryan's",
       "owner": "Claude",
       "due": "2026-12-28",
-      "status": "New"
+      "status": "Needs Ryan"
     },
     {
       "id": "Q-133",
@@ -464,46 +464,32 @@
       "status": "Needs Ryan"
     },
     {
-      "id": "Q-139",
-      "job": "Independent review of the for-sale-by-owner book",
-      "owner": "Go Getter",
-      "due": "2026-12-26",
-      "status": "Done"
+      "id": "Q-145",
+      "job": "Artwork for this week's nine social posts",
+      "owner": "Scout",
+      "due": "2026-12-29",
+      "status": "Needs Ryan"
     },
     {
-      "id": "Q-140",
-      "job": "Rerun the screening on the January webinar sign-up",
+      "id": "Q-146",
+      "job": "Draft 5 image posts a week, starting January 4",
+      "owner": "Scout",
+      "due": "2027-01-04",
+      "status": "Claimed"
+    },
+    {
+      "id": "Q-147",
+      "job": "Write scripts for the January 15 recording day",
       "owner": "Claude",
-      "due": "2026-12-26",
-      "status": "Done"
+      "due": "2027-01-07",
+      "status": "New"
     },
     {
-      "id": "Q-141",
-      "job": "Review of the for-sale-by-owner book, version 2",
+      "id": "Q-148",
+      "job": "Write up Go Getter's daily personal-page posting task",
       "owner": "Claude",
-      "due": "2026-12-26",
-      "status": "Done"
-    },
-    {
-      "id": "Q-142",
-      "job": "Review of the for-sale-by-owner book, version 2",
-      "owner": "Go Getter",
-      "due": "2026-12-28",
-      "status": "Done"
-    },
-    {
-      "id": "Q-143",
-      "job": "Review of the for-sale-by-owner kit, version 3",
-      "owner": "Claude",
-      "due": "2026-12-26",
-      "status": "Done"
-    },
-    {
-      "id": "Q-144",
-      "job": "Review of the for-sale-by-owner kit, version 3",
-      "owner": "Go Getter",
-      "due": "2026-12-28",
-      "status": "Done"
+      "due": "2027-01-08",
+      "status": "New"
     }
   ]
 }
