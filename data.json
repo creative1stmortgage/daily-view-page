@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T11:15:41Z",
+  "updated": "2026-12-30T11:14:56Z",
   "leads": {
     "month": "2026-12",
     "count": 3,
     "target": 30,
-    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/29. 3 for Ryan; 2 other December leads went to other loan officers."
+    "note": "Contacts with a New Lead Created Date in December 2026, owner Ryan, counted in GHL on 12/30. 3 for Ryan; 2 other December leads went to other loan officers."
   },
   "panel": {
     "date": "2026-12-08",
@@ -22,9 +22,9 @@
     "url": "https://creative1stmortgage.github.io/sentinel-dashboard/"
   },
   "reviews": {
-    "count": 139,
+    "count": 140,
     "target": 150,
-    "asof": "2026-12-29"
+    "asof": "2026-12-30"
   },
   "top3": [
     {
@@ -37,32 +37,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-29",
-      "time": "9:00 AM",
-      "title": "Stale-listing email 3 starts going out to the first 12 agents"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:00 AM",
-      "title": "January 5 webinar invite email goes to agents",
-      "key": true
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:00 AM",
-      "title": "Webinar post 1 goes up"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "12:00 PM",
-      "title": "YouTube Short posts"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "1:30 PM",
-      "title": "Natalie's third Spanish buyer reel posts"
-    },
     {
       "date": "2026-12-30",
       "time": "",
@@ -153,12 +127,18 @@
     {
       "date": "2027-01-08",
       "time": "1:30 PM",
-      "title": "You correct the scripts for the Jan 15 recording day"
+      "title": "Recording day: correct and record 4 agent videos and 5 reels",
+      "key": true
     },
     {
       "date": "2027-01-11",
       "time": "1:30 PM",
       "title": "Your DSCR reel posts"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "",
+      "title": "Claude's verdict on the blog-writing trial"
     }
   ],
   "leadsAttention": [
@@ -185,7 +165,7 @@
   ],
   "realtor": [
     {
-      "text": "11 welcome calls: new Agent Accelerator members (names in GHL)",
+      "text": "15 welcome calls: new Agent Accelerator members (names in GHL)",
       "where": "GHL tasks",
       "due": "2026-12-11"
     },
@@ -208,11 +188,11 @@
   "watch": [
     {
       "level": "warn",
-      "text": "Pre-approved buyer calls: the 7 weekly call tasks were marked complete, but 5 files still show no call logged in 14+ days (Deal Bot, 12/29)."
+      "text": "Pre-approved buyer calls: 5 files still show no call logged in 14+ days (Deal Bot, 12/30). They're tagged for the call queue; the team target is all 10 open files by Thu 12/31."
     },
     {
       "level": "warn",
-      "text": "This week's nine social posts wait on artwork approval; the buyer posts also need their compliance check."
+      "text": "This week's nine social posts wait on artwork approval, and the first slots are today; the buyer posts also need their compliance check."
     },
     {
       "level": "warn",
@@ -220,11 +200,11 @@
     },
     {
       "level": "ok",
-      "text": "Daily outreach: Monday's run sent 22 DMs, and today's list is ready with 20 new ones."
+      "text": "Daily outreach: Tuesday's run sent 18 DMs, and today's list is ready with 18 new ones."
     },
     {
       "level": "ok",
-      "text": "January 5 webinar: sign-up is live, and all emails and posts are scheduled."
+      "text": "January 5 webinar: sign-up is live, and the remaining emails and posts are scheduled."
     }
   ],
   "tasks": [
@@ -299,10 +279,28 @@
       ]
     },
     {
+      "title": "Match a new Google review to the right contact (name in GHL)",
+      "due": "2026-12-30",
+      "ids": [
+        "cZN3DzJoXNZ61cwKx1PZ"
+      ]
+    },
+    {
       "title": "AEO: say yes or no on FHA single-unit condo approvals, plus your take",
       "due": "2026-12-28",
       "ids": [
         "c1f10gYCioIXjHkW92Ex"
+      ]
+    },
+    {
+      "title": "4 welcome calls: new Agent Accelerator members (names in GHL)",
+      "due": "2026-12-28",
+      "n": 4,
+      "ids": [
+        "S6G4JIS8BK31QNmef8Ui",
+        "oBcfnpfFUfa6SNqGcQK3",
+        "Rc6OwcTfQrmgEH3SH4F8",
+        "cWiIP3iSBjMDKoCB9oTW"
       ]
     },
     {
@@ -474,27 +472,33 @@
   ],
   "appointments": [
     {
-      "date": "2026-12-29",
-      "sort": "09:00",
-      "time": "9:00 am - 12:00 pm",
-      "title": "Phone block: calls only (no building)"
-    },
-    {
-      "date": "2026-12-29",
-      "sort": "09:15",
-      "time": "9:15 am - 10:15 am",
-      "title": "Family"
-    },
-    {
       "date": "2026-12-30",
       "sort": "09:00",
       "time": "9:00 am - 12:00 pm",
       "title": "Phone block: calls only (no building)"
+    },
+    {
+      "date": "2026-12-30",
+      "sort": "10:00",
+      "time": "10:00 am - 10:30 am",
+      "title": "Overview of New Empower Features"
+    },
+    {
+      "date": "2026-12-30",
+      "sort": "13:00",
+      "time": "1:00 pm - 1:45 pm",
+      "title": "Review scripts for 1/8: 5 reels first, then 4 agent videos"
     },
     {
       "date": "2026-12-30",
       "sort": "17:30",
       "time": "5:30 pm - 6:15 pm",
+      "title": "Family"
+    },
+    {
+      "date": "2026-12-31",
+      "sort": "10:15",
+      "time": "10:15 am - 11:35 am",
       "title": "Family"
     }
   ],
@@ -536,32 +540,21 @@
     },
     {
       "bot": "Router",
-      "text": "Stuck 24h: Second screening for the rest of the STUCK posts (Codex)"
+      "text": "Stuck 24h: Second screening for the rest of the STUCK posts (Codex, due today)"
     },
     {
-      "bot": "Router",
-      "text": "Stuck 24h: Review the for-sale-by-owner pieces (Claude, Scout's review still open)"
+      "bot": "Constraint",
+      "text": "This week's finding is posted to the team; replies are due Friday 1/1."
     }
   ],
   "mine": [
     {
-      "id": "birthday-notes-1229",
-      "q": "Will you send Alex's and Adam's birthday notes by hand today?",
-      "why": "Alex's birthday is today and you're handling Alex yourself; Adam's was yesterday and Go Getter couldn't get through on Facebook.",
-      "kind": "ab",
-      "options": [
-        {
-          "key": "send",
-          "label": "I'll send both"
-        },
-        {
-          "key": "skip",
-          "label": "Skip both"
-        }
-      ],
+      "id": "unconfirmed-dms-1229",
+      "q": "Which of Tuesday's three unconfirmed DMs show up in your chats: Miguel on Facebook, Zach and Kathie on Instagram?",
+      "why": "Go Getter couldn't confirm they landed. All three rows are still open, so a clear answer keeps anyone from getting the same message twice.",
+      "kind": "text",
       "rec": {
-        "key": "send",
-        "why": "Two quick personal notes, and both are agents you already know."
+        "why": "Suggested answer: open the three chats and name the ones that show Tuesday's message."
       },
       "owner": "Claude",
       "file_to": "Outreach Sheet (Simple Daily)"
@@ -569,7 +562,7 @@
     {
       "id": "social-artwork-1229",
       "q": "Is the artwork approved for this week's nine social posts?",
-      "why": "Scout put the proofs in your ChatGPT chat Monday evening, and nothing gets scheduled until you okay them.",
+      "why": "The first posting slots are today, and nothing gets scheduled until you okay the proofs Scout put in your ChatGPT chat Monday evening.",
       "kind": "yesno",
       "owner": "Scout",
       "file_to": "Bot Job Queue Q-145"
@@ -603,6 +596,28 @@
       "kind": "text",
       "owner": "Claude",
       "file_to": "handoffs/2026-11-08-authority-engine-repair.md"
+    },
+    {
+      "id": "birthday-notes-1229",
+      "q": "Will you send Alex's and Adam's birthday notes by hand, a little late?",
+      "why": "Alex's birthday was Tuesday and you're handling Alex yourself; Adam's was Monday and Go Getter couldn't get through on Facebook.",
+      "kind": "ab",
+      "options": [
+        {
+          "key": "send",
+          "label": "I'll send both"
+        },
+        {
+          "key": "skip",
+          "label": "Skip both"
+        }
+      ],
+      "rec": {
+        "key": "send",
+        "why": "Two quick personal notes, and both are agents you already know."
+      },
+      "owner": "Claude",
+      "file_to": "Outreach Sheet (Simple Daily)"
     }
   ]
 }
