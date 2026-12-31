@@ -119,7 +119,7 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
   <div class="stale" id="ckmsg" role="status" hidden></div>
 
   <section class="card mine" id="mine">
-    <div class="mine-head"><h2>Mine</h2><span class="muted" id="minecount"></span></div>
+    <div class="mine-head"><h2>Decisions</h2><span class="muted" id="minecount"></span></div>
     <ol class="qs" id="qs"></ol>
   </section>
 
@@ -140,7 +140,7 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
   <details class="foot">
     <summary>How this page works</summary>
     <ul>
-      <li>Mine: only questions that are yours, at most 5, each with Claude's recommended answer. Tap an answer, add your take if you want, then Send. Your answer is saved right away; Claude picks it up during the day and at the 6 AM refresh, files it where the owning bot reads it, and the card moves to Acted on, then Done.</li>
+      <li>Decisions: this page shows status only. Grok Bot is the only bot that asks you anything, and it asks in the Grok Bot chat.</li>
       <li>Answers, check marks and closing GHL tasks need your password once per browser.</li>
       <li>Old and past due: anything more than 7 days past its date. It still counts in GHL; it just stops crowding today.</li>
       <li>Leads: contacts whose New Lead Created Date falls in the month, owner Ryan, counted in GHL. Test contacts are left out.</li>
@@ -311,7 +311,7 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
       if (a) answeredView(q, a, li); else { open++; askView(q, li); }
       list.append(li);
     });
-    if (!Q.length) list.append(el('li', 'empty', 'Nothing needs you right now.'));
+    if (!Q.length) list.append(el('li', 'empty', 'Questions for you come in the Grok Bot chat. This page shows status only.'));
     $('minecount').textContent = Q.length ? (open ? open + ' to answer' : 'all answered') : '';
     // Answers to questions that are no longer on today's list: last 7 days, newest first.
     var ids = {}; Q.forEach(function (q) { ids[q.id] = 1; });
@@ -349,7 +349,7 @@ body.locked #mine, body.locked #answersbox, body.locked #status, body.locked #ol
     $('asof').textContent = up.toLocaleString('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: '2-digit' }) + ' ET';
     if (Date.now() - up.getTime() > 36 * 36e5) $('stale').hidden = false;
 
-    Q = (d.mine || []).slice(0, 5);
+    Q = []; // Status only (Ryan, 2026-12-30): Grok Bot asks the questions, in its own chat. d.mine is ignored.
     drawMine();
 
     // Today's calls

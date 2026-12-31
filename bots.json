@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:15:18Z",
+  "updated": "2026-12-31T14:35:21Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -218,9 +218,9 @@
       "schedule": "On request, plus overnight Authority Engine runs",
       "sched": null,
       "last_proof": "2026-12-28T09:53:15Z",
-      "status": "needs_you",
+      "status": "waiting",
       "task": "Recording-day scripts (Q-147) and the posting task notes (Q-148) are done.",
-      "needs_you": "Open a Claude chat with the browser pane showing and GHL signed in, and say \"finish Q-133\" (Zac's website update).",
+      "needs_you": "",
       "next": "Finish Q-133 in a live chat, then the article recheck (Q-015).",
       "skills": [
         "Authority Engine",
@@ -234,7 +234,8 @@
         "GitHub",
         "Keyword.com",
         "Website"
-      ]
+      ],
+      "waiting_on": "A live Claude chat with a browser signed in, for Zac's website update (Q-133). Already decided."
     },
     {
       "id": "scout",
@@ -332,12 +333,13 @@
         "grace_min": 60
       },
       "last_proof": "2026-12-28T09:53:15Z",
-      "status": "needs_you",
+      "status": "waiting",
       "task": "Named in 34% of AI answers this week, same as last week. Next page: FHA loans for St. Petersburg condos.",
-      "needs_you": "Answer the FHA condo question in the Grok Bot chat.",
+      "needs_you": "",
       "next": "Next Monday.",
       "skills": [],
-      "tools": []
+      "tools": [],
+      "waiting_on": "Ryan, through Grok Bot: the FHA condo question."
     },
     {
       "id": "r-sentinel",
@@ -482,7 +484,7 @@
       "job": "Route bot questions to the Grok Bot chat",
       "owner": "Claude",
       "due": "2027-01-02",
-      "status": "New"
+      "status": "Doing"
     },
     {
       "id": "Q-151",
