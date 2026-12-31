@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:06:13Z",
+  "updated": "2026-12-31T11:15:18Z",
   "note": "Every bot shows one state: Working, Needs you, Waiting on someone, Missed its run, No task, or Not built yet.",
   "bots": [
     {
@@ -60,9 +60,9 @@
         "at": "06:00",
         "grace_min": 90
       },
-      "last_proof": "2026-12-30T11:14:56Z",
+      "last_proof": "2026-12-31T11:15:18Z",
       "status": "working",
-      "task": "Wednesday's brief: no new answers to file, 5 questions on the Daily View.",
+      "task": "Thursday's brief: no new answers to file. Questions now go to Ryan in the Grok Bot chat, not on the Daily View.",
       "needs_you": "",
       "next": "Pickups at 10 AM, 1 PM and 4 PM.",
       "skills": [
@@ -97,12 +97,12 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-30T11:14:56Z",
+      "last_proof": "2026-12-31T11:15:18Z",
       "status": "waiting",
-      "task": "Wednesday's ops check: nothing new. The open items still wait on Zac.",
+      "task": "Thursday's ops check: nothing new. The open items still wait on Zac.",
       "needs_you": "",
       "waiting_on": "Zac: his checklists, the lender audit blanks and one lender renewal.",
-      "next": "Thursday's check with the 6 AM run.",
+      "next": "Friday's check with the 6 AM run.",
       "skills": [
         "nack",
         "admin-worker",
@@ -179,11 +179,11 @@
         "at": "06:00",
         "grace_min": 120
       },
-      "last_proof": "2026-12-30T11:14:56Z",
+      "last_proof": "2026-12-31T11:15:18Z",
       "status": "working",
-      "task": "Wednesday's run: 5 pre-approved files past 14 days since a logged call, same as Tuesday; no unanswered messages.",
+      "task": "Thursday's run: 2 pre-approved files past 14 days since a logged call, down from 5; no unanswered messages.",
       "needs_you": "",
-      "next": "Thursday's run with the 6 AM brief.",
+      "next": "Friday's run with the 6 AM brief.",
       "skills": [
         "deal-bot"
       ],
@@ -245,10 +245,10 @@
       "runs_on": "ChatGPT",
       "schedule": "Overnight and on request",
       "sched": null,
-      "last_proof": "2026-12-28T23:12:03Z",
-      "status": "needs_you",
-      "task": "Artwork proofs for this week's nine posts are ready (Q-145). Q-002 playbook waits on Zac's SOPs.",
-      "needs_you": "Answer question 2 on the Daily View.",
+      "last_proof": "2026-12-30T23:13:36Z",
+      "status": "working",
+      "task": "Artwork for this week's posts is approved. New job: a GHL workflow copy (Q-151). Q-002 playbook waits on Zac's SOPs.",
+      "needs_you": "",
       "next": "Draft the January 4 batch: 5 posts (Q-146, due 1/4).",
       "skills": [
         "social-posts"
@@ -281,9 +281,9 @@
       },
       "last_proof": "2026-12-30T17:36:42Z",
       "status": "working",
-      "task": "Tuesday's run sent 18 DMs. Today's list has 18 new ones plus 5 carried over.",
+      "task": "Wednesday's run sent 16 DMs. Today's list has 16 new ones plus 7 carried over.",
       "needs_you": "",
-      "next": "Wednesday 9:00 AM.",
+      "next": "Thursday 9:00 AM.",
       "skills": [
         "Realtor outreach"
       ],
@@ -304,7 +304,7 @@
       "sched": null,
       "last_proof": "2026-12-22T22:41:00Z",
       "status": "working",
-      "task": "One compliance screening is due today: Q-113.",
+      "task": "One compliance screening was due 12/30: Q-113.",
       "needs_you": "",
       "next": "Run the Q-113 screening.",
       "skills": [
@@ -334,7 +334,7 @@
       "last_proof": "2026-12-28T09:53:15Z",
       "status": "needs_you",
       "task": "Named in 34% of AI answers this week, same as last week. Next page: FHA loans for St. Petersburg condos.",
-      "needs_you": "Answer question 4 on the Daily View.",
+      "needs_you": "Answer the FHA condo question in the Grok Bot chat.",
       "next": "Next Monday.",
       "skills": [],
       "tools": []
@@ -391,7 +391,7 @@
       "job": "Bring two Realtors back for a friend-request re-check after 2 weeks",
       "owner": "Claude",
       "due": "2026-12-30",
-      "status": "New"
+      "status": "Done"
     },
     {
       "id": "Q-058",
@@ -429,13 +429,6 @@
       "status": "New"
     },
     {
-      "id": "Q-114",
-      "job": "Review the for-sale-by-owner pieces",
-      "owner": "Claude",
-      "due": "",
-      "status": "Done"
-    },
-    {
       "id": "Q-132",
       "job": "Restart matching Jason's workflows to Ryan's",
       "owner": "Claude",
@@ -451,10 +444,10 @@
     },
     {
       "id": "Q-145",
-      "job": "Artwork for this week's nine social posts",
+      "job": "Artwork for this week's social posts: buyer posts wait on their compliance check",
       "owner": "Scout",
       "due": "2026-12-29",
-      "status": "Needs Ryan"
+      "status": "Parked"
     },
     {
       "id": "Q-146",
@@ -476,6 +469,27 @@
       "owner": "Claude",
       "due": "2027-01-08",
       "status": "Done"
+    },
+    {
+      "id": "Q-149",
+      "job": "Schedule this week's approved agent posts",
+      "owner": "Claude",
+      "due": "",
+      "status": "Done"
+    },
+    {
+      "id": "Q-150",
+      "job": "Route bot questions to the Grok Bot chat",
+      "owner": "Claude",
+      "due": "2027-01-02",
+      "status": "New"
+    },
+    {
+      "id": "Q-151",
+      "job": "Copy this week's GHL workflow changes to Jason's account",
+      "owner": "Scout",
+      "due": "2027-01-05",
+      "status": "Claimed"
     }
   ]
 }
